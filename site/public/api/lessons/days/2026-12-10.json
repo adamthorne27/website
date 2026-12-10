@@ -496,7 +496,7 @@
       "level": "technical",
       "minutes": 64,
       "thumbnail": "https://adamthorne.com/api/lessons/images/first-gw-detection.jpg",
-      "sourceURL": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.116.061102",
+      "originalURL": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.116.061102",
       "blocks": [
         {
           "type": "heading",
@@ -1056,7 +1056,7 @@
           "explanation": "More finished fuel, a larger buffer, and lower route risk would all support relief."
         }
       ],
-      "sourceURL": "https://www.reuters.com/business/energy/maersk-says-fuel-costs-likely-remain-elevated-into-first-quarter-of-2027-2026-12-10/",
+      "originalURL": "https://www.reuters.com/business/energy/maersk-says-fuel-costs-likely-remain-elevated-into-first-quarter-of-2027-2026-12-10/",
       "level": "light"
     },
     {
@@ -1214,7 +1214,7 @@
           "explanation": "Those measures reveal whether demand and resource allocation actually shift, rather than merely being promised."
         }
       ],
-      "sourceURL": "https://www.reuters.com/world/chinese-leaders-pledge-maintain-proper-levels-fiscal-deficit-spending-agenda-2026-12-10/"
+      "originalURL": "https://www.reuters.com/world/chinese-leaders-pledge-maintain-proper-levels-fiscal-deficit-spending-agenda-2026-12-10/"
     },
     {
       "id": "shipping-map",
@@ -1415,238 +1415,134 @@
       "sourceURL": "https://unctad.org/news/global-shippings-changing-map-where-trade-connections-are-growing-and-vulnerabilities-are"
     },
     {
-      "id": "freight-rates",
-      "title": "Why Shipping Routes React Differently to Disruption",
-      "summary": "UNCTAD data show how chokepoints, detours, congestion, demand, and available ship capacity can produce different freight-rate changes across routes.",
+      "id": "blue-sky",
+      "title": "Why is the sky blue?",
+      "summary": "A quick explanation of why blue light scatters across Earth’s sky—and why sunsets and Mars look different.",
       "interests": [
-        "News / geopolitics",
-        "Technical"
+        "Science",
+        "Easy"
       ],
-      "minutes": 12,
-      "thumbnail": "https://adamthorne.com/api/lessons/images/freight-rates.jpg",
+      "level": "light",
+      "minutes": 3,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/blue-sky.jpg",
+      "sourceURL": "https://spaceplace.nasa.gov/blue-sky/en/",
       "blocks": [
         {
           "type": "heading",
-          "text": "Source and citation"
+          "text": "The short answer"
         },
         {
           "type": "paragraph",
-          "text": "Original Steady Days adaptation of UN Trade and Development (UNCTAD), “Freight rates and maritime transport costs,” Chapter III of *Review of Maritime Transport 2026: Shipping at a Crossroads: Navigating Risks, Sustainability and Resilience* (United Nations, 2026). The complete chapter and source charts remain at the original publisher link because the United Nations reserves republication rights."
-        },
-        {
-          "type": "heading",
-          "text": "A freight rate is not one global price"
-        },
-        {
-          "type": "paragraph",
-          "text": "When news says that shipping rates are rising, the statement hides several choices. Which cargo? Which origin and destination? Which date? Which container size? Which service terms? A freight rate is a price for moving specified cargo under specified conditions. Container shipping therefore has many prices at once, not one world rate. UNCTAD's Review of Maritime Transport 2026 makes that visible with route-level rates from Shanghai to destinations in Africa, Europe, the Americas, Asia, and Oceania. The lines sometimes move together, but they often separate sharply. Understanding that separation requires three layers: the kind of rate being measured, the amount of usable capacity on a route, and the timing of cargo demand."
-        },
-        {
-          "type": "heading",
-          "text": "Spot, contract, charter, and index prices"
-        },
-        {
-          "type": "paragraph",
-          "text": "Spot rates price a shipment on a particular route at a particular time. They respond quickly when shippers suddenly book more boxes or carriers remove sailings. Contract rates are negotiated for a longer period between a shipper and a carrier. Their terms can include volume commitments, service conditions, and adjustment clauses, so they may move later or less abruptly than spot prices. A time-charter rate is different again: it is the price paid to hire a ship for an agreed period, not the price charged to move one container. UNCTAD reports that time-charter rates stayed firm when available ships were scarce, even while some container spot routes weakened."
-        },
-        {
-          "type": "paragraph",
-          "text": "An index combines observations into a tracking measure. The Shanghai Containerized Freight Index, or SCFI, follows spot-market conditions for exports from Shanghai. Its composite summarizes several routes, while its route series preserve differences between destinations. Neither is a universal invoice. An actual shipper may pay a contract rate, a negotiated spot quote, fuel and security surcharges, terminal fees, and inland transport charges. The SCFI is useful for market direction, but it does not reveal every customer's all-in logistics cost."
-        },
-        {
-          "type": "heading",
-          "text": "What Figure III.3 actually shows"
-        },
-        {
-          "type": "paragraph",
-          "text": "Figure III.3 presents monthly average SCFI spot rates by route from January 2015 through August 2026. Its three panels cover Africa and Europe, the Americas, and Asia and Oceania. The long history matters. Many routes were comparatively subdued before 2020, climbed dramatically during the pandemic-era capacity disruption, fell in 2022 and 2023, and became volatile again afterward. The repeated pattern shows that high rates are not a permanent property of a destination. They emerge when demand, voyage time, port conditions, and deployed vessel supply become unbalanced."
+          "text": "Sunlight reaches Earth's atmosphere and is scattered in all directions by the gases and particles in the air. Blue light is scattered more than the other colors because it travels as shorter, smaller waves. This is why we see a blue sky most of the time."
         },
         {
           "type": "image",
-          "url": "https://adamthorne.com/api/lessons/images/freight-rates.jpg",
-          "alt": "A cargo container hangs among several route lines rising by different amounts.",
-          "caption": "Freight rates can diverge because each route faces different capacity and costs."
-        },
-        {
-          "type": "paragraph",
-          "text": "The axes require care. A TEU is one twenty-foot-equivalent unit; an FEU is one forty-foot-equivalent unit. Most routes are quoted per TEU, but the United States coast routes are quoted per FEU. That means the height of a United States line cannot be compared directly with a TEU route as if both represented the same container unit. The values are also monthly averages. A monthly point can conceal a sharp weekly spike, a short-lived surcharge, or wide differences among individual bookings."
-        },
-        {
-          "type": "paragraph",
-          "text": "The safest first comparison is each route against its own history. Ask whether its level, direction, or volatility changed. Then compare the timing of turns across routes, while checking units. In 2025, for example, UNCTAD reports declines of about 49 percent on Europe and west-coast North America routes, roughly 42 percent for east-coast North America, and only about 4 percent for West Africa. Those differences are evidence of route-level divergence. They do not mean that West Africa had the highest absolute rate or that one isolated cause explains the smaller decline."
+          "url": "https://adamthorne.com/api/lessons/images/blue-sky.jpg",
+          "alt": "A beam of sunlight enters a blue sky and scatters into many blue rays.",
+          "caption": "Short blue light waves scatter through Earth’s atmosphere in every direction."
         },
         {
           "type": "heading",
-          "text": "Installed capacity versus effective capacity"
+          "text": "White light contains many colors"
         },
         {
           "type": "paragraph",
-          "text": "A fleet's installed capacity is the nominal number of container slots on its ships. Effective capacity is the useful transport service those ships can provide on a route over time. Effective capacity can fall even when the physical fleet grows. If a round trip takes longer, each ship completes fewer trips per year. If vessels wait outside congested ports, blank a sailing, slow down, detour, or arrive out of sequence, nominal slots exist but fewer are available where and when customers need them."
+          "text": "The light from the Sun looks white, but it is really made up of all the colors of the rainbow. When white light shines through a prism, the light is separated into all its colors. A prism is a specially shaped crystal."
         },
         {
           "type": "paragraph",
-          "text": "A simple mental model is weekly slots multiplied by completed round trips, then reduced for delays and unusable positioning. Suppose a service needs ten ships to maintain one weekly departure. If a detour lengthens the rotation enough to require twelve ships, the carrier must add two ships or reduce frequency. If no extra vessels are available, capacity offered each week falls. The ships have not vanished; more ship-days are consumed per container moved. This is why distance is an economic variable, not just a map measurement."
-        },
-        {
-          "type": "paragraph",
-          "text": "UNCTAD describes an apparently contradictory 2025 market: global container fleet capacity grew about 7.1 percent while containerized trade grew about 5.3 percent, creating broad oversupply pressure. Yet rates remained volatile and some charter markets stayed tight. New ships increased physical supply, but longer routes, congestion, alliance changes, and disrupted schedules absorbed part of that supply. Global totals therefore cannot tell a shipper how much space is available next week on one specific service."
+          "text": "Light energy travels in waves. Some light travels in short, choppy waves, while other light travels in long waves. Blue light waves are shorter than red light waves. Light travels in a straight line unless something reflects it, bends it, or scatters it. A mirror reflects light, a prism bends it, and molecules in the atmosphere scatter it."
         },
         {
           "type": "heading",
-          "text": "Chokepoints change distance and network shape"
+          "text": "Why the sky looks blue"
         },
         {
           "type": "paragraph",
-          "text": "The Suez Canal and Red Sea form a short connection between Asia and Europe. Avoiding that corridor and sailing around the Cape of Good Hope increases distance, fuel use, crew time, and the number of vessels required to preserve a schedule. Continued Red Sea avoidance therefore absorbs effective capacity across a wide network. A sustained return to Suez would shorten rotations and release ships, putting downward pressure on rates if demand and other conditions stayed equal. But a return can itself be messy: many services changing schedules at once can create bunching and temporary port congestion."
+          "text": "Sunlight reaches Earth's atmosphere and is scattered in all directions by the gases and particles in the air. Tiny air molecules scatter blue light in every direction. Blue is scattered more than other colors because it travels as shorter, smaller waves."
         },
         {
           "type": "paragraph",
-          "text": "Different chokepoints produce different footprints. Disruption around the Strait of Hormuz in early 2026 directly affected Persian Gulf and nearby services through suspensions, rerouting, war-risk insurance, and congestion at alternative gateways. UNCTAD reports the Shanghai-Persian Gulf and Red Sea average rising from $1,075 per TEU in February to $4,694 in June and $5,637 in August. The Panama Canal created another route-specific constraint: draft restrictions limited transit conditions for some Asia-to-North-America east-coast services. A chokepoint shock is global only to the extent that its operational and cost effects spread through the network."
+          "text": "Closer to the horizon, the sky fades to a lighter blue or white. Sunlight from low in the sky passes through more air than sunlight coming from overhead. The air molecules scatter and rescatter the blue light many times. Earth’s surface also reflects and scatters light. That mixing lets us see more white and less blue near the horizon."
         },
         {
           "type": "heading",
-          "text": "Fuel is a cost shock, not a rate formula"
+          "text": "Why sunsets look red"
         },
         {
           "type": "paragraph",
-          "text": "Ships burn bunker fuel, so distance and oil prices affect voyage cost. UNCTAD records a sharp fuel move in early 2026: its monthly averages show high-sulfur fuel rising from about $411 per tonne in January and February to $763 in March, while very-low-sulfur fuel rose from about $473 to $937. Carriers can respond through fuel surcharges, slower sailing, network changes, or higher quotes. Yet a higher fuel bill does not mechanically produce the same percentage increase in every freight rate."
-        },
-        {
-          "type": "paragraph",
-          "text": "Pass-through depends on bargaining power, existing contracts, spare capacity, competition, and cargo demand. A carrier in an oversupplied lane may absorb part of the cost to keep ships full. A carrier on a tight lane may pass through more than the direct fuel increase because scarce space also commands a premium. Contract customers may see an adjustment according to a formula after a delay, while spot customers see the change sooner. A shared fuel shock does not imply a shared freight-rate response."
+          "text": "As the Sun gets lower in the sky, its light passes through more of the atmosphere before reaching you. Even more blue light is scattered, allowing reds and yellows to pass straight through to your eyes. Dust, pollution, and other aerosols can scatter additional blue light, leaving more purely red and yellow light to travel through the atmosphere."
         },
         {
           "type": "heading",
-          "text": "Congestion converts time into scarcity"
+          "text": "A different sky on Mars"
         },
         {
           "type": "paragraph",
-          "text": "Congestion matters even when a port remains open. A ship waiting at anchor cannot complete its next voyage. Containers and chassis can accumulate in the wrong place, schedules can bunch, and crews and terminals can face irregular peaks. If traffic diverts to an alternative gateway, that port may lack enough berth, yard, rail, or road capacity for the sudden volume. These frictions extend the round trip and reduce effective capacity. They may also reduce service reliability before the price index fully reflects the disruption."
+          "text": "A planet’s sky depends on what is in its atmosphere. Mars has a thin atmosphere made mostly of carbon dioxide and filled with fine dust particles. Those particles scatter light differently from the gases and particles in Earth’s atmosphere. During the Martian daytime, the sky looks orange or reddish. Around the setting Sun, it becomes blue-gray—the opposite of what we usually see on Earth."
         },
         {
           "type": "paragraph",
-          "text": "This mechanism helps explain why two routes exposed to the same fuel market can behave differently. One may retain regular sailings and spare terminal capacity. Another may lose a service, detour, and queue at an unfamiliar port. The second route experiences both a cost increase and a capacity loss. To evaluate congestion, look beyond the rate chart to vessel waiting time, port-call counts, schedule reliability, blank sailings, and the duration of complete rotations."
-        },
-        {
-          "type": "heading",
-          "text": "Demand can move before trade policy does"
-        },
-        {
-          "type": "paragraph",
-          "text": "Freight demand is about timing as well as annual volume. In 2025, tariff announcements and temporary policy changes encouraged some importers to delay bookings and later front-load shipments before expected deadlines. A front-loading wave shifts future cargo into the present. Rates can spike when that concentrated demand meets a fixed weekly schedule, then decline after inventories have already been moved. The spike does not necessarily signal lasting economic growth, and the later decline does not necessarily signal a collapse in final consumption."
-        },
-        {
-          "type": "paragraph",
-          "text": "Seasonality, regional growth, inventory cycles, and commodity mix also differ by destination. Carriers react by adding ships, restoring suspended sailings, changing vessel sizes, or redeploying capacity from another lane. Those responses take time and can transfer scarcity. Adding capacity to one route may soften its rate while removing a vessel from another route. New ship deliveries increase the pool available to carriers, but they do not guarantee immediate deployment to the route under stress."
-        },
-        {
-          "type": "heading",
-          "text": "Reading the 2026 movements"
-        },
-        {
-          "type": "paragraph",
-          "text": "UNCTAD reports that the SCFI composite was around 1,500 in January 2026, passed 3,000 in June, and approached 3,400 in August. The Persian Gulf route rose most directly with the regional disruption. Trans-Pacific rates also climbed: west-coast North America moved from $1,815 per FEU in February to $5,351 in June and $6,726 in August, while east-coast North America moved from $2,582 to $6,580 and then $9,651. Those sequences are precise reported averages, not estimates read from pixels."
-        },
-        {
-          "type": "paragraph",
-          "text": "The report does not attribute the trans-Pacific increases to Hormuz alone. It also identifies tariff-related front-loading, higher bunker costs, Cape rerouting, slower speeds, port congestion, and Panama constraints. The rates rose at the same time as several plausible drivers. That timing supports a mechanism-based investigation, but not a one-cause verdict. The chart shows co-movement and divergence, not a single proven cause."
-        },
-        {
-          "type": "heading",
-          "text": "Why causality is hard"
-        },
-        {
-          "type": "paragraph",
-          "text": "A price chart is an outcome, not a controlled experiment. Supply, demand, costs, expectations, and carrier decisions change together. If rates rise after a disruption, the event may have increased fuel cost, removed capacity, accelerated bookings, or changed risk premiums. It may also coincide with an unrelated seasonal peak. Carrier responses then become part of the system: a blank sailing can support a rate, while a newly deployed ship can suppress it. The observed line combines all of these forces."
-        },
-        {
-          "type": "paragraph",
-          "text": "A stronger causal claim needs a credible counterfactual: what would the same route have done without the event? Analysts can compare routes with different exposure, examine the timing of service changes, and test whether capacity, waiting time, fuel surcharges, insurance costs, and bookings moved through the proposed chain. Contract-rate data help show whether a shock persisted beyond the spot market. Even then, comparisons are imperfect because routes differ in customers, vessel sizes, competition, ports, and normal seasonality. Honest analysis should state those limitations instead of turning an annotated chart into proof."
-        },
-        {
-          "type": "heading",
-          "text": "Four useful scenarios"
-        },
-        {
-          "type": "paragraph",
-          "text": "First, imagine a broad return to Suez while new ships continue to enter service and cargo demand stays soft. Voyage times shorten, ships are released, and added physical supply becomes usable supply. Rates would face downward pressure. Second, imagine continued Red Sea avoidance, renewed chokepoint risk, and congested alternative ports. Longer rotations and waiting absorb ships, so rates can stay supported even as the fleet grows."
-        },
-        {
-          "type": "paragraph",
-          "text": "Third, imagine a tariff deadline that produces heavy front-loading. Spot demand rises before the deadline, rates jump, and the market later weakens because importers already moved future cargo. Fourth, imagine expensive fuel but weak demand and substantial spare vessel capacity. Carrier costs rise, yet competition limits full pass-through. These scenarios are conditional, not forecasts. Their purpose is to separate mechanisms that a single global-rate story would blur."
-        },
-        {
-          "type": "heading",
-          "text": "A disciplined chart-reading checklist"
-        },
-        {
-          "type": "paragraph",
-          "text": "Start with the label: identify the route, unit, currency, frequency, market segment, and data source. Separate spot cargo prices from contract prices and ship-charter prices. Compare a route with itself before comparing it with another route. Distinguish the price level from its percentage change and from its volatility. Check whether an apparent peak is a monthly average or a shorter event. Use the report's stated values when precision matters rather than estimating from line thickness."
-        },
-        {
-          "type": "paragraph",
-          "text": "Next, trace a proposed mechanism through evidence: disruption, added distance or delay, reduced effective capacity, tighter space relative to demand, and then a rate response. Look for alternative explanations and carrier reactions. Finally, remember the chart's boundary. Figure III.3 covers selected Shanghai export routes; it is not every origin, every contract, or every logistics cost. Used carefully, it answers a valuable question: not whether shipping became expensive everywhere, but why particular routes tightened at particular times."
+          "text": "Source: NASA Space Place, “Why Is the Sky Blue?” The current Steady Days app loads the public NASA page directly with Mozilla Reader."
         }
       ],
       "questions": [
         {
-          "prompt": "What does a spot rate price?",
+          "prompt": "What is sunlight really made of?",
           "options": [
-            "Spot rates price a shipment on a particular route at a particular time.",
-            "Spot rates price every route for an entire decade.",
-            "Spot rates measure only the cost of building a ship.",
-            "Spot rates are long-term contracts with fixed annual volumes."
+            "all the colors of the rainbow",
+            "only blue light",
+            "only red and yellow light",
+            "sound waves"
           ],
           "correctIndex": 0,
-          "explanation": "The reading distinguishes a current route-and-time shipment price from contract and time-charter rates."
+          "explanation": "White-looking sunlight contains all the colors of the rainbow."
         },
         {
-          "prompt": "How can usable shipping service shrink while more ships enter the fleet?",
+          "prompt": "How do blue light waves compare with red light waves?",
           "options": [
-            "Effective capacity can fall even when the physical fleet grows.",
-            "Every new ship automatically shortens every voyage.",
-            "Installed capacity and effective capacity are always identical.",
-            "Port waiting time increases the number of completed round trips."
+            "Blue light waves are shorter than red light waves.",
+            "Blue light waves are longer than red light waves.",
+            "They have no wavelength.",
+            "They are always the same length."
           ],
           "correctIndex": 0,
-          "explanation": "Detours, congestion, slower rotations, and blank sailings can absorb ship-days despite growth in nominal fleet capacity."
+          "explanation": "Shorter blue wavelengths scatter more strongly through the atmosphere."
         },
         {
-          "prompt": "Which unit warning applies to Figure III.3?",
+          "prompt": "What does a prism do to light?",
           "options": [
-            "Every route is quoted per FEU.",
-            "Every route is quoted per tonne of fuel.",
-            "Most routes are quoted per TEU, but the United States coast routes are quoted per FEU.",
-            "The figure contains no units."
-          ],
-          "correctIndex": 2,
-          "explanation": "The mixed TEU and FEU quotations make direct comparison of absolute line heights unsafe."
-        },
-        {
-          "prompt": "Why can freight rates respond differently to the same increase in bunker prices?",
-          "options": [
-            "A shared fuel shock does not imply a shared freight-rate response.",
-            "Fuel never affects voyage costs.",
-            "Every route has identical demand and spare capacity.",
-            "Carriers are legally required to use one global price."
+            "a prism bends it",
+            "a prism absorbs every color",
+            "a prism creates sunlight",
+            "a prism stops all scattering"
           ],
           "correctIndex": 0,
-          "explanation": "Pass-through varies with contracts, competition, spare capacity, bargaining power, and demand."
+          "explanation": "The article contrasts reflection by a mirror, bending by a prism, and scattering by molecules."
         },
         {
-          "prompt": "What causal conclusion can Figure III.3 support on its own?",
+          "prompt": "Why do reds and yellows become more visible near sunset?",
           "options": [
-            "The chart proves that one chokepoint caused every increase.",
-            "The chart shows co-movement and divergence, not a single proven cause.",
-            "The chart proves that carrier decisions never matter.",
-            "The chart identifies every customer's final logistics bill."
+            "Even more blue light is scattered",
+            "The Sun stops making blue light",
+            "Earth’s atmosphere disappears",
+            "Red light changes into dust"
           ],
-          "correctIndex": 1,
-          "explanation": "Several mechanisms moved together, so the rate lines are evidence to investigate rather than a controlled causal test."
+          "correctIndex": 0,
+          "explanation": "The longer atmospheric path scatters more blue light away from the direct view."
+        },
+        {
+          "prompt": "What color is the Martian sky during the daytime?",
+          "options": [
+            "orange or reddish",
+            "dark green",
+            "bright purple",
+            "pure white"
+          ],
+          "correctIndex": 0,
+          "explanation": "Fine dust makes the daytime Martian sky orange or reddish."
         }
-      ],
-      "sourceURL": "https://unctad.org/system/files/official-document/rmt2026ch3_en.pdf",
-      "level": "technical"
+      ]
     },
     {
       "id": "embedding-space",
@@ -2799,7 +2695,7 @@
       ],
       "level": "deep",
       "minutes": 9,
-      "sourceURL": "https://journals.sagepub.com/doi/full/10.1177/1529100612453266",
+      "originalURL": "https://journals.sagepub.com/doi/full/10.1177/1529100612453266",
       "thumbnail": "https://adamthorne.com/api/lessons/images/learning-techniques.jpg",
       "blocks": [
         {
@@ -2982,7 +2878,7 @@
       "level": "technical",
       "minutes": 11,
       "thumbnail": "https://adamthorne.com/api/lessons/images/spacing-effects.jpg",
-      "sourceURL": "https://escholarship.org/uc/item/0kp5q19x",
+      "originalURL": "https://escholarship.org/uc/item/0kp5q19x",
       "blocks": [
         {
           "type": "heading",
@@ -3215,7 +3111,7 @@
       ],
       "minutes": 4,
       "thumbnail": "https://adamthorne.com/api/lessons/images/great-wave.jpg",
-      "sourceURL": "https://www.metmuseum.org/art/collection/search/45434",
+      "originalURL": "https://www.metmuseum.org/art/collection/search/45434",
       "blocks": [
         {
           "type": "heading",
@@ -3358,160 +3254,113 @@
       "level": "light"
     },
     {
-      "id": "woman-balance",
-      "title": "What is she weighing?",
-      "summary": "Vermeer’s empty balance and a painting within the painting turn a quiet room into a question about judgment.",
+      "id": "fall-leaves",
+      "title": "Why do leaves change color?",
+      "summary": "A two-minute explanation of chlorophyll, hidden pigments, and the weather behind brighter fall color.",
       "interests": [
-        "Art / humanities",
-        "Medium"
+        "Science",
+        "Nature",
+        "Easy"
       ],
-      "level": "standard",
-      "minutes": 6,
-      "sourceURL": "https://www.nga.gov/artworks/1236-woman-holding-balance",
-      "thumbnail": "https://adamthorne.com/api/lessons/images/woman-balance.jpg",
+      "level": "light",
+      "minutes": 2,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/fall-leaves.jpg",
+      "sourceURL": "https://www.nps.gov/articles/why-do-leaves-change-in-the-fall.htm",
       "blocks": [
         {
-          "type": "paragraph",
-          "text": "A woman stands beside a table in a dim room, facing left in profile. Her eyes are lowered toward the delicate balance suspended from her right hand. She wears a blue jacket edged with pale fur over a yellow-orange garment, and a white cap frames her face. Nothing in her pose suggests hurry. Her left hand rests near the table while her right hand waits for the balance to settle. Johannes Vermeer made this small oil painting around 1664, yet its quiet action has generated centuries of disagreement."
-        },
-        {
           "type": "heading",
-          "text": "Start with the balance"
+          "text": "Why leaves look green"
         },
         {
           "type": "paragraph",
-          "text": "The title encourages a direct question: what is the woman weighing? Earlier writers called the picture a pearl weigher or a gold weigher. Tiny bright marks in the pans could look like precious objects. Close technical examination changed that account. Vermeer rendered the pearls on the table with layered paint that gives them body and soft shine. The marks in the pans lack that structure and behave more like reflections from the window. No loose pearl or coin waits beside the scale. **The balance pans are empty.**"
-        },
-        {
-          "type": "paragraph",
-          "text": "Empty does not mean inactive. The arms and pans hover at equilibrium, as though the woman is checking the instrument before using it or simply watching it reach stillness. That pause makes balance itself the subject. Vermeer revised the scale while working, enlarging it and moving it lower. He also adjusted the painted frame behind the woman to leave a clearer area of wall around the instrument. These choices make the fragile lines readable without turning them into a loud focal point."
+          "text": "Ever since leaves bloomed in spring, they have been helping their trees grow. Each leaf contains a pigment called chlorophyll. Chlorophyll absorbs the Sun’s rays and helps turn sunlight into food and energy for the tree. It is also what gives a plant its green color."
         },
         {
           "type": "image",
-          "url": "https://adamthorne.com/api/lessons/images/woman-balance.jpg",
-          "alt": "A woman holds empty scales in a quiet interior with a judgment scene behind her.",
-          "caption": "Empty scales and the judgment scene behind the woman create interpretive tension."
+          "url": "https://adamthorne.com/api/lessons/images/fall-leaves.jpg",
+          "alt": "Leaves on one branch change from green through yellow and orange to red.",
+          "caption": "When chlorophyll breaks down, other pigments that were already in the leaf become visible."
         },
         {
           "type": "heading",
-          "text": "Pearls, gold, and possible coins"
+          "text": "The colors were already there"
         },
         {
           "type": "paragraph",
-          "text": "The table still matters even though the scale is empty. Open boxes, strands of pearls, and a gold chain sit beneath the woman’s hands. Some early descriptions also imagined coins or gold inside the pans, but the National Gallery’s examination does not support that reading. The visible valuables belong together on the table rather than appearing as separate items ready to be measured. They establish a world of possession, beauty, and exchange. What they symbolize is less certain. Pearls could suggest wealth and pride, but in Christian imagery they could also carry positive associations such as purity or salvation."
+          "text": "When temperatures drop and there is less daylight, a tree begins conserving the energy it generated during spring and summer. One way it saves energy for winter is by dropping its leaves. As autumn progresses, the tree sends a substance called an enzyme to each leaf. The enzyme takes apart the chlorophyll pigments."
+        },
+        {
+          "type": "paragraph",
+          "text": "Once chlorophyll breaks down, other pigments that were not visible before go on display. Every tree has a different combination of remaining pigments, which gives its leaves their particular colors. Carotene is the pigment responsible for orange leaves. It is the same pigment that makes a carrot orange."
         },
         {
           "type": "heading",
-          "text": "A room shaped by light"
+          "text": "Weather changes the brightness"
         },
         {
           "type": "paragraph",
-          "text": "**Light enters from the window at the left.** A yellow curtain warms it before it crosses the gray wall, touches the woman’s face and fingers, and catches the white trim of her jacket. Much of the room remains in shadow. The result is not a theatrical spotlight but a gradual path that leads from window to hand to balance. A mirror hangs near the window, although it is easy to miss. It may simply be a household object. It has also been read as an invitation to self-knowledge, because a mirror returns the viewer’s own appearance."
-        },
-        {
-          "type": "heading",
-          "text": "The painting behind the woman"
+          "text": "Temperature and rainfall affect how bright fall colors become. More rain can make the colors pop, while a cool fall makes red maple leaves appear brighter. After chlorophyll has broken down, the tree takes the last nutrients from the leaves and absorbs them back into its branches and trunk before the leaves fall."
         },
         {
           "type": "paragraph",
-          "text": "**The painting behind the woman shows the Last Judgment.** Christ appears high in the dark picture, while figures below rise, turn, and gesture. Vermeer aligns the woman near its central axis: her head falls below Christ, and her raised hand meets the lower corner of the frame. The judgment scene fills much of the upper right, while the ordinary room occupies the foreground. A private domestic pause and a vast religious reckoning therefore share the same field of view. The woman’s small balance echoes the larger idea of judging actions and souls."
-        },
-        {
-          "type": "heading",
-          "text": "Composition holds the tension"
-        },
-        {
-          "type": "paragraph",
-          "text": "The arrangement feels stable without becoming rigid. Vertical edges—the window, wall corner, picture frame, and woman’s body—meet the table’s horizontals and the diagonals of her arms, cloth, and incoming light. Her head and hand form the psychological center, but the balance hangs in a pocket of pale wall where its thin metal remains visible. The dark rectangle behind her gives her cap and jacket stronger contrast. Across the table, boxes, fabric, and jewelry create a curved sequence that returns the eye toward her hands. Empty wall and crowded tabletop balance one another just as light and shadow do."
-        },
-        {
-          "type": "paragraph",
-          "text": "The object is itself intimate: **The painting is oil on canvas, dated about 1664.** Its painted surface is roughly forty by thirty-six centimeters, small enough to reward close viewing. Technical study found a fine woven canvas, a warm ground, and a painted sketch rather than a detected drawn outline. Infrared imaging revealed the change to the balance, while later conservation removed discolored varnish and overpaint. Those findings describe Vermeer’s materials and decisions; they do not, by themselves, settle the story he wanted viewers to tell."
-        },
-        {
-          "type": "heading",
-          "text": "Several meanings remain possible"
-        },
-        {
-          "type": "paragraph",
-          "text": "One influential reading treats the scene as an argument for moderation. The woman stands calmly between material riches and a reminder of final judgment. Her empty, level scale suggests the careful weighing of choices rather than greed. In this interpretation, she examines her conscience and seeks an inner balance. Another tradition sees the pearls, mirror, and jewelry as signs of vanitas: worldly beauty is temporary, and judgment will outlast it. Yet the woman’s serenity does not look like panic or punishment, so the scene can also appear positive—a model of thoughtful self-command."
-        },
-        {
-          "type": "paragraph",
-          "text": "Other proposals go further. Some viewers have wondered whether the woman is pregnant, while others explain the fullness of her clothing as seventeenth-century fashion. If she is pregnant, she has sometimes been connected to the Virgin Mary standing before the future judgment of Christ. That association is possible within period religious culture, but the painting cannot confirm her pregnancy or identity. A more ordinary interpretation is also available: she may be testing an empty balance before weighing household valuables. Vermeer could allow a familiar task to carry moral associations without turning the woman into a single named figure."
-        },
-        {
-          "type": "heading",
-          "text": "Evidence before inference"
-        },
-        {
-          "type": "paragraph",
-          "text": "**Observation describes what is visible; interpretation proposes what it means.** We can observe the empty pans, pearls and gold chain, left-hand window, mirror, blue jacket, and Last Judgment. Technical imaging also shows that Vermeer changed the balance’s position. From those facts, a viewer may infer moderation, self-examination, vanity, domestic care, Marian symbolism, or some combination. The strength of an interpretation depends on how many details it explains, how well it fits the historical setting, and whether it avoids treating a possibility as proof."
-        },
-        {
-          "type": "heading",
-          "text": "Why the ambiguity matters"
-        },
-        {
-          "type": "paragraph",
-          "text": "**Ambiguity keeps several evidence-based readings in play.** If the pans clearly contained gold, the action would be narrower. Because they are empty, the balance can be a practical tool, a visual center, and a metaphor at once. The woman’s calm expression also resists a simple moral verdict. She may be choosing, reflecting, preparing, or merely waiting. Vermeer gives enough evidence to make interpretation disciplined but not enough to make it final. The viewer must perform a version of the pictured action: hold competing possibilities in balance, test their weight, and resist forcing the scale too quickly to one side."
+          "text": "Source: National Park Service, Acadia National Park, “Why Do Leaves Change Colors in the Fall.” The current Steady Days app loads the public NPS page directly with Mozilla Reader."
         }
       ],
       "questions": [
         {
-          "prompt": "What did technical examination indicate about the scale?",
+          "prompt": "Which pigment gives a plant its green color?",
           "options": [
-            "The balance pans are empty.",
-            "The left pan holds a gold coin.",
-            "Both pans are filled with pearls.",
-            "The balance was painted out completely."
+            "chlorophyll",
+            "carotene",
+            "carbon dioxide",
+            "lecithin"
           ],
           "correctIndex": 0,
-          "explanation": "The bright marks behave like reflected light rather than painted gold or pearls."
+          "explanation": "Chlorophyll absorbs sunlight and makes leaves look green."
         },
         {
-          "prompt": "Where does the room’s light come from?",
+          "prompt": "What does chlorophyll help turn sunlight into?",
           "options": [
-            "Light enters from the window at the left.",
-            "Light rises from a candle under the table.",
-            "Light comes from the Last Judgment painting.",
-            "Light enters through a door at the right."
+            "food and energy",
+            "rain and wind",
+            "bark and roots",
+            "orange pigment"
           ],
           "correctIndex": 0,
-          "explanation": "The left window sends softened light across the wall, face, hand, and balance."
+          "explanation": "Chlorophyll supports the process that produces food and energy for the tree."
         },
         {
-          "prompt": "What subject appears in the picture on the back wall?",
+          "prompt": "What takes apart chlorophyll pigments in autumn?",
           "options": [
-            "The painting behind the woman shows the Last Judgment.",
-            "The painting behind the woman shows a harbor.",
-            "The painting behind the woman shows a family meal.",
-            "The painting behind the woman shows a flower market."
+            "an enzyme",
+            "a prism",
+            "aerosols",
+            "cocoa butter"
           ],
           "correctIndex": 0,
-          "explanation": "The background image places an eternal judgment beside the woman’s small balance."
+          "explanation": "The tree sends an enzyme that breaks chlorophyll down."
         },
         {
-          "prompt": "What are the work’s material and approximate date?",
+          "prompt": "Which pigment is responsible for orange leaves and carrots?",
           "options": [
-            "The painting is oil on canvas, dated about 1664.",
-            "The painting is watercolor on paper, dated about 1500.",
-            "The painting is fresco on plaster, dated about 1800.",
-            "The painting is tempera on wood, dated about 1400."
+            "carotene",
+            "chlorophyll",
+            "melanin",
+            "Prussian blue"
           ],
           "correctIndex": 0,
-          "explanation": "The National Gallery catalogs the work as an oil painting on canvas from around 1664."
+          "explanation": "Carotene produces the familiar orange color in both leaves and carrots."
         },
         {
-          "prompt": "Why is the article careful to separate observation from interpretation?",
+          "prompt": "What can make red maple leaves look brighter?",
           "options": [
-            "Observation describes what is visible; interpretation proposes what it means.",
-            "Observation and interpretation are always identical.",
-            "Interpretation can ignore the objects in the painting.",
-            "Observation proves Vermeer’s private thoughts."
+            "a cool fall",
+            "less rainfall in every season",
+            "more daylight",
+            "warmer nights"
           ],
           "correctIndex": 0,
-          "explanation": "Visible details constrain a reading, but they do not prove one final symbolic intention."
+          "explanation": "The NPS article says a cool fall brightens red maple leaves."
         }
       ]
     },
@@ -3526,7 +3375,7 @@
       "level": "deep",
       "minutes": 8,
       "thumbnail": "https://adamthorne.com/api/lessons/images/japanese-woodcuts.jpg",
-      "sourceURL": "https://www.metmuseum.org/met-publications/the-great-wave-the-influence-of-japanese-woodcuts-on-french-prints",
+      "originalURL": "https://www.metmuseum.org/met-publications/the-great-wave-the-influence-of-japanese-woodcuts-on-french-prints",
       "blocks": [
         {
           "type": "heading",
@@ -3727,7 +3576,7 @@
       ],
       "minutes": 13,
       "thumbnail": "https://adamthorne.com/api/lessons/images/vermeer-technique.jpg",
-      "sourceURL": "https://www.nga.gov/research/publications/online-editions/dutch-paintings-seventeenth-century/woman-holding-balance-c",
+      "originalURL": "https://www.nga.gov/research/publications/online-editions/dutch-paintings-seventeenth-century/woman-holding-balance-c",
       "blocks": [
         {
           "type": "heading",

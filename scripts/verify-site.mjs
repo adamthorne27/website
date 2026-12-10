@@ -26,10 +26,10 @@ const lessonDate = '2026-12-10';
 const lessonRoot = 'api/lessons';
 const lessonImages = [
 	'gravitational-waves', 'ocean-currents', 'ligo', 'first-gw-detection',
-	'maersk-fuel', 'china-trade', 'shipping-map', 'freight-rates',
+	'maersk-fuel', 'china-trade', 'shipping-map', 'blue-sky',
 	'embedding-space', 'product-options', 'rows-backtests', 'leap-vla',
 	'retrieval-practice', 'interleaving', 'learning-techniques', 'spacing-effects',
-	'great-wave', 'woman-balance', 'japanese-woodcuts', 'vermeer-technique',
+	'great-wave', 'fall-leaves', 'japanese-woodcuts', 'vermeer-technique',
 ];
 const sourceImages = [
 	'ligo-gw150914-figure-1.png', 'ligo-gw150914-figure-2.png',
@@ -37,7 +37,7 @@ const sourceImages = [
 	'vermeer-woman-holding-a-balance.jpg',
 ];
 const readingBands = {
-	light: [700, 900],
+	light: [250, 900],
 	standard: [1000, 1300],
 	deep: [1400, 1800],
 	technical: [2000, 2800],
@@ -52,9 +52,10 @@ assert.deepEqual(lessonFeed.articles.map((article) => article.id), lessonImages,
 assert.equal(new Set(lessonFeed.articles.map((article) => article.id)).size, lessonFeed.articles.length, 'Lesson IDs must be unique');
 for (const article of lessonFeed.articles) {
 	assert.ok(article.id && article.title && article.summary, 'Each lesson needs an ID, title, and summary');
-	const sourceURL = new URL(article.sourceURL);
-	assert.equal(sourceURL.protocol, 'https:', `${article.id} sourceURL must use HTTPS`);
-	assert.ok(sourceURL.hostname && !sourceURL.username && !sourceURL.password, `${article.id} sourceURL must be public`);
+	const citationURL = new URL(article.sourceURL ?? article.originalURL);
+	assert.equal(citationURL.protocol, 'https:', `${article.id} citation URL must use HTTPS`);
+	assert.ok(citationURL.hostname && !citationURL.username && !citationURL.password, `${article.id} citation URL must be public`);
+	if (article.sourceURL) assert.notEqual(citationURL.pathname.toLowerCase().split('.').pop(), 'pdf', `${article.id} must use reader-compatible HTML, not a PDF`);
 	assert.ok(Number.isInteger(article.minutes) && article.minutes > 0, 'Each lesson needs a positive integer reading time');
 	assert.ok(Array.isArray(article.interests) && article.interests.length > 0, 'Each lesson needs at least one interest');
 	assert.ok(article.blocks.some((block) => block.type === 'paragraph' && block.text), 'Each lesson needs a paragraph');
@@ -103,6 +104,8 @@ for (const article of lessonFeed.articles) {
 		await access(path.join('dist', decodeURIComponent(url.pathname.slice(1))));
 	}
 }
+assert.equal(lessonFeed.articles.find((article) => article.id === 'blue-sky')?.sourceURL, 'https://spaceplace.nasa.gov/blue-sky/en/', 'The blue-sky light read must use its tested NASA HTML page');
+assert.equal(lessonFeed.articles.find((article) => article.id === 'fall-leaves')?.sourceURL, 'https://www.nps.gov/articles/why-do-leaves-change-in-the-fall.htm', 'The fall-leaves light read must use its tested NPS HTML page');
 for (const name of lessonImages) {
 	const image = await readFile(path.join('dist', lessonRoot, 'images', `${name}.jpg`));
 	assert.deepEqual([...image.subarray(0, 3)], [255, 216, 255], `${name}.jpg must be a JPEG file`);
