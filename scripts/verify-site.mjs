@@ -25,6 +25,7 @@ for (const asset of ['favicon.svg', 'robots.txt', 'portfolio-preview-2026-10.jpg
 const lessonDate = '2026-12-10';
 const lessonRoot = 'api/lessons';
 const lessonImages = ['strings', 'strings-detail', 'moon', 'moon-detail', 'space', 'space-detail', 'spin', 'spin-detail'];
+await access(path.join('dist', 'api', '.htaccess'));
 for (const asset of ['index.php', '.htaccess', `days/${lessonDate}.json`, ...lessonImages.map((name) => `images/${name}.png`)]) {
 	await access(path.join('dist', lessonRoot, asset));
 }
