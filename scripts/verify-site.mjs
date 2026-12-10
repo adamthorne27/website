@@ -14,7 +14,7 @@ async function filesUnder(directory) {
 const routes = ['index.html', 'obsessions/index.html', 'obsessions/autoencoders/index.html'];
 const standaloneRoute = '68-61-70-70-79-20-61-6e-6e-69-76-65-72-73-61-72-79/index.html';
 const files = (await filesUnder('dist')).map((file) => path.relative('dist', file));
-assert.deepEqual(files.filter((file) => file.endsWith('.html')).sort(), [...routes, standaloneRoute].sort(), 'Only the approved pages belong in the upload');
+assert.deepEqual(files.filter((file) => file.endsWith('.html')).sort(), [...routes, standaloneRoute, 'steadydays/privacy/index.html', 'steadydays/support/index.html'].sort(), 'Only the approved pages belong in the upload');
 assert.deepEqual(files.filter((file) => file.endsWith('.pdf')), ['Adam_Thorne_PINN_Paper.pdf'], 'Do not publish the private resume');
 assert.ok(!files.some((file) => /^(mockup|designs|projects)\//.test(file)), 'Design previews must stay outside the upload');
 
