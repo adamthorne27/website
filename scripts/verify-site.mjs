@@ -24,23 +24,26 @@ for (const asset of ['favicon.svg', 'robots.txt', 'portfolio-preview-2026-10.jpg
 
 const lessonDate = '2026-12-10';
 const lessonRoot = 'api/lessons';
-const lessonImages = ['strings', 'strings-detail', 'moon', 'moon-detail', 'space', 'space-detail', 'spin', 'spin-detail'];
+const lessonImages = [
+	'gravitational-waves', 'ocean-currents', 'ligo', 'first-gw-detection',
+	'maersk-fuel', 'china-trade', 'shipping-map', 'freight-rates',
+	'embedding-space', 'product-options', 'rows-backtests', 'leap-vla',
+	'retrieval-practice', 'interleaving', 'learning-techniques', 'spacing-effects',
+	'great-wave', 'woman-balance', 'japanese-woodcuts', 'vermeer-technique',
+];
 for (const asset of ['index.php', '.htaccess', `days/${lessonDate}.json`, ...lessonImages.map((name) => `images/${name}.png`)]) {
 	await access(path.join('dist', lessonRoot, asset));
 }
 
 const lessonFeed = JSON.parse(await readFile(path.join('dist', lessonRoot, 'days', `${lessonDate}.json`), 'utf8'));
-const answerEvidence = {
-	strings: ['timbre', 'third harmonic is 660 hertz', 'stationary points called nodes', 'close to the bridge', 'bridge transfers the string’s vibration'],
-	moon: ['different fractions of its sunlit half', 'visible bright portion is growing', 'one quarter of the way', 'during a lunar eclipse', 'about 29.5 days'],
-	space: ['background around the mug—and the opening enclosed by its handle—is negative space', 'opening inside the handle', 'legs may be too far apart', 'enclosed or partly enclosed space inside a letter is called a counter', 'more open interior spaces'],
-	spin: ['weight pulls downward', 'magnus effect', 'off-center strike creates a turning effect called torque', 'spin axis is mostly vertical', 'usual curve reverses too'],
-};
 assert.equal(lessonFeed.date, lessonDate, 'The published lesson feed must match its filename');
-assert.equal(lessonFeed.articles.length, 4, 'Publish the complete four-story reading list');
+assert.deepEqual(lessonFeed.articles.map((article) => article.id), lessonImages, 'Publish all twenty readings in the supplied order');
 assert.equal(new Set(lessonFeed.articles.map((article) => article.id)).size, lessonFeed.articles.length, 'Lesson IDs must be unique');
 for (const article of lessonFeed.articles) {
 	assert.ok(article.id && article.title && article.summary, 'Each lesson needs an ID, title, and summary');
+	const sourceURL = new URL(article.sourceURL);
+	assert.equal(sourceURL.protocol, 'https:', `${article.id} sourceURL must use HTTPS`);
+	assert.ok(sourceURL.hostname && !sourceURL.username && !sourceURL.password, `${article.id} sourceURL must be public`);
 	assert.ok(Number.isInteger(article.minutes) && article.minutes > 0, 'Each lesson needs a positive integer reading time');
 	assert.ok(Array.isArray(article.interests) && article.interests.length > 0, 'Each lesson needs at least one interest');
 	assert.ok(article.blocks.some((block) => block.type === 'paragraph' && block.text), 'Each lesson needs a paragraph');
@@ -50,15 +53,14 @@ for (const article of lessonFeed.articles) {
 	const normalizedText = readingText.toLowerCase().replaceAll('*', '');
 	const wordCount = readingText.match(/[\p{L}\p{N}]+(?:[’'-][\p{L}\p{N}]+)*/gu)?.length ?? 0;
 	assert.equal(article.minutes, Math.ceil(wordCount / 200), `${article.id} reading time must use 200 words per minute`);
-	assert.equal(answerEvidence[article.id]?.length, 5, `${article.id} needs evidence for every answer`);
-	for (const evidence of answerEvidence[article.id]) {
-		assert.ok(normalizedText.includes(evidence), `${article.id} answer evidence is missing from the reading: ${evidence}`);
-	}
+	assert.ok(['light', 'standard', 'deep', 'technical'].includes(article.level), `${article.id} needs a valid reading level`);
 	for (const question of article.questions) {
 		assert.ok(question.prompt && question.explanation, 'Each lesson question needs a prompt and explanation');
 		assert.ok(question.options.length >= 2 && question.options.length <= 6, 'Each question needs two to six options');
 		assert.equal(new Set(question.options).size, question.options.length, 'Question options must be distinct');
 		assert.ok(Number.isInteger(question.correctIndex) && question.correctIndex >= 0 && question.correctIndex < question.options.length, 'Question answer index is invalid');
+		const answer = question.options[question.correctIndex].toLowerCase().replaceAll('*', '');
+		assert.ok(normalizedText.includes(answer), `${article.id} correct answer is not stated in the reading: ${answer}`);
 	}
 	const imageURLs = [article.thumbnail, ...article.blocks.filter((block) => block.type === 'image').map((block) => block.url)];
 	for (const source of imageURLs) {

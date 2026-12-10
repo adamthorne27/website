@@ -2,116 +2,2293 @@
   "date": "2026-12-10",
   "articles": [
     {
-      "id": "strings",
-      "title": "Why a guitar sounds like a guitar",
-      "summary": "A plucked string makes a family of vibrations, then the bridge and wooden body turn them into the sound we recognize.",
-      "thumbnail": "https://adamthorne.com/api/lessons/images/strings.png",
-      "interests": ["Music", "Science"],
-      "minutes": 3,
+      "id": "gravitational-waves",
+      "title": "When space itself ripples",
+      "summary": "How colliding black holes can stretch space and leave a signal that reaches Earth billions of years later.",
+      "interests": [
+        "Science",
+        "Easy"
+      ],
+      "level": "light",
+      "minutes": 2,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/gravitational-waves.png",
       "blocks": [
-        {"type": "paragraph", "text": "A guitar and a piano can play the same A at the same loudness, yet you identify them almost immediately. The quality that distinguishes sounds with the same pitch and loudness is called **timbre**. Timbre comes partly from the mixture of frequencies in a note and partly from how that mixture changes from the instant the note begins until it fades."},
-        {"type": "heading", "text": "One string makes a family of frequencies"},
-        {"type": "paragraph", "text": "When you pluck a guitar string, waves travel toward both fixed ends and reflect. Only certain repeating patterns fit between those ends. In the simplest pattern, the whole string moves as one broad arc while both ends remain still. That is the **fundamental**, or first harmonic, and it usually determines the pitch you hear."},
-        {"type": "paragraph", "text": "The string can also vibrate in two halves, three thirds and still smaller sections at the same time. These patterns have stationary points called **nodes**. For an ideal fixed string, their frequencies are whole-number multiples of the fundamental. If the fundamental is 220 hertz, the second harmonic is 440 hertz and the third harmonic is 660 hertz. Your ear receives all of these motions added together, not as separate notes."},
-        {"type": "image", "url": "https://adamthorne.com/api/lessons/images/strings-detail.png", "alt": "Three standing-wave patterns on a fixed string, showing one, two and three vibrating sections.", "caption": "The fundamental and the next two harmonics fit one, two and three half-wavelengths between the fixed ends."},
-        {"type": "heading", "text": "Where you pluck changes the color"},
-        {"type": "paragraph", "text": "The plucking point changes the relative strength of the harmonics. Pluck near the middle and the motion is dominated by lower patterns, producing a rounder sound. Pluck close to the bridge and higher harmonics become more prominent, producing a brighter, sharper sound. The fundamental pitch can stay nearly the same while the timbre changes."},
-        {"type": "paragraph", "text": "The beginning of the note matters too. Musicians call this opening the **attack**. A pick scraping and releasing a string produces a brief burst that differs from a fingertip release or a piano hammer strike. Because the strengths of different frequencies change during this opening moment, the attack gives your brain an especially useful clue about which instrument is playing."},
-        {"type": "heading", "text": "The wooden body joins in"},
-        {"type": "paragraph", "text": "A bare string moves little air, so it is quiet by itself. On an acoustic guitar, the **bridge** transfers the string’s vibration to the soundboard, the large wooden top. The soundboard moves a much greater area of air. The body and enclosed air also have their own resonances, strengthening some frequency ranges more than others. The sound you hear is therefore not the string alone: it is the string, bridge, wood and air responding together."},
-        {"type": "quote", "text": "Try the same fretted note twice: once near the middle of the string and once near the bridge. Listen for the pitch that stays put and the brightness that changes."}
+        {
+          "type": "paragraph",
+          "text": "Imagine drawing dots on a rubber sheet and then gently stretching the sheet. The dots move farther apart even though they have not crawled across the surface. A **gravitational wave** does something related: it is a moving ripple in space itself. As the ripple passes, distances are squeezed in one direction and stretched in another. The effect is invisible, and by the time a wave reaches Earth it is extraordinarily small."
+        },
+        {
+          "type": "heading",
+          "text": "What makes the ripple?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Albert Einstein predicted gravitational waves more than a century ago. Moving masses can create them, but a detectable wave usually needs a violent event involving enormous objects moving very quickly. Possible sources include an uneven stellar explosion, two massive stars orbiting one another, or two black holes spiraling together and merging. The disturbance then travels outward at the **speed of light**, about 186,000 miles per second."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/gravitational-waves.png",
+          "alt": "Two black holes circling one another while rings spread outward through space.",
+          "caption": "Orbiting and merging black holes can send gravitational waves across the universe."
+        },
+        {
+          "type": "paragraph",
+          "text": "The strongest sources are usually very far away. Their waves spread as they cross the universe, so the stretching and squeezing can be extremely weak when it arrives here. That is why scientists need instruments able to notice a change far smaller than anything your eyes could see."
+        },
+        {
+          "type": "heading",
+          "text": "A ruler made of laser light"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Laser Interferometer Gravitational-Wave Observatory, or **LIGO**, uses two observatories, one in Louisiana and one in Washington. Each site has two arms arranged at right angles, and each arm is more than 2 miles, or 4 kilometers, long. Lasers travel down the arms, reflect from mirrors and return. A passing gravitational wave changes the arm lengths by a tiny amount. By comparing the returning laser light, LIGO can measure that change."
+        },
+        {
+          "type": "heading",
+          "text": "A message 1.3 billion years old"
+        },
+        {
+          "type": "paragraph",
+          "text": "In **2015**, LIGO made the first direct detection of gravitational waves. The signal came from two black holes that collided about **1.3 billion years earlier**. The waves had been traveling across space all that time before reaching Earth. This detection gave astronomers a new way to study the universe. Telescopes learn from light; gravitational-wave observatories can learn from motions that shake space itself, including events that may produce little or no visible light."
+        },
+        {
+          "type": "quote",
+          "text": "A gravitational-wave detector does not watch an object move across the sky. It listens for space changing the length of its own measuring arms."
+        }
       ],
       "questions": [
-        {"prompt": "What is the quality that distinguishes sounds with the same pitch and loudness?", "options": ["Tempo", "Timbre", "Rhythm"], "correctIndex": 1, "explanation": "The reading defines timbre as the quality that distinguishes sounds with the same pitch and loudness."},
-        {"prompt": "What is the third harmonic of a 220 Hz fundamental?", "options": ["220 Hz", "440 Hz", "660 Hz"], "correctIndex": 2, "explanation": "For an ideal fixed string, the third harmonic is three times the 220 Hz fundamental."},
-        {"prompt": "What are stationary points on a vibrating string called?", "options": ["Nodes", "Bridges", "Sound holes"], "correctIndex": 0, "explanation": "The reading identifies stationary points in the vibration patterns as nodes."},
-        {"prompt": "Where should you pluck to make higher harmonics more prominent?", "options": ["Close to the bridge", "Exactly over the sound hole", "At either fixed end"], "correctIndex": 0, "explanation": "Plucking close to the bridge emphasizes higher harmonics and produces a brighter sound."},
-        {"prompt": "Which part transfers string vibration to an acoustic guitar’s soundboard?", "options": ["The tuning peg", "The bridge", "The fret marker"], "correctIndex": 1, "explanation": "The bridge carries the string’s vibration into the soundboard."}
+        {
+          "prompt": "What is a gravitational wave?",
+          "options": [
+            "a moving ripple in space itself",
+            "A beam of visible light",
+            "A stream of falling stars"
+          ],
+          "correctIndex": 0,
+          "explanation": "The reading defines a gravitational wave as a moving ripple in space itself."
+        },
+        {
+          "prompt": "How fast do gravitational waves travel?",
+          "options": [
+            "At the speed of sound",
+            "speed of light",
+            "At the speed of an orbiting planet"
+          ],
+          "correctIndex": 1,
+          "explanation": "The ripple travels outward at the speed of light."
+        },
+        {
+          "prompt": "Why are gravitational waves difficult to detect at Earth?",
+          "options": [
+            "extremely weak when it arrives here",
+            "They only arrive during daylight",
+            "They stop before entering the atmosphere"
+          ],
+          "correctIndex": 0,
+          "explanation": "Distant waves spread across the universe and produce only tiny changes by the time they arrive."
+        },
+        {
+          "prompt": "What does LIGO measure when a gravitational wave passes?",
+          "options": [
+            "changes the arm lengths by a tiny amount",
+            "A sudden change in air temperature",
+            "The color of a black hole"
+          ],
+          "correctIndex": 0,
+          "explanation": "Lasers and mirrors reveal a tiny change in LIGO's arm lengths."
+        },
+        {
+          "prompt": "What created the waves in LIGO's first direct detection in 2015?",
+          "options": [
+            "two black holes that collided",
+            "A planet crossing the Sun",
+            "A comet entering Earth's atmosphere"
+          ],
+          "correctIndex": 0,
+          "explanation": "The 2015 signal came from two black holes that had collided about 1.3 billion years earlier."
+        }
+      ],
+      "sourceURL": "https://spaceplace.nasa.gov/gravitational-waves/en/"
+    },
+    {
+      "id": "ocean-currents",
+      "title": "What keeps the ocean moving?",
+      "summary": "Wind moves the surface, while temperature and salt help drive the deep ocean.",
+      "interests": [
+        "Science",
+        "Medium"
+      ],
+      "minutes": 2,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/ocean-currents.png",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The ocean is not a giant bowl of still water. It contains organized streams called **currents**. Some currents last only a short time or cross a small area. Others form enormous routes that can take centuries to carry water around the planet. Scientists group this motion into two broad systems: surface circulation in the ocean’s upper layer and deep circulation near the seafloor."
+        },
+        {
+          "type": "heading",
+          "text": "Wind starts the surface moving"
+        },
+        {
+          "type": "paragraph",
+          "text": "Most large surface currents begin with global winds. The Sun heats Earth unevenly, helping create the pressure differences that keep those wind systems moving. As wind pushes across the sea, friction transfers some of the wind’s motion to the water. The resulting current does not simply follow a straight line. Earth’s rotation produces the **Coriolis effect**, and continents or islands redirect water that reaches them. Together, wind direction, Earth’s rotation, and the position of land shape the major surface-current patterns."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/ocean-currents.png",
+          "alt": "A cutaway view of the ocean showing wind-driven surface water and denser water sinking into a deep current.",
+          "caption": "Surface and deep currents are connected parts of a moving ocean."
+        },
+        {
+          "type": "heading",
+          "text": "Density drives water through the deep"
+        },
+        {
+          "type": "paragraph",
+          "text": "Deep currents can begin when water masses have different densities. Temperature and salinity—the amount of dissolved salt—both change density. Colder water is generally denser than warmer water, and saltier water is generally denser than fresher water. When surface water becomes cold and salty enough, it can sink and help set deep water in motion. This density-driven movement is called **thermohaline circulation**: *thermo* refers to temperature and *haline* refers to salt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Deep circulation does more than move water. It transports heat, oxygen, and nutrients through the ocean. Surface and deep motion also connect through upwelling, where deeper water rises toward the surface. Near coasts, tides can create horizontal tidal currents as water levels rise and fall. Storms and underwater earthquakes can generate powerful temporary flows too."
+        },
+        {
+          "type": "heading",
+          "text": "Shape can make a current stronger"
+        },
+        {
+          "type": "paragraph",
+          "text": "The seafloor and coastline can squeeze or steer moving water. If a broad flow is forced through a narrow opening, the same moving water is concentrated into less space and the current can become much faster. Ridges, seamounts, channels, and coastlines therefore affect where currents travel and how strong they become. These changes matter to organisms that depend on moving oxygen or food, and to researchers placing instruments on the seafloor."
+        },
+        {
+          "type": "quote",
+          "text": "An ocean current is the result of several forces working together: wind, rotation, density, gravity, tides, and the shape of the ocean basin."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What are the ocean’s two broad current systems?",
+          "options": [
+            "surface circulation in the ocean’s upper layer and deep circulation near the seafloor",
+            "Warm circulation and storm circulation",
+            "Coastal circulation and river circulation"
+          ],
+          "correctIndex": 0,
+          "explanation": "The reading divides ocean motion into surface circulation and deep circulation."
+        },
+        {
+          "prompt": "What begins most large surface currents?",
+          "options": [
+            "global winds",
+            "Underwater volcanoes",
+            "Moonlight"
+          ],
+          "correctIndex": 0,
+          "explanation": "Global wind systems push on the ocean’s upper layer."
+        },
+        {
+          "prompt": "Which two properties drive thermohaline circulation?",
+          "options": [
+            "Wave height and rainfall",
+            "Temperature and salinity",
+            "Depth and sunlight"
+          ],
+          "correctIndex": 1,
+          "explanation": "Temperature and salinity change seawater density."
+        },
+        {
+          "prompt": "What does deep circulation transport through the ocean?",
+          "options": [
+            "heat, oxygen, and nutrients",
+            "Only sand",
+            "Only fresh water"
+          ],
+          "correctIndex": 0,
+          "explanation": "The reading explicitly names heat, oxygen, and nutrients."
+        },
+        {
+          "prompt": "What can happen when a broad current enters a narrow opening?",
+          "options": [
+            "the current can become much faster",
+            "It always stops",
+            "It becomes fresh water"
+          ],
+          "correctIndex": 0,
+          "explanation": "Confining moving water to less space can strengthen the current."
+        }
+      ],
+      "sourceURL": "https://oceanexplorer.noaa.gov/ocean-fact/currents/",
+      "level": "standard"
+    },
+    {
+      "id": "ligo",
+      "title": "How LIGO rules out a local shake",
+      "summary": "Two distant detectors turn timing, matching waveforms, and noise monitors into a test for signals from space.",
+      "interests": [
+        "Science",
+        "Deep"
+      ],
+      "level": "deep",
+      "minutes": 3,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/ligo.png",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A gravitational wave changes distance by an almost unimaginable amount. Each LIGO detector measures that change with two perpendicular, 4-kilometer arms. Laser light is split between the arms, reflected by suspended mirrors, and recombined. If one arm becomes slightly longer while the other becomes slightly shorter, the returning light pattern changes. The detector records that pattern as a possible signal."
+        },
+        {
+          "type": "heading",
+          "text": "One signal, two places"
+        },
+        {
+          "type": "paragraph",
+          "text": "The difficulty is that Earth is noisy. Traffic, wind, earthquakes, aircraft, farming, and activity inside the instrument can also disturb a detector. A single unusual trace therefore does not automatically mean that something happened in space. LIGO uses two observatories: one at Hanford, Washington, and one at Livingston, Louisiana. They are 3,002 kilometers apart, far enough that most local disturbances affect only one site."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/ligo.png",
+          "alt": "A map linking the LIGO detectors in Washington and Louisiana, with a gravitational-wave trace shown at both sites.",
+          "caption": "A cosmic wave can cross both distant detectors; a nearby truck or gust of wind usually cannot."
+        },
+        {
+          "type": "paragraph",
+          "text": "When a candidate appears, researchers compare the data streams. A real gravitational wave should produce related waveforms in both instruments, after accounting for their different orientations. Local vibration at Hanford should not create the same pattern in Louisiana. This cross-site agreement is the first powerful filter: mismatched events are treated as noise rather than evidence of a shared cosmic cause."
+        },
+        {
+          "type": "heading",
+          "text": "The ten-millisecond boundary"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gravitational waves travel at the speed of light. Given the separation between the two sites, a wave can take at most about 10 milliseconds to travel from one detector to the other. If two similar traces arrive more than 10 milliseconds apart, they cannot be the same passing gravitational wave. If they arrive within that window, the delay is physically possible and can also help constrain where the source lies in the sky."
+        },
+        {
+          "type": "heading",
+          "text": "Interrogate the noise"
+        },
+        {
+          "type": "paragraph",
+          "text": "Timing alone is not enough. Each site continuously measures its surroundings with instruments including seismometers, magnetometers, and microphones. If a candidate lines up with ground motion, a magnetic disturbance, or sound recorded near one detector, analysts can identify a local explanation. They also compare the candidate with waveforms predicted from general relativity for events such as merging black holes."
+        },
+        {
+          "type": "paragraph",
+          "text": "The conclusion comes from several checks together: compatible traces at separated detectors, an arrival-time difference no greater than about 10 milliseconds, no convincing environmental cause, and agreement with a plausible gravitational-wave pattern. Researchers then estimate how often random noise could imitate that combination. Two detectors do not make false signals impossible, but they turn a mysterious bump into a testable claim."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What does each LIGO detector compare to sense a possible gravitational wave?",
+          "options": [
+            "Laser light is split between the arms, reflected by suspended mirrors, and recombined",
+            "Visible images from two telescopes",
+            "Air pressure inside two weather balloons"
+          ],
+          "correctIndex": 0,
+          "explanation": "The reading says laser light is split between two perpendicular arms, reflected, and recombined so a length change alters the light pattern."
+        },
+        {
+          "prompt": "Why are the Hanford and Livingston detectors useful for rejecting local vibration?",
+          "options": [
+            "most local disturbances affect only one site",
+            "Both detectors are underground",
+            "Local vibrations always travel faster than light"
+          ],
+          "correctIndex": 0,
+          "explanation": "The sites are 3,002 kilometers apart, so a nearby disturbance at one site usually does not create the same trace at the other."
+        },
+        {
+          "prompt": "What is the largest physically possible arrival-time gap between the two LIGO sites for one gravitational wave?",
+          "options": [
+            "at most about 10 milliseconds",
+            "About 10 seconds",
+            "About 10 minutes"
+          ],
+          "correctIndex": 0,
+          "explanation": "At light speed, crossing the distance between the sites takes at most about 10 milliseconds."
+        },
+        {
+          "prompt": "What can seismometers, magnetometers, and microphones reveal?",
+          "options": [
+            "a local explanation",
+            "The exact color of two merging black holes",
+            "The age of every star in the source galaxy"
+          ],
+          "correctIndex": 0,
+          "explanation": "Those monitors can connect a candidate with ground motion, magnetic activity, or sound at a detector site."
+        },
+        {
+          "prompt": "Is a similar trace in both detectors sufficient by itself to confirm a gravitational wave?",
+          "options": [
+            "The conclusion comes from several checks together",
+            "Yes; no other evidence is needed",
+            "Only if the traces are more than 10 milliseconds apart"
+          ],
+          "correctIndex": 0,
+          "explanation": "The reading states that the conclusion depends on several checks together, not cross-site similarity alone."
+        }
+      ],
+      "sourceURL": "https://www.ligo.caltech.edu/page/faq"
+    },
+    {
+      "id": "first-gw-detection",
+      "title": "Reading LIGO's first chirp",
+      "summary": "How Figure 1 turns two noisy detector traces into evidence for a black-hole merger.",
+      "interests": [
+        "Science",
+        "Technical"
+      ],
+      "level": "technical",
+      "minutes": 3,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/first-gw-detection.png",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "On September 14, 2015, the LIGO detectors in Livingston, Louisiana, and Hanford, Washington, measured the event now called **GW150914**. Each instrument recorded strain: a fractional change in length caused by a passing gravitational wave. The signal swept from about **35 to 250 hertz** in roughly two-tenths of a second. Its increasing frequency and amplitude form the distinctive **chirp** expected as two black holes spiral together, merge, and settle into one object."
+        },
+        {
+          "type": "heading",
+          "text": "What Figure 1 actually compares"
+        },
+        {
+          "type": "paragraph",
+          "text": "The top row of Figure 1 shows the measured strain after a 35–350 hertz band-pass filter and filters for strong instrumental lines. The wave reached Livingston first and Hanford **6.9 milliseconds later**. To compare their shapes visually, the researchers shifted the Hanford trace by that delay and inverted it because the two detectors have different orientations. Once aligned, the main oscillations rise and fall together even though each trace also contains detector noise."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/first-gw-detection.png",
+          "alt": "A technical reconstruction of Figure 1 with Hanford and Livingston strain traces, predicted waveforms, residuals, and rising-frequency time-frequency plots.",
+          "caption": "Figure 1 compares measured strain, numerical-relativity predictions, subtraction residuals, and the chirp's increasing frequency at both LIGO sites."
+        },
+        {
+          "type": "paragraph",
+          "text": "The second row makes the central test. Its solid curves are a **numerical-relativity waveform** calculated for a binary black hole with parameters consistent with the event. The gray regions are two independent signal reconstructions: one uses binary-black-hole templates, while the other builds a signal from flexible sine-Gaussian wavelets without assuming a specific astrophysical source. Both reconstructions follow the predicted curve through the rapid final cycles. This agreement matters because the model predicts an entire time-varying shape, not just one peak or one frequency."
+        },
+        {
+          "type": "heading",
+          "text": "Subtract the prediction"
+        },
+        {
+          "type": "paragraph",
+          "text": "A useful model should explain the structured part of the data. The third row therefore shows **residuals: the filtered detector data after the numerical-relativity waveform has been subtracted**. The obvious chirp is gone; what remains looks like background detector noise rather than another shared, organized waveform. The bottom row provides a different check: a time-frequency map shows power climbing upward in frequency as the merger approaches."
+        },
+        {
+          "type": "heading",
+          "text": "What the match supports"
+        },
+        {
+          "type": "paragraph",
+          "text": "The waveform's phase, amplitude, and frequency evolution let the collaboration infer a system of two black holes of about **36 and 29 solar masses**. The remnant was about **62 solar masses**, so roughly three solar masses of energy were carried away as gravitational waves. The event had a matched-filter signal-to-noise ratio of **24**. The case did not rest on a clean-looking picture alone: the same chirp appeared at two sites with the expected delay, matched a general-relativity calculation, and largely disappeared after that calculation was removed."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Which detector recorded GW150914 first?",
+          "options": [
+            "Livingston",
+            "Hanford",
+            "Both at exactly the same time"
+          ],
+          "correctIndex": 0,
+          "explanation": "The reading states that the wave reached Livingston first and Hanford 6.9 milliseconds later."
+        },
+        {
+          "prompt": "Why was the Hanford trace shifted and inverted in Figure 1?",
+          "options": [
+            "To compare their shapes visually",
+            "To remove every source of detector noise",
+            "To convert strain directly into black-hole mass",
+            "To increase the event's signal-to-noise ratio"
+          ],
+          "correctIndex": 0,
+          "explanation": "The time shift aligns the 6.9-millisecond delay, and the inversion accounts for the detectors' different orientations."
+        },
+        {
+          "prompt": "What do the solid curves in Figure 1's second row represent?",
+          "options": [
+            "numerical-relativity waveform",
+            "Unfiltered seismic motion",
+            "A map of the detectors' locations"
+          ],
+          "correctIndex": 0,
+          "explanation": "The solid curves are a numerical-relativity prediction for a compatible binary-black-hole system."
+        },
+        {
+          "prompt": "What is a residual in this comparison?",
+          "options": [
+            "the filtered detector data after the numerical-relativity waveform has been subtracted",
+            "The predicted waveform before it reaches a detector",
+            "The travel time between the two observatories"
+          ],
+          "correctIndex": 0,
+          "explanation": "The reading explicitly defines residuals as filtered data left after the numerical-relativity waveform is subtracted."
+        },
+        {
+          "prompt": "What trend appears in the time-frequency maps?",
+          "options": [
+            "power climbing upward in frequency as the merger approaches",
+            "The signal stays at one fixed frequency",
+            "The signal falls steadily toward zero frequency",
+            "The two detectors show unrelated frequency patterns"
+          ],
+          "correctIndex": 0,
+          "explanation": "The bottom row shows signal power climbing upward in frequency as the merger approaches."
+        }
+      ],
+      "sourceURL": "https://arxiv.org/abs/1602.03837"
+    },
+    {
+      "id": "maersk-fuel",
+      "title": "Why Cheaper Crude May Not Lower Shipping Fuel Costs Yet",
+      "summary": "Maersk expects transport-fuel costs to stay elevated into early 2027, even as the crude oil market improves.",
+      "interests": [
+        "News / geopolitics",
+        "Easy"
+      ],
+      "minutes": 2,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/maersk-fuel.png",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Maersk's warning"
+        },
+        {
+          "type": "paragraph",
+          "text": "Danish shipping company Maersk said on December 10 that it expects transport-fuel costs to remain elevated into the first quarter of 2027. The company made that forecast even though conditions in the crude oil market have begun to improve. This is an outlook, not a settled result: fuel costs could move differently if supply, refining, or geopolitical conditions change."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/maersk-fuel.png",
+          "alt": "A container ship traveling at sea with stacked cargo containers",
+          "caption": "Ships depend on refined fuels, so lower crude oil prices do not immediately guarantee cheaper transport."
+        },
+        {
+          "type": "heading",
+          "text": "Crude oil is only the starting point"
+        },
+        {
+          "type": "paragraph",
+          "text": "Crude oil must be processed in refineries before it becomes diesel, bunker fuel, and other fuels used in transport. That creates a gap between the crude market and the fuel market. A barrel of crude can become cheaper while finished transport fuels stay expensive if refineries cannot produce enough of them or if available stocks are low."
+        },
+        {
+          "type": "paragraph",
+          "text": "Maersk identified three reasons relief may be slow: depleted inventories, constrained diesel supply, and geopolitical risk. It said recovering refinery output could help, but warned that lower crude prices should not yet be treated as equal relief in transport-fuel costs. In simple terms, cheaper raw material does not automatically mean a cheaper finished product."
+        },
+        {
+          "type": "heading",
+          "text": "Why geopolitics matters"
+        },
+        {
+          "type": "paragraph",
+          "text": "Reuters reported that global energy prices rose in 2026 during the U.S.-Israeli war against Iran, Iranian attacks on neighboring countries, and the blockade of the Strait of Hormuz. The Strait of Hormuz is a key export route for oil and liquefied natural gas from the Middle East. Conflict or restricted traffic there can make energy supply less reliable and keep risk built into fuel prices."
+        },
+        {
+          "type": "heading",
+          "text": "What the forecast means"
+        },
+        {
+          "type": "paragraph",
+          "text": "The settled fact is that Maersk issued a warning on December 10. The uncertain part is what happens next. Its expectation is that transport fuel will remain costly through early 2027, but it also says stronger refinery output could provide some relief. Businesses that move goods may therefore plan for continued high fuel expenses while watching refinery production, diesel availability, inventories, and events around major energy routes."
+        },
+        {
+          "type": "paragraph",
+          "text": "The main lesson is that energy prices move through a chain. Crude oil supply matters, but refining capacity, fuel inventories, and secure shipping routes also affect the final cost of moving cargo. Improvement at the start of that chain may take time to reach the end."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "How long does Maersk expect transport-fuel costs to remain elevated?",
+          "options": [
+            "Only through December 2026",
+            "into the first quarter of 2027",
+            "Until the end of 2028",
+            "For exactly one week"
+          ],
+          "correctIndex": 1,
+          "explanation": "The reading says Maersk expects elevated transport-fuel costs into the first quarter of 2027."
+        },
+        {
+          "prompt": "Which three pressures did Maersk identify as slowing relief?",
+          "options": [
+            "depleted inventories, constrained diesel supply, and geopolitical risk",
+            "Falling demand, excess diesel, and calm trade routes",
+            "Higher wages, new ships, and port automation",
+            "Currency changes, taxes, and bad weather"
+          ],
+          "correctIndex": 0,
+          "explanation": "Maersk pointed to depleted inventories, constrained diesel supply, and geopolitical risk."
+        },
+        {
+          "prompt": "Why can transport fuel stay expensive when crude oil becomes cheaper?",
+          "options": [
+            "Ships do not use any refined fuel",
+            "Crude oil prices never change",
+            "if refineries cannot produce enough of them or if available stocks are low",
+            "Transport fuel is made without crude oil"
+          ],
+          "correctIndex": 2,
+          "explanation": "The article explains that limited refinery output or low fuel stocks can keep finished fuels expensive."
+        },
+        {
+          "prompt": "Which waterway does the reading identify as a key Middle Eastern export route for oil and liquefied natural gas?",
+          "options": [
+            "The Panama Canal",
+            "The English Channel",
+            "The Strait of Hormuz",
+            "The Bosporus"
+          ],
+          "correctIndex": 2,
+          "explanation": "The Strait of Hormuz is described as a key export route for oil and liquefied natural gas."
+        },
+        {
+          "prompt": "Which statement is a forecast rather than a settled outcome?",
+          "options": [
+            "Maersk issued its warning on December 10",
+            "Crude oil is processed in refineries",
+            "The Strait of Hormuz is an energy export route",
+            "transport fuel will remain costly through early 2027"
+          ],
+          "correctIndex": 3,
+          "explanation": "The future path of transport-fuel costs is Maersk's expectation, not a result that has already happened."
+        }
+      ],
+      "sourceURL": "https://www.reuters.com/business/energy/maersk-says-fuel-costs-likely-remain-elevated-into-first-quarter-of-2027-2026-12-10/",
+      "level": "light"
+    },
+    {
+      "id": "china-trade",
+      "title": "China’s trade pledge, read two ways",
+      "summary": "Xinhua presents Beijing’s official 2027 priorities, while Reuters tests what the trade language may mean in practice.",
+      "interests": [
+        "News / geopolitics",
+        "Medium"
+      ],
+      "level": "standard",
+      "minutes": 3,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/china-trade.png",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "China’s leaders met in Beijing on December 9 and 10 for the annual Central Economic Work Conference, which sets broad economic priorities for the coming year. The official Xinhua account says President Xi Jinping reviewed 2026 and arranged economic work for 2027. Reuters reports that the gathering also shapes later decisions on growth, the budget deficit, debt issuance, and other economic targets, although the numerical targets are normally released at the annual parliament meeting in March."
+        },
+        {
+          "type": "heading",
+          "text": "The official frame"
+        },
+        {
+          "type": "paragraph",
+          "text": "Xinhua describes an economy that advanced steadily in 2026 but faces a changing international environment and difficult domestic adjustments. According to its account of the meeting, China must maintain stable growth, change its economic structure, prevent risks, and improve people’s well-being. The report also emphasizes China’s large market, industrial system, workforce, infrastructure, and new sources of growth as reasons for confidence. It says relations among major countries can deeply affect China’s domestic development, but it does not name the United States or a specific trade dispute."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/china-trade.png",
+          "alt": "Cargo containers and cranes at a Chinese port, representing the balance between exports and imports.",
+          "caption": "Beijing’s promise of more balanced trade centers on expanding imports, according to Reuters’ account of the policy readout."
+        },
+        {
+          "type": "heading",
+          "text": "What Reuters adds"
+        },
+        {
+          "type": "paragraph",
+          "text": "Reuters highlights a concrete pledge from the conference readout: China said it would appropriately expand imports to promote more balanced trade. That language arrived before a planned meeting between Xi and U.S. President Donald Trump, with a bilateral trade truce due to expire on January 10. Reuters places the pledge amid disputes over U.S. restrictions on advanced artificial-intelligence chips, Chinese industrial capacity, tariffs, and China’s leverage over rare-earth supplies. That geopolitical context is Reuters’ reporting and analysis, not a claim made in the Xinhua article."
+        },
+        {
+          "type": "paragraph",
+          "text": "Reuters also notes that the conference continued to support technological development, industrial upgrading, infrastructure investment, domestic demand, proactive fiscal policy, interest-rate cuts, and ample banking liquidity. Analysts quoted by Reuters therefore read the import promise mainly as continuity, not a major retreat from a production-led growth model. The government announced broad directions, but not the size or timing of every measure."
+        },
+        {
+          "type": "heading",
+          "text": "How to read the difference"
+        },
+        {
+          "type": "paragraph",
+          "text": "The sources are not simply contradicting each other. Xinhua records the leadership’s chosen message: the challenges, goals, and strengths it wants to emphasize. Reuters uses that policy signal, adds diplomatic and economic context, and asks whether the promised balance would change how resources are distributed between industry and households. The safe conclusion is narrow: Beijing says it wants to expand imports and support domestic demand, while the details needed to judge the scale of that change remain unsettled."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What does the Central Economic Work Conference set for the coming year?",
+          "options": [
+            "broad economic priorities for the coming year",
+            "Final election results",
+            "Daily currency prices"
+          ],
+          "correctIndex": 0,
+          "explanation": "The reading states that the annual conference sets broad economic priorities for the coming year."
+        },
+        {
+          "prompt": "Which four tasks does the Xinhua account say China must pursue?",
+          "options": [
+            "maintain stable growth, change its economic structure, prevent risks, and improve people’s well-being",
+            "Lower exports, military expansion, currency replacement, and privatization",
+            "Higher tariffs, fixed exchange rates, less infrastructure, and lower imports"
+          ],
+          "correctIndex": 0,
+          "explanation": "Xinhua’s account names stable growth, economic restructuring, risk prevention, and people’s well-being."
+        },
+        {
+          "prompt": "According to Reuters, how did China say it would promote more balanced trade?",
+          "options": [
+            "appropriately expand imports",
+            "By ending all exports",
+            "By replacing trade with foreign aid"
+          ],
+          "correctIndex": 0,
+          "explanation": "Reuters highlighted the pledge to appropriately expand imports to promote balanced trade."
+        },
+        {
+          "prompt": "How did analysts quoted by Reuters interpret the policy direction?",
+          "options": [
+            "mainly as continuity, not a major retreat from a production-led growth model",
+            "An immediate end to industrial investment",
+            "A complete withdrawal from international trade"
+          ],
+          "correctIndex": 0,
+          "explanation": "The analysts saw continued industrial and technology priorities, so they read the plan mainly as continuity."
+        },
+        {
+          "prompt": "What important details remain unsettled?",
+          "options": [
+            "the size or timing of every measure",
+            "The dates of the conference",
+            "Whether China has infrastructure"
+          ],
+          "correctIndex": 0,
+          "explanation": "The reading says broad directions were announced, but the size and timing of every measure were not."
+        }
+      ],
+      "sourceURL": "https://www.reuters.com/world/chinese-leaders-pledge-maintain-proper-levels-fiscal-deficit-spending-agenda-2026-12-10/"
+    },
+    {
+      "id": "shipping-map",
+      "title": "When shipping routes bend",
+      "summary": "Rerouting keeps cargo moving, but it shifts traffic, congestion and vulnerability to new places.",
+      "interests": [
+        "News / geopolitics",
+        "Deep"
+      ],
+      "level": "deep",
+      "minutes": 3,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/shipping-map.png",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A shipping disruption rarely removes trade from the map. More often, it redraws the map. Since late 2023, danger in the Red Sea has pushed many vessels linking Asia, Europe and Atlantic markets to sail **around the Cape of Good Hope** instead. Cargo still arrives, but the longer journey consumes more time and fuel, raises freight and insurance costs, and requires more ships to maintain the same schedule."
+        },
+        {
+          "type": "heading",
+          "text": "Africa gains traffic—and pressure"
+        },
+        {
+          "type": "paragraph",
+          "text": "The detour brings additional traffic close to African ports. UNCTAD reports that between the first half of 2018 and the second half of 2025, African port calls by containerships rose **30%**, while oil tanker calls rose **85%**. Rerouting is only part of the explanation: hydrocarbon exports, port investment and new regional transshipment hubs also contributed. Still, the route shift creates a mixed outcome. A port can gain business while also facing congestion, irregular arrival waves and heavier demands on terminals, roads and railways."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/shipping-map.png",
+          "alt": "World shipping map showing a Red Sea route, a longer diversion around southern Africa, growing African port traffic and pressure near major chokepoints.",
+          "caption": "A disruption at one chokepoint redistributes vessel traffic, costs and port pressure across the wider network."
+        },
+        {
+          "type": "heading",
+          "text": "Exposure moves with the ships"
+        },
+        {
+          "type": "paragraph",
+          "text": "The places bypassed by a detour can lose service at the same time that receiving ports become crowded. In 2026, disruption in the Strait of Hormuz contributed to fewer global oil-tanker port calls. Conflict-affected economies recorded sharp declines in UNCTAD's Liner Shipping Connectivity Index, with the largest fall reaching **65%** as carriers suspended services and shifted capacity away from some Middle East-linked routes. Drought risk and operating limits in the Panama Canal added another source of uncertainty."
+        },
+        {
+          "type": "paragraph",
+          "text": "This exposure is uneven. A large hub may absorb a schedule change, while a small or poorly connected economy may depend on a limited number of services, suppliers or inland corridors. For that country, one missed call can mean longer waits and more expensive imports. The vulnerable point is therefore not only the canal or strait; it can also be the port, warehouse, road or rail link that lacks spare capacity."
+        },
+        {
+          "type": "heading",
+          "text": "Connectivity is also shifting"
+        },
+        {
+          "type": "paragraph",
+          "text": "Asia remains the center of container-shipping connectivity. **China** led UNCTAD's index in June 2026. Viet Nam's connectivity increased more than fourfold over two decades, lifting it from 28th place in February 2006 to **sixth** in June 2026. UNCTAD links that rise to more deployed shipping capacity, larger vessels and Viet Nam's expanding role in manufacturing and exports. Growth, however, does not erase risk; it changes which connections matter most."
+        },
+        {
+          "type": "heading",
+          "text": "Moving cargo is not enough"
+        },
+        {
+          "type": "paragraph",
+          "text": "UNCTAD calls the continued movement and redirection of cargo **observed resilience**. Structural resilience is harder: routes, suppliers and logistics systems must be able to change without disproportionate cost or a long loss of access. That requires contingency plans, viable alternative routes, risk monitoring and coordination among ports and inland transport corridors. A ship completing a longer voyage proves that trade can react. It does not prove that every exposed country can afford the reaction."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Which route have many vessels used to avoid Red Sea disruption?",
+          "options": [
+            "around the Cape of Good Hope",
+            "through the Arctic Ocean",
+            "across the Caspian Sea"
+          ],
+          "correctIndex": 0,
+          "explanation": "The reading says vessels linking major markets have sailed around the Cape of Good Hope."
+        },
+        {
+          "prompt": "How much did African containership port calls rise over the period cited?",
+          "options": [
+            "15%",
+            "30%",
+            "65%",
+            "85%"
+          ],
+          "correctIndex": 1,
+          "explanation": "African containership port calls rose 30%; the larger 85% figure applies to oil tankers."
+        },
+        {
+          "prompt": "Which country led UNCTAD's shipping-connectivity index in June 2026?",
+          "options": [
+            "Viet Nam",
+            "China",
+            "South Africa",
+            "Panama"
+          ],
+          "correctIndex": 1,
+          "explanation": "China led the index in June 2026."
+        },
+        {
+          "prompt": "What was Viet Nam's index rank in June 2026?",
+          "options": [
+            "first",
+            "sixth",
+            "twelfth",
+            "twenty-eighth"
+          ],
+          "correctIndex": 1,
+          "explanation": "The reading states that Viet Nam rose to sixth in June 2026."
+        },
+        {
+          "prompt": "What term does UNCTAD use for cargo continuing to move or being redirected after disruption?",
+          "options": [
+            "observed resilience",
+            "structural isolation",
+            "automatic recovery"
+          ],
+          "correctIndex": 0,
+          "explanation": "UNCTAD calls continued cargo movement and redirection observed resilience."
+        }
+      ],
+      "sourceURL": "https://unctad.org/news/global-shippings-changing-map-where-trade-connections-are-growing-and-vulnerabilities-are"
+    },
+    {
+      "id": "freight-rates",
+      "title": "Why Shipping Routes React Differently to Disruption",
+      "summary": "UNCTAD data show how chokepoints, detours, congestion, demand, and available ship capacity can produce different freight-rate changes across routes.",
+      "interests": [
+        "News / geopolitics",
+        "Technical"
+      ],
+      "minutes": 3,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/freight-rates.png",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "One shock, different route effects"
+        },
+        {
+          "type": "paragraph",
+          "text": "A disruption does not raise every shipping rate by the same amount. UNCTAD's Review of Maritime Transport 2026 compares container spot rates from Shanghai to destinations in Africa, Europe, the Americas, Asia, and Oceania. Its route chart shows large differences because each service has its own demand, vessel supply, distance, chokepoint exposure, and alternatives."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/freight-rates.png",
+          "alt": "A route chart comparing container freight-rate movements from Shanghai to several world regions",
+          "caption": "Route-level rates can diverge even when the same global disruption affects fuel prices or vessel availability."
+        },
+        {
+          "type": "heading",
+          "text": "Effective capacity is the key mechanism"
+        },
+        {
+          "type": "paragraph",
+          "text": "The carrying capacity available after delays, rerouting, and congestion is called effective vessel capacity. It can fall without any ships disappearing. A longer detour keeps a ship occupied for more days, a delayed vessel misses scheduled work, and congestion holds ships outside ports. Service suspensions can also remove space from a specific trade lane. When effective capacity falls relative to cargo demand, freight rates can rise."
+        },
+        {
+          "type": "heading",
+          "text": "Hormuz had a regional center and broader spillovers"
+        },
+        {
+          "type": "paragraph",
+          "text": "After disruption around the Strait of Hormuz in late February 2026, the direct operational effects were concentrated in the Persian Gulf and nearby regional markets. Shanghai-Persian Gulf and Red Sea services rose from an average of $1,075 per TEU in February to $5,637 in August. UNCTAD reports that August's rate was more than five times the February average. Service suspensions, rerouting, war-risk insurance, and congestion at alternative gateways all added pressure."
+        },
+        {
+          "type": "paragraph",
+          "text": "The shock also raised oil prices, bunker fuel costs, and fuel-related surcharges across wider shipping markets. That does not prove Hormuz caused every rate increase elsewhere. On trans-Pacific routes, UNCTAD also identifies tariff-related shipment timing, strong demand, Cape of Good Hope rerouting, slower speeds, and port congestion. Panama Canal draft restrictions added a separate constraint, especially for Asia-North America east coast services."
+        },
+        {
+          "type": "heading",
+          "text": "Why the chart needs careful reading"
+        },
+        {
+          "type": "paragraph",
+          "text": "The chart's route lines are not perfectly comparable in scale. Most rates are quoted per TEU, a twenty-foot-equivalent container unit. Rates to the east and west coasts of the United States are quoted per FEU, a forty-foot-equivalent unit. The chart is strongest as evidence about timing and route-specific movement, not as proof that one event alone produced every difference."
+        },
+        {
+          "type": "heading",
+          "text": "Conditional outlook"
+        },
+        {
+          "type": "paragraph",
+          "text": "A sustained return to the shorter Suez route could release capacity and place downward pressure on rates. Continued avoidance of the Red Sea would keep voyages longer and support higher rates by absorbing more ships. These are conditional mechanisms, not guaranteed forecasts. Fleet deliveries, cargo demand, fuel prices, congestion, and new disruptions can reinforce or offset them. The report therefore argues for route-level monitoring instead of treating the global freight market as one price."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What does the reading call effective vessel capacity?",
+          "options": [
+            "The total number of ships ever built",
+            "The carrying capacity available after delays, rerouting, and congestion",
+            "The maximum weight allowed in one container",
+            "The number of ports on a route"
+          ],
+          "correctIndex": 1,
+          "explanation": "The carrying capacity available after delays, rerouting, and congestion is called effective vessel capacity."
+        },
+        {
+          "prompt": "Which services rose from $1,075 per TEU in February to $5,637 in August 2026?",
+          "options": [
+            "Shanghai-Persian Gulf and Red Sea services",
+            "Shanghai-Republic of Korea services",
+            "Shanghai-Australia services",
+            "Shanghai-West Africa services"
+          ],
+          "correctIndex": 0,
+          "explanation": "Shanghai-Persian Gulf and Red Sea services are the route group tied to those two reported averages."
+        },
+        {
+          "prompt": "Where were the direct operational effects of the Hormuz disruption concentrated?",
+          "options": [
+            "the Persian Gulf and nearby regional markets",
+            "Every shipping route equally",
+            "Only the west coast of South America",
+            "Only Australia and New Zealand"
+          ],
+          "correctIndex": 0,
+          "explanation": "The Persian Gulf and nearby regional markets were the center of the direct operational effects."
+        },
+        {
+          "prompt": "What added a separate constraint for Asia-North America east coast services?",
+          "options": [
+            "Falling insurance costs",
+            "Panama Canal draft restrictions",
+            "A permanent end to congestion",
+            "Lower cargo demand on every route"
+          ],
+          "correctIndex": 1,
+          "explanation": "Panama Canal draft restrictions are identified as an additional route-specific constraint."
+        },
+        {
+          "prompt": "What could happen if carriers make a sustained return to the shorter Suez route?",
+          "options": [
+            "A sustained return to the shorter Suez route could release capacity and place downward pressure on rates.",
+            "Every freight rate would immediately become identical.",
+            "Effective vessel capacity would disappear.",
+            "All ships would stop using containers."
+          ],
+          "correctIndex": 0,
+          "explanation": "A sustained return to the shorter Suez route could release capacity and place downward pressure on rates."
+        }
+      ],
+      "sourceURL": "https://unctad.org/system/files/official-document/rmt2026ch3_en.pdf",
+      "level": "technical"
+    },
+    {
+      "id": "embedding-space",
+      "title": "How models map similarity",
+      "summary": "An embedding turns an item into coordinates so a model can compare meaning with distance.",
+      "interests": [
+        "Tech / AI",
+        "Easy"
+      ],
+      "level": "light",
+      "minutes": 2,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/embedding-space.png",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A computer does not begin with an intuitive idea of how a hot dog resembles shawarma or how a horse resembles a burro. It needs numbers it can compare. An embedding is **a vector representation of an item**: a short list of coordinates that places the item at one point in a mathematical space. The model learns those coordinates from data and a training task."
+        },
+        {
+          "type": "heading",
+          "text": "A map made of numbers"
+        },
+        {
+          "type": "paragraph",
+          "text": "Imagine placing foods on one line from “least sandwich-like” to “most sandwich-like.” Each food needs only one coordinate. But apple strudel exposes the line’s weakness: its shape might make it somewhat sandwich-like, while its sweetness separates it from hot dogs. Adding a second direction for sweetness gives the map room **to capture another useful feature**. A third direction could represent how liquid a food is. Real embeddings often use hundreds of dimensions rather than one, two, or three."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/embedding-space.png",
+          "alt": "Foods plotted as points on a simple map with sandwich-like and dessert-like directions.",
+          "caption": "More dimensions let the map preserve several kinds of relationship at once."
+        },
+        {
+          "type": "heading",
+          "text": "Distance becomes similarity"
+        },
+        {
+          "type": "paragraph",
+          "text": "Once items are points, the model can calculate the distance between them. Nearby points are treated as **more similar in the model’s representation**; distant points are treated as less similar. Shawarma and a hot dog might be close on the food map, while borscht could be far away because it is liquid. The geometry is useful even when no person can draw the full space."
+        },
+        {
+          "type": "paragraph",
+          "text": "The map does not reveal one universal truth. It reflects the task that shaped it. A meal recommender organized by time of day might place cereal near breakfast sausage. A vegetarian classifier might place those foods far apart. The same objects can therefore occupy different neighborhoods in different models."
+        },
+        {
+          "type": "heading",
+          "text": "Useful coordinates, mysterious axes"
+        },
+        {
+          "type": "paragraph",
+          "text": "Our food example gives each axis a friendly name, but real embedding dimensions are **often not interpretable by humans**. What matters is whether their combined geometry helps the model perform its task."
+        },
+        {
+          "type": "paragraph",
+          "text": "Older word systems such as word2vec learn from context: words used in similar surroundings tend to move closer together. A static word embedding supplies **one vector for every use of a word**. That is compact, but it creates a limitation. The word “bank” gets the same point whether it means a riverbank or a financial bank, even though those meanings belong near different neighbors."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What is an embedding?",
+          "options": [
+            "a vector representation of an item",
+            "a handwritten label for an item",
+            "a copy of the entire training dataset"
+          ],
+          "correctIndex": 0,
+          "explanation": "The reading defines an embedding as a list of coordinates that places an item in a mathematical space."
+        },
+        {
+          "prompt": "Why might a model add another embedding dimension?",
+          "options": [
+            "to capture another useful feature",
+            "to remove every coordinate",
+            "to make every item identical"
+          ],
+          "correctIndex": 0,
+          "explanation": "The food example adds sweetness so the map can represent a feature that sandwich-likeness misses."
+        },
+        {
+          "prompt": "What do nearby points represent?",
+          "options": [
+            "more similar in the model’s representation",
+            "guaranteed to be identical in reality",
+            "less important to the training task"
+          ],
+          "correctIndex": 0,
+          "explanation": "The model interprets a shorter mathematical distance as greater relative similarity."
+        },
+        {
+          "prompt": "How understandable are the individual dimensions of real embeddings?",
+          "options": [
+            "often not interpretable by humans",
+            "always labeled with simple English words",
+            "always visible on a two-dimensional chart"
+          ],
+          "correctIndex": 0,
+          "explanation": "Real dimensions work together but rarely have simple meanings like sweetness or liquidness."
+        },
+        {
+          "prompt": "What does a static word embedding provide?",
+          "options": [
+            "one vector for every use of a word",
+            "a new vector for every sentence",
+            "no numerical representation"
+          ],
+          "correctIndex": 0,
+          "explanation": "A static embedding assigns one vector to a word even when that word has several meanings."
+        }
+      ],
+      "sourceURL": "https://developers.google.com/machine-learning/crash-course/embeddings/embedding-space"
+    },
+    {
+      "id": "product-options",
+      "title": "When two labels mean one choice",
+      "summary": "Shopify's catalog system merges equivalent product labels while protecting distinctions buyers still need.",
+      "interests": [
+        "Tech / AI",
+        "Medium"
+      ],
+      "level": "standard",
+      "minutes": 3,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/product-options.png",
+      "sourceURL": "https://shopify.engineering/option-standardization",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An AI shopping agent cannot reliably compare products if every store describes the same choice differently. One shirt might say Color: Black, another Colour: Black, and a third Couleur: Noir. A fourth might compress two choices into Style: Black/M. To a person, the intended color may be clear. In a combined catalog, however, those labels can look like separate choices or hide the fact that color and size are different properties."
+        },
+        {
+          "type": "heading",
+          "text": "Standardization needs a boundary"
+        },
+        {
+          "type": "paragraph",
+          "text": "A product option has a name and a value. Standardization should merge labels when they refer to the same underlying property. **Color and Colour** are equivalent labels in this context, so keeping them separate would show buyers a duplicate choice. But matching words is not enough. The label Size might mean a clothing size, storage capacity or package weight. Even on clothing, shirt size and collar size answer different questions. Merging them would erase information needed to select the right variant."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/product-options.png",
+          "alt": "Several product listings with inconsistent color and size labels feeding into one standardized set of choices for an AI shopping agent.",
+          "caption": "Useful standardization removes duplicate wording without removing a real choice between product variants."
+        },
+        {
+          "type": "heading",
+          "text": "Name the property before its value"
+        },
+        {
+          "type": "paragraph",
+          "text": "Shopify's system first asks what property an option represents. An LLM considers the **category, observed values, and existing attributes**. It can reuse a known attribute, propose a missing one or reject an unsuitable input. This order gives each value a type: a package weight needs a number and unit, while a color can use a named value. Treating every value as an untyped label would discard that structure."
+        },
+        {
+          "type": "paragraph",
+          "text": "New attribute proposals are then compared inside the product category. For a bag, Interior Color and Lining Color may describe the same property and can be merged. **Strap Color** describes a different part of the bag and must remain distinct. Text embeddings retrieve plausible matches efficiently, but retrieval only finds candidates; the LLM still judges whether their meanings are actually equivalent."
+        },
+        {
+          "type": "heading",
+          "text": "Compare answers to the same question"
+        },
+        {
+          "type": "paragraph",
+          "text": "Values are reconciled **within the resolved attribute**. The string Orange could name a color or a flavor, so comparing values without their properties would recreate the original ambiguity. Equivalent value proposals can be merged only after the system knows which attribute they answer. Numeric, boolean and measured values also keep their structure instead of becoming endless named labels."
+        },
+        {
+          "type": "paragraph",
+          "text": "Every merge must also update the mappings from merchant language to the shared vocabulary. If Interior Color is redirected to Lining Color, both original names must point to the final concept. Otherwise, the catalog would preserve the duplicate even though the taxonomy says it was removed. Shopify evaluates attribute precision, attribute uniqueness, value precision and value uniqueness with LLM judges calibrated against human decisions."
+        },
+        {
+          "type": "heading",
+          "text": "Clarity, not compression"
+        },
+        {
+          "type": "paragraph",
+          "text": "**A smaller vocabulary is not the objective.** The goal is a catalog where equivalent terms come together and meaningful differences stay visible. That is why a successful system sometimes merges two labels, sometimes preserves both, and sometimes rejects the input. For an AI agent, the result is not merely cleaner text; it is a more accurate map from a buyer's request to the product variant that can actually be purchased."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Which pair should be merged as equivalent labels in the shirt example?",
+          "options": [
+            "Color and Colour",
+            "shirt size and collar size",
+            "color and package weight"
+          ],
+          "correctIndex": 0,
+          "explanation": "The reading identifies Color and Colour as equivalent labels for the same property in this context."
+        },
+        {
+          "prompt": "Which bag attribute must remain separate from lining or interior color?",
+          "options": [
+            "Strap Color",
+            "Interior Color",
+            "Lining Color"
+          ],
+          "correctIndex": 0,
+          "explanation": "Strap Color refers to a different bag part, so merging it would remove a meaningful distinction."
+        },
+        {
+          "prompt": "What evidence does the LLM consider when identifying a property?",
+          "options": [
+            "category, observed values, and existing attributes",
+            "price, shipping speed, and review count",
+            "merchant age and advertising budget"
+          ],
+          "correctIndex": 0,
+          "explanation": "Those three signals help establish the attribute before the system interprets its values."
+        },
+        {
+          "prompt": "Where should equivalent value proposals be compared?",
+          "options": [
+            "within the resolved attribute",
+            "across every product category at once",
+            "only inside one merchant's store"
+          ],
+          "correctIndex": 0,
+          "explanation": "Values are reconciled within the resolved attribute so the system compares answers to the same question."
+        },
+        {
+          "prompt": "What is not the objective of Shopify's standardization process?",
+          "options": [
+            "A smaller vocabulary is not the objective.",
+            "Preserving meaningful product differences",
+            "Mapping merchant terms to shared concepts"
+          ],
+          "correctIndex": 0,
+          "explanation": "The reading states directly that reducing vocabulary size is not the goal."
+        }
       ]
     },
     {
-      "id": "moon",
-      "title": "Why the Moon changes shape",
-      "summary": "The Moon is always half lit. Its phases come from our changing view of that sunlit half.",
-      "thumbnail": "https://adamthorne.com/api/lessons/images/moon.png",
-      "interests": ["Space", "Science"],
+      "id": "rows-backtests",
+      "title": "Making Messy Data Backtestable",
+      "summary": "A useful research table is not just parsed data; it records decisions about identity, timing, revisions, and sampling without leaking the future.",
+      "interests": [
+        "Tech / AI",
+        "Deep"
+      ],
       "minutes": 3,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/rows-backtests.png",
+      "sourceURL": "https://signalsandthreads.com/wrestling-the-world-into-rows/",
       "blocks": [
-        {"type": "paragraph", "text": "Look at the Moon on several nights and its bright part seems to change shape. It may appear as a thin crescent, a half-circle, or a complete disk. The Moon is not making its own light, and it is not repeatedly entering Earth’s shadow. **Moonlight is reflected sunlight.** Except during an eclipse, the Sun always illuminates one half of the Moon while the other half is dark."},
-        {"type": "heading", "text": "A changing point of view"},
-        {"type": "paragraph", "text": "The Moon orbits Earth. As it moves, our viewing angle changes, so we see different fractions of its sunlit half. At new Moon, the illuminated half faces mostly away from Earth and the near side is dark. At full Moon, the Moon lies on the opposite side of Earth’s sky from the Sun, so its illuminated half faces us. The phases between new and full show part of the bright half and part of the dark half."},
-        {"type": "paragraph", "text": "When the visible bright portion is growing, the Moon is **waxing**. It passes through waxing crescent, first quarter, and waxing gibbous before reaching full Moon. When the visible bright portion is shrinking, it is **waning**. It then passes through waning gibbous, third quarter, and waning crescent on its way back to new Moon."},
-        {"type": "image", "url": "https://adamthorne.com/api/lessons/images/moon-detail.png", "alt": "Five Moon disks progressing from dark through crescent and half-lit shapes to a full bright disk.", "caption": "From new to full Moon, a growing fraction of the sunlit half faces Earth."},
-        {"type": "heading", "text": "Why a quarter Moon looks half full"},
-        {"type": "paragraph", "text": "The name *first quarter* can sound confusing because the Moon looks half illuminated. “Quarter” describes the Moon’s progress through its phase cycle, not the fraction of the disk that looks bright. At first quarter, the Moon is about one quarter of the way from one new Moon to the next, and we can see half of its Earth-facing disk in sunlight. The same idea explains third quarter, which occurs about three quarters of the way through the cycle."},
-        {"type": "heading", "text": "Phases are not eclipses"},
-        {"type": "paragraph", "text": "Earth’s shadow does not cause ordinary phases. Earth’s shadow darkens the Moon only during a **lunar eclipse**. A lunar eclipse does not happen at every full Moon because the Moon’s orbit is tilted by about five degrees relative to Earth’s path around the Sun. Most months, the full Moon passes above or below Earth’s shadow."},
-        {"type": "paragraph", "text": "The Moon completes one orbit around Earth in about 27.3 days, but the phase cycle takes longer. Earth and the Moon are also moving around the Sun, so the Moon needs a little more time to return to the same Sun-Earth-Moon arrangement. The interval from one new Moon to the next is about **29.5 days**."},
-        {"type": "quote", "text": "The Moon does not change shape. What changes is how much of its sunlit half we can see from Earth."}
+        {
+          "type": "heading",
+          "text": "A row is a modeling decision"
+        },
+        {
+          "type": "paragraph",
+          "text": "A financial filing may arrive as a PDF, a press release, or a vendor table. Turning it into rows requires more than extracting numbers. A research-ready record may need entity identity, reporting period, metric, value, unit, release version, and availability time. Each field answers a question that a backtest would otherwise answer implicitly. A row is a modeling decision."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/rows-backtests.png",
+          "alt": "Messy documents and data feeds being transformed into timestamped table rows",
+          "caption": "Backtestable rows preserve both the observation and the context needed to interpret it historically."
+        },
+        {
+          "type": "heading",
+          "text": "Identity comes before arithmetic"
+        },
+        {
+          "type": "paragraph",
+          "text": "The transcript uses company financials to show why identity is difficult. A value might describe a legal company, a share class, a listing, or a specific security identifier. Dual-listed companies can be formally separate but economically linked. Combining them may help one study and corrupt another. The pipeline must therefore define an entity key and document whether records are collapsed, separated, or mapped to multiple securities."
+        },
+        {
+          "type": "heading",
+          "text": "Backtests need two clocks"
+        },
+        {
+          "type": "paragraph",
+          "text": "One clock says what period an observation describes; another says when the researcher could actually know it. A quarterly result for March may be published in May and revised in June. Joining it to March prices because the row says “March” creates look-ahead bias. Save every received snapshot with its receipt timestamp. Then an as-of join can select only the newest version available before each simulated decision."
+        },
+        {
+          "type": "heading",
+          "text": "Revisions are part of the history"
+        },
+        {
+          "type": "paragraph",
+          "text": "Vendors correct missing values, calculation mistakes, and company tags. The corrected data may be better for describing the past, but it may be wrong for simulating a past decision. It can leak later corrections into earlier decisions. Keeping raw snapshots, vendor timestamps, local receipt timestamps, and transformation versions makes the historical information set reconstructable. It also separates an error in the original feed from an error introduced by the research pipeline."
+        },
+        {
+          "type": "heading",
+          "text": "Rows do not remove sampling bias"
+        },
+        {
+          "type": "paragraph",
+          "text": "Credit-card data illustrates a different problem. A panel represents the customers captured by one provider, not a random sample of all consumers. People can enter or leave the panel, and its demographics can differ from the wider market. A changing panel can imitate a change in customer spending. Useful rows therefore need stable cohort definitions, coverage measures, and normalization choices that distinguish growth in the sample from growth in spending."
+        },
+        {
+          "type": "heading",
+          "text": "Better models raise the standard"
+        },
+        {
+          "type": "paragraph",
+          "text": "More powerful machine-learning models do not make these decisions disappear. They can exploit subtle leakage, unstable identifiers, and revision patterns more effectively than simpler models. That can improve a backtest while making the supposed signal less tradable. The transcript's core lesson is that the final table is a product: its definitions, lineage, timing, and failure modes matter as much as the code that produces it."
+        }
       ],
       "questions": [
-        {"prompt": "What causes the Moon’s ordinary phases?", "options": ["Earth’s shadow crossing the Moon every night", "Our changing view of the Moon’s sunlit half", "The Moon producing different amounts of light"], "correctIndex": 1, "explanation": "As the Moon orbits Earth, we see different fractions of the half illuminated by the Sun."},
-        {"prompt": "What does waxing mean?", "options": ["The visible bright portion is growing", "The Moon is moving closer to Earth", "Earth’s shadow is getting larger"], "correctIndex": 0, "explanation": "A waxing Moon shows a growing visible bright portion."},
-        {"prompt": "Why is a half-lit Moon called first quarter?", "options": ["Only one quarter of the Moon exists", "It reflects one quarter of the Sun’s light", "It is about one quarter through its phase cycle"], "correctIndex": 2, "explanation": "The name describes progress through the cycle, not the bright fraction of the disk."},
-        {"prompt": "When does Earth’s shadow darken the Moon?", "options": ["During a lunar eclipse", "During every full Moon", "During every crescent Moon"], "correctIndex": 0, "explanation": "Ordinary phases come from viewing geometry; Earth’s shadow matters during a lunar eclipse."},
-        {"prompt": "About how long is the cycle from one new Moon to the next?", "options": ["24 hours", "27.3 hours", "29.5 days"], "correctIndex": 2, "explanation": "The Moon takes about 29.5 days to return to the same phase."}
+        {
+          "prompt": "What is the reading's central claim about a structured row?",
+          "options": [
+            "A row is a modeling decision.",
+            "A row is always a raw fact.",
+            "A row eliminates domain judgment.",
+            "A row needs only a numeric value."
+          ],
+          "correctIndex": 0,
+          "explanation": "A row is a modeling decision because its identity, timing, and interpretation depend on explicit choices."
+        },
+        {
+          "prompt": "Which fields may be needed in a research-ready financial record?",
+          "options": [
+            "entity identity, reporting period, metric, value, unit, release version, and availability time",
+            "only a company name and one number",
+            "a chart color and font size",
+            "only the date covered by the report"
+          ],
+          "correctIndex": 0,
+          "explanation": "The reading lists entity identity, reporting period, metric, value, unit, release version, and availability time."
+        },
+        {
+          "prompt": "What preservation rule supports point-in-time reconstruction?",
+          "options": [
+            "Delete each old version after a correction.",
+            "Save every received snapshot with its receipt timestamp.",
+            "Use the reporting period as the only timestamp.",
+            "Replace historical values with the newest vendor file."
+          ],
+          "correctIndex": 1,
+          "explanation": "Save every received snapshot with its receipt timestamp so the available information can be reconstructed."
+        },
+        {
+          "prompt": "Why can a corrected current dataset be unsafe for a historical backtest?",
+          "options": [
+            "It can leak later corrections into earlier decisions.",
+            "It always contains fewer rows.",
+            "It cannot contain company identifiers.",
+            "It forces every model to use PDFs."
+          ],
+          "correctIndex": 0,
+          "explanation": "It can leak later corrections into earlier decisions, giving the simulation information that was unavailable then."
+        },
+        {
+          "prompt": "How can membership changes distort a credit-card panel?",
+          "options": [
+            "A changing panel can imitate a change in customer spending.",
+            "A changing panel guarantees a representative sample.",
+            "A changing panel removes the need for normalization.",
+            "A changing panel identifies every individual shopper."
+          ],
+          "correctIndex": 0,
+          "explanation": "A changing panel can imitate a change in customer spending even when the underlying behavior is unchanged."
+        }
+      ],
+      "level": "deep"
+    },
+    {
+      "id": "leap-vla",
+      "title": "When Leap-VLA refreshes its view",
+      "summary": "Leap-VLA proposes refreshing expensive visual context when the scene changes, but its experiments used scheduled refreshes instead.",
+      "interests": [
+        "Tech / AI",
+        "Technical"
+      ],
+      "level": "technical",
+      "minutes": 3,
+      "sourceURL": "https://arxiv.org/html/2611.01011v1#S3.SS2.SSS3",
+      "thumbnail": "https://adamthorne.com/api/lessons/images/leap-vla.png",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A vision-language-action robot needs both slow understanding and fast reactions. Leap-VLA separates those jobs. A large vision-language model runs occasionally as a semantic anchor, while a smaller action expert runs at control speed. At refresh time, the slow model processes the **instruction and current camera observation** and stores their features in a semantic cache. The fast expert reuses that cache across many control steps instead of rerunning the large model every time."
+        },
+        {
+          "type": "heading",
+          "text": "Fresh motion, cached meaning"
+        },
+        {
+          "type": "paragraph",
+          "text": "Reusing semantics saves computation, but the stored view becomes older as the robot and objects move. Leap-VLA therefore gives the action expert two other inputs: a fresh, compact visual stream at every replanning step and the measured age of the cache. The fresh stream carries short-term motion and geometry. Cache age tells the expert how much time has passed since the semantic anchor last ran, so the model can learn to trust current visual evidence more when old context conflicts with it."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/leap-vla.png",
+          "alt": "A slow vision-language model feeding a cached semantic context to a fast robot-control loop with fresh camera frames.",
+          "caption": "The slow path supplies reusable meaning; the fast path keeps motion and geometry current."
+        },
+        {
+          "type": "heading",
+          "text": "Three ways to refresh"
+        },
+        {
+          "type": "paragraph",
+          "text": "The paper’s method supports three refresh routes. First, the cache can update on a fixed timer. Second, a change detector can request an update after a **large frame difference or optical flow**, a **gripper open or close event**, or a **subtask change**. Third, an episode reset forces a new cache. The event route is the appealing idea: do not pay for another large-model pass merely because a timer expired; refresh when the visual scene or task state provides evidence that the old semantic description may no longer be adequate."
+        },
+        {
+          "type": "paragraph",
+          "text": "Refresh work is asynchronous, so **the control loop never waits for the VLM**. The fast expert continues acting with fresh compact visual features while the slow model builds updated semantic context. Each control step reads the actual cache age, including scheduling delays, rather than assuming that refreshes finish at perfectly regular times."
+        },
+        {
+          "type": "heading",
+          "text": "Designed is not the same as tested"
+        },
+        {
+          "type": "paragraph",
+          "text": "The evaluation boundary matters. The reported deployments used **periodic refreshes and episode resets**. According to the methods section, **the trigger path was not exercised in any reported experiment**. Results at one-second and two-second refresh intervals therefore support scheduled cache reuse with age-aware control; they do not show that frame changes, optical flow, gripper events, or subtask changes reliably choose the right moment to refresh."
+        },
+        {
+          "type": "paragraph",
+          "text": "A fair conclusion is that Leap-VLA specifies a plausible event-driven interface and tests the surrounding asynchronous architecture. Future evidence would still need to compare trigger rules, measure missed and unnecessary refreshes, and show whether event-driven updates improve success, latency, or compute use over a strong periodic schedule."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What does the slow model process when it refreshes the semantic cache?",
+          "options": [
+            "instruction and current camera observation",
+            "only the next motor command",
+            "a random image from another episode"
+          ],
+          "correctIndex": 0,
+          "explanation": "The semantic anchor encodes the instruction and the camera view available at refresh time."
+        },
+        {
+          "prompt": "Which visual signal can request an event-driven cache refresh?",
+          "options": [
+            "large frame difference or optical flow",
+            "the model’s file size",
+            "the color of the robot’s battery icon"
+          ],
+          "correctIndex": 0,
+          "explanation": "The proposed trigger route includes image-level frame difference or optical flow."
+        },
+        {
+          "prompt": "Why does the asynchronous design protect control speed?",
+          "options": [
+            "the control loop never waits for the VLM",
+            "the VLM is removed during deployment",
+            "the robot stops whenever the cache ages"
+          ],
+          "correctIndex": 0,
+          "explanation": "The slow refresh runs separately while the fast expert continues the control loop."
+        },
+        {
+          "prompt": "Which refresh routes were used in the reported deployments?",
+          "options": [
+            "periodic refreshes and episode resets",
+            "only gripper-event triggers",
+            "only optical-flow triggers"
+          ],
+          "correctIndex": 0,
+          "explanation": "The paper reports scheduled refreshes and resets, not event-triggered evaluation."
+        },
+        {
+          "prompt": "What is the key experimental limitation of the event-driven design?",
+          "options": [
+            "the trigger path was not exercised in any reported experiment",
+            "the paper tested every possible trigger threshold",
+            "the fast visual stream was never used"
+          ],
+          "correctIndex": 0,
+          "explanation": "The trigger interface is described, but no reported result tests its behavior."
+        }
       ]
     },
     {
-      "id": "space",
-      "title": "The picture hiding in the gaps",
-      "summary": "A drawing trick that turns empty areas into useful shapes—and reveals why the holes inside letters matter.",
-      "thumbnail": "https://adamthorne.com/api/lessons/images/space.png",
-      "interests": ["Art", "Design"],
+      "id": "retrieval-practice",
+      "title": "The five-minute memory check",
+      "summary": "Why closing your notes and recalling an idea can teach you more than another quick reread.",
+      "interests": [
+        "Self-improvement",
+        "Easy"
+      ],
+      "level": "light",
       "minutes": 3,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/retrieval-practice.png",
+      "sourceURL": "https://www.learningscientists.org/blog/2016/6/23-1",
       "blocks": [
-        {"type": "paragraph", "text": "Look at a mug on a table. The ceramic cup and handle are the objects your attention finds first. Artists call the subject or area of interest **positive space**. The background around the mug—and the opening enclosed by its handle—is **negative space**. The word “negative” does not mean unimportant. Negative space has boundaries, proportions and a shape of its own. It helps define the edges of the positive space beside it."},
-        {"type": "heading", "text": "Draw the hole, not the mug"},
-        {"type": "paragraph", "text": "Try drawing the mug from memory. You may produce a familiar symbol: a rounded container with a neat loop attached. Now place the real mug in front of you, but do not draw the ceramic. Draw only the opening inside the handle. Follow its upper edge, its narrowest point and the curve where it returns to the cup. Because the gap is less familiar than the object, you have fewer memorized shortcuts. You must look at the shape that is actually there."},
-        {"type": "image", "url": "https://adamthorne.com/api/lessons/images/space-detail.png", "alt": "Two contrasting views of a mug, with the opening inside the handle highlighted.", "caption": "The opening inside the handle is negative space with measurable edges and proportions."},
-        {"type": "paragraph", "text": "The same check works with a chair. Instead of starting with four legs and a seat, sketch the patches of wall visible between the legs and beneath the seat. Those patches act like puzzle pieces. If the gap between two legs looks too wide in your drawing, the legs may be too far apart. Correcting the empty shape also corrects the objects that surround it."},
-        {"type": "heading", "text": "Letters contain small rooms"},
-        {"type": "paragraph", "text": "Negative space also helps letters stay recognizable. In typography, an enclosed or partly enclosed space inside a letter is called a **counter**. The center of a lowercase *o* is a closed counter. The interior of a lowercase *e* is open on one side, so it has an open counter. These spaces are not leftovers after the strokes are drawn; a type designer shapes them along with the strokes."},
-        {"type": "paragraph", "text": "Counters become especially important when text is small or bold. Thick strokes can make a narrow counter appear to close. A typeface intended for small sizes may therefore use more open interior spaces so letters remain distinguishable. Designers also compare the white space inside letters with the space between neighboring letters. A page feels uneven when some areas form dark tangles while others leave distracting pale gaps."},
-        {"type": "heading", "text": "Use absence as a measuring tool"},
-        {"type": "paragraph", "text": "Negative-space drawing does not replace outlines, perspective or shading. It gives you another measurement. You can compare the triangle between bicycle spokes, the sliver of sky between tree branches or the gap between a person’s arm and torso. Each empty shape is evidence about the solid forms around it. When an object is difficult to draw, stop naming its parts for a moment and ask a different question: what shape does the background make?"},
-        {"type": "quote", "text": "Choose one nearby object and sketch only the spaces around and inside it. Let the object appear as a consequence."}
+        {
+          "type": "paragraph",
+          "text": "During finals, rereading can feel reassuring. A familiar page moves quickly, the definitions look recognizable, and nothing seems missing. But recognition is not the same as being able to produce an answer when the page is gone. **Retrieval practice** works on that harder skill: bringing information to mind from memory and thinking about it now."
+        },
+        {
+          "type": "heading",
+          "text": "The useful pause"
+        },
+        {
+          "type": "paragraph",
+          "text": "Retrieval happens after learning, not while the answer is still visible. The Learning Scientists emphasize that you need to forget the material **at least a little**. That delay makes recall effortful. The effort is not proof that studying failed; it is the part that exercises access to the memory. Compared with simply looking over notes, retrieving makes the information easier to retrieve later and more likely to be available when you must **use and apply the information in new situations**."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/retrieval-practice.png",
+          "alt": "A student closes a notebook and recalls a concept from memory before checking the page again.",
+          "caption": "The important moment is the attempt to reconstruct an idea before looking at the answer."
+        },
+        {
+          "type": "heading",
+          "text": "What fits inside five minutes"
+        },
+        {
+          "type": "paragraph",
+          "text": "Imagine a short break between longer study sessions. One question from a practice exam can turn it into a small memory test. So can a blank sheet: without opening the book, you explain one process, recreate one proof outline or sketch one diagram. A flashcard works only if you genuinely try to recall the other side before peeking. A concept map can reveal connections, but it should be built **from memory first** rather than copied from a finished example."
+        },
+        {
+          "type": "paragraph",
+          "text": "The form matters less than the mental action. Writing, speaking, sketching and answering questions can all prompt retrieval. The answer does not need to emerge perfectly. In fact, uncertainty shows where memory needs support. The point of the five minutes is not to cover an entire course; it is to let one idea travel from storage into use without the page supplying it."
+        },
+        {
+          "type": "heading",
+          "text": "Recall needs feedback"
+        },
+        {
+          "type": "paragraph",
+          "text": "An attempted answer can contain a confident mistake, so retrieval should not end with the attempt. Afterward, **check your book and notes** for accuracy and completeness. That comparison corrects misunderstandings and separates what you know from what only felt familiar. Returning to the same material later gives the memory another chance to strengthen."
+        },
+        {
+          "type": "paragraph",
+          "text": "Retrieval practice can feel **hard**. That feeling is expected because the answer is not being supplied by the page. If nothing comes back, reviewing the material is useful; the next attempt can begin from a stronger base. A productive memory check therefore has a simple rhythm: an honest attempt, accurate feedback, and another attempt after some time has passed."
+        }
       ],
       "questions": [
-        {"prompt": "What is negative space?", "options": ["The area around or enclosed by a subject", "Only the darkest part of an object", "A mistake that should be erased"], "correctIndex": 0, "explanation": "The reading defines negative space as the background around a subject and spaces enclosed by it."},
-        {"prompt": "What should you draw in the mug exercise?", "options": ["The table’s wood grain", "Only the opening inside the handle", "A mug remembered from imagination"], "correctIndex": 1, "explanation": "Drawing the handle’s opening forces you to observe an unfamiliar shape instead of relying on a memorized mug symbol."},
-        {"prompt": "What might a gap that looks too wide between chair legs reveal?", "options": ["The seat is too dark", "The wall needs more detail", "The legs may be too far apart"], "correctIndex": 2, "explanation": "The shape of the empty gap provides evidence about the spacing of the surrounding legs."},
-        {"prompt": "What is a counter in typography?", "options": ["The baseline beneath a word", "An enclosed or partly enclosed space inside a letter", "The thickness of every letter stroke"], "correctIndex": 1, "explanation": "A counter is the interior negative space of a letter, such as the center of a lowercase o."},
-        {"prompt": "Why might a typeface for small sizes use more open counters?", "options": ["To keep thick strokes from making the interior appear closed", "To make every letter occupy the same width", "To eliminate the spaces between words"], "correctIndex": 0, "explanation": "More open counters help small or bold letters remain distinguishable when thick strokes crowd their interiors."}
+        {
+          "prompt": "What mental action defines retrieval practice?",
+          "options": [
+            "bringing information to mind from memory",
+            "highlighting every sentence in a chapter",
+            "copying a finished answer word for word"
+          ],
+          "correctIndex": 0,
+          "explanation": "Retrieval practice means bringing information to mind from memory rather than reading it from the page."
+        },
+        {
+          "prompt": "How much forgetting does the reading say retrieval needs?",
+          "options": [
+            "at least a little",
+            "none at all",
+            "an entire semester's worth"
+          ],
+          "correctIndex": 0,
+          "explanation": "A small delay makes recall harder and gives retrieval practice its useful effort."
+        },
+        {
+          "prompt": "What broader benefit can retrieval provide beyond later recall?",
+          "options": [
+            "use and apply the information in new situations",
+            "finish every exam without reading the questions",
+            "make all unfamiliar material instantly easy"
+          ],
+          "correctIndex": 0,
+          "explanation": "The reading says retrieval can help learners use and apply information in new situations."
+        },
+        {
+          "prompt": "How should a concept map begin when used for retrieval?",
+          "options": [
+            "from memory first",
+            "from a copied answer key",
+            "from the textbook index only"
+          ],
+          "correctIndex": 0,
+          "explanation": "Building the map from memory creates the retrieval attempt before feedback."
+        },
+        {
+          "prompt": "What should happen after a retrieval attempt?",
+          "options": [
+            "check your book and notes",
+            "assume every recalled detail was correct",
+            "avoid the topic for the rest of the term"
+          ],
+          "correctIndex": 0,
+          "explanation": "Checking the source provides feedback and corrects incomplete or mistaken recall."
+        }
       ]
     },
     {
-      "id": "spin",
-      "title": "How a free kick bends",
-      "summary": "A spinning ball turns the air around it, creating a sideways force that can curl a shot around a wall.",
-      "thumbnail": "https://adamthorne.com/api/lessons/images/spin.png",
-      "interests": ["Sports", "Science"],
+      "id": "interleaving",
+      "title": "Practice Choosing the Method",
+      "summary": "Interleaving mixes problem types so practice includes recognizing which strategy fits, not merely repeating a known procedure.",
+      "interests": [
+        "Self-improvement",
+        "Medium"
+      ],
       "minutes": 3,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/interleaving.png",
+      "sourceURL": "https://www.learningscientists.org/blog/2016/8/11-1",
       "blocks": [
-        {"type": "paragraph", "text": "A player strikes a free kick outside the wall of defenders. The ball starts wide, then curves back toward the goal. Once the foot loses contact, it is no longer steering the shot. Three main forces shape the flight: **weight** pulls downward, **drag** acts opposite the motion, and aerodynamic **lift** can push across the path. On a spinning soccer ball, that sideways or vertical lift produces the bend."},
-        {"type": "heading", "text": "Spin turns the airflow"},
-        {"type": "paragraph", "text": "From the ball’s point of view, air rushes past its surface. A thin layer of air near the surface is dragged in the direction of the spin. The spinning ball changes the flow around it and deflects the wake to one side. The air pushes the ball in the opposite direction. This aerodynamic lift on a spinning object is called the **Magnus effect**."},
-        {"type": "paragraph", "text": "The size of the Magnus force depends on several things, including the ball’s spin rate, forward speed and size, plus the density of the air. Real soccer balls add more complexity: their panels, seams and surface texture affect the thin boundary layer and the turbulent wake. Engineers therefore measure a lift coefficient instead of assuming an ideal smooth ball."},
-        {"type": "image", "url": "https://adamthorne.com/api/lessons/images/spin-detail.png", "alt": "An overhead view of a spinning soccer ball curving around a wall of defenders toward the goal.", "caption": "A sideways Magnus force continually changes the direction of the ball’s velocity."},
-        {"type": "heading", "text": "The foot chooses the spin axis"},
-        {"type": "paragraph", "text": "A strike through the center gives the ball forward speed with relatively little spin. An **off-center strike** creates a turning effect called torque as well as a forward push. If the spin axis is mostly vertical, the Magnus force is mostly horizontal and the shot curves left or right. Reverse the sidespin while keeping the rest of the kick similar and the usual curve reverses too."},
-        {"type": "paragraph", "text": "A mostly horizontal spin axis produces a mostly vertical lift force. Topspin can add a downward aerodynamic push, helping a shot dip; backspin can push upward. Gravity still pulls downward throughout the flight, and drag slows the ball. The observed path is the combined result of all these forces, not spin alone."},
-        {"type": "heading", "text": "Why the path keeps turning"},
-        {"type": "paragraph", "text": "Lift acts roughly perpendicular to the ball’s instantaneous flight direction. That means it changes the direction of the velocity rather than simply pushing once in a fixed direction. While the ball keeps spinning, the force keeps redirecting it, producing a curved path. As the ball slows and its spin changes, the amount of bend can change too."},
-        {"type": "quote", "text": "Watch a slow-motion free kick and look for two clues: where the foot hits the ball and which way the printed panels rotate."}
+        {
+          "type": "heading",
+          "text": "What interleaving changes"
+        },
+        {
+          "type": "paragraph",
+          "text": "Interleaving means switching between ideas while you study. Instead of solving twenty problems of one type and then twenty of another, you mix the types within a session. The approach is especially useful in subjects such as mathematics and physics, where success depends on selecting a strategy before carrying it out."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/interleaving.png",
+          "alt": "A mixed sequence of different problem types arranged for an interleaved study session",
+          "caption": "A mixed set hides the method label, so each problem begins with a choice."
+        },
+        {
+          "type": "heading",
+          "text": "Execution is not the whole task"
+        },
+        {
+          "type": "paragraph",
+          "text": "Blocked practice tells you which method to use. If every problem on a page is labeled “quadratic equations,” the page has already made the first decision. You can rehearse the algebra, but you do not practice noticing whether a new problem is quadratic, linear, geometric, or something else. This can produce smooth performance during practice without testing the decision required on an exam."
+        },
+        {
+          "type": "paragraph",
+          "text": "Interleaving makes method selection part of the practice. For each problem, you must inspect its features, retrieve candidate strategies, compare them, choose one, and then execute it. Mixing similar problem types also makes their differences easier to notice. A learner can ask: Which feature rules out one method? What clue favors another? That comparison builds discrimination, not just procedural speed."
+        },
+        {
+          "type": "heading",
+          "text": "Why it can feel worse"
+        },
+        {
+          "type": "paragraph",
+          "text": "The mixed sequence removes the rhythm created by repeating one procedure. You may pause longer, make more selection errors, and feel less fluent. The Learning Scientists note that interleaving can seem harder while helping learning in the long run. Difficulty during a study session is therefore not automatically evidence that the session is failing; it may reflect the extra work of identifying the problem type."
+        },
+        {
+          "type": "heading",
+          "text": "How to use it"
+        },
+        {
+          "type": "paragraph",
+          "text": "Switch after you have covered some ground. Changing topics every minute can become multitasking, while staying with one type for the entire session removes the selection challenge. A practical session might review one method briefly, solve a few examples, and then mix it with earlier methods. On a later pass, change the order again so position does not reveal the strategy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Interleaving is an organizer, not a complete learning system. While working on each item, use retrieval practice and elaboration: solve without looking at the answer, explain why the chosen method fits, and contrast it with a tempting alternative. Simply alternating between pages while rereading notes does not create the same decision practice."
+        },
+        {
+          "type": "heading",
+          "text": "A simple test"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ask whether the worksheet announces the strategy before each problem. If it does, shuffle compatible problem types and remove the labels. Keep enough time on each idea to understand it, but make the final set resemble the real task: recognize the structure, choose a method, and use it."
+        }
       ],
       "questions": [
-        {"prompt": "Which three main forces shape the ball after the foot loses contact?", "options": ["Weight, drag and aerodynamic lift", "Thrust, tension and buoyancy", "Only gravity"], "correctIndex": 0, "explanation": "The reading names weight, drag and aerodynamic lift as the three main forces after contact ends."},
-        {"prompt": "What is the lift on a spinning object called?", "options": ["The Doppler effect", "The Magnus effect", "The greenhouse effect"], "correctIndex": 1, "explanation": "The aerodynamic lift created by a spinning object is the Magnus effect."},
-        {"prompt": "Which kind of strike creates torque and spin?", "options": ["An off-center strike", "A strike through the exact center", "No contact with the ball"], "correctIndex": 0, "explanation": "An off-center strike creates a turning effect called torque as well as a forward push."},
-        {"prompt": "What kind of curve usually comes from a mostly vertical spin axis?", "options": ["A horizontal curve left or right", "No aerodynamic force", "Only a change in color"], "correctIndex": 0, "explanation": "A mostly vertical spin axis produces a mostly horizontal Magnus force."},
-        {"prompt": "What usually happens if the sidespin is reversed while the rest of the kick stays similar?", "options": ["The curve reverses", "Gravity reverses", "The ball stops immediately"], "correctIndex": 0, "explanation": "Reversing the sidespin reverses the usual direction of the curve."}
+        {
+          "prompt": "What does interleaving mean in the reading?",
+          "options": [
+            "Interleaving means switching between ideas while you study.",
+            "Interleaving means studying only one topic each month.",
+            "Interleaving means copying notes in several colors.",
+            "Interleaving means solving every problem with one formula."
+          ],
+          "correctIndex": 0,
+          "explanation": "Interleaving means switching between ideas while you study."
+        },
+        {
+          "prompt": "What important decision can blocked practice remove?",
+          "options": [
+            "Blocked practice tells you which method to use.",
+            "Blocked practice prevents all calculation errors.",
+            "Blocked practice chooses the exam date.",
+            "Blocked practice removes every worked example."
+          ],
+          "correctIndex": 0,
+          "explanation": "Blocked practice tells you which method to use, so the learner may rehearse execution without choosing the strategy."
+        },
+        {
+          "prompt": "What additional skill does a mixed problem set practice?",
+          "options": [
+            "Interleaving makes method selection part of the practice.",
+            "Interleaving makes every problem use the same procedure.",
+            "Interleaving removes the need to inspect problem features.",
+            "Interleaving guarantees perfect performance immediately."
+          ],
+          "correctIndex": 0,
+          "explanation": "Interleaving makes method selection part of the practice."
+        },
+        {
+          "prompt": "When should a learner switch ideas?",
+          "options": [
+            "Switch after you have covered some ground.",
+            "Switch after every sentence without exception.",
+            "Never switch during a study session.",
+            "Switch only after the exam."
+          ],
+          "correctIndex": 0,
+          "explanation": "Switch after you have covered some ground so interleaving does not turn into constant multitasking."
+        },
+        {
+          "prompt": "Which learning strategies should be used while working on interleaved items?",
+          "options": [
+            "retrieval practice and elaboration",
+            "rereading and copying only",
+            "multitasking and rapid switching",
+            "highlighting without solving"
+          ],
+          "correctIndex": 0,
+          "explanation": "The reading recommends retrieval practice and elaboration while focusing on each item."
+        }
+      ],
+      "level": "standard"
+    },
+    {
+      "id": "learning-techniques",
+      "title": "Study methods that hold up",
+      "summary": "A major review favors practice testing over rereading and highlighting, while preserving important caveats.",
+      "interests": [
+        "Self-improvement",
+        "Deep"
+      ],
+      "level": "deep",
+      "minutes": 3,
+      "sourceURL": "https://journals.sagepub.com/doi/full/10.1177/1529100612453266",
+      "thumbnail": "https://adamthorne.com/api/lessons/images/learning-techniques.png",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In 2013, John Dunlosky and colleagues reviewed ten common learning techniques. They did not ask only whether a method ever worked. They rated its utility across different learners, materials, kinds of tests, retention intervals, classroom settings, and practical costs. That distinction matters: **low utility does not mean zero benefit**, and high utility does not mean a technique works equally well in every form."
+        },
+        {
+          "type": "heading",
+          "text": "Practice testing: strong and broad"
+        },
+        {
+          "type": "paragraph",
+          "text": "The review rated **practice testing** as **high utility**. Here, testing means low-stakes or no-stakes study, not a graded final exam. Its essential action is **retrieving information from memory**: answer a question, solve a problem, explain an idea aloud, or write what you remember before checking the material. Hundreds of experiments had found that this retrieval can improve later learning and retention across many ages, subjects, and test formats."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/learning-techniques.png",
+          "alt": "A student closes a book, answers practice questions from memory, and then checks the answers.",
+          "caption": "Practice testing adds a retrieval step between studying and checking the material."
+        },
+        {
+          "type": "paragraph",
+          "text": "Implementation still matters. The kind of question, the number and timing of attempts, and whether retrieval succeeds can change the benefit. The authors recommend **feedback after an error** so a mistaken answer does not become the response a learner keeps repeating. A useful cycle is therefore attempt, check, correct, and later attempt again."
+        },
+        {
+          "type": "heading",
+          "text": "Rereading: some benefit, weaker evidence"
+        },
+        {
+          "type": "paragraph",
+          "text": "The review rated rereading as **low utility**. A second reading can improve recall, and spacing the readings may produce benefits across modest delays. But direct comparisons often found rereading inferior to practice testing, self-explanation, or elaborative questioning. Evidence was also thinner for younger learners and for whether rereading supports broad comprehension. The conclusion was not “never reread”; it was that limited study time can often buy more durable learning when rereading is replaced or followed by retrieval."
+        },
+        {
+          "type": "heading",
+          "text": "Highlighting: a marker is not a memory test"
+        },
+        {
+          "type": "paragraph",
+          "text": "Highlighting and underlining also received **low utility**. In most studied settings, marking text added little to later performance. It may help when a knowledgeable reader selects important ideas carefully, when a text is difficult, or when training and feedback prevent over-highlighting. Yet one study found a disadvantage on questions that required connecting ideas and making inferences. Highlighting can organize a page, but it does not itself require recall."
+        },
+        {
+          "type": "paragraph",
+          "text": "The practical comparison is simple. Use highlighting as a selective guide if it helps you navigate, and reread when a passage genuinely needs another pass. Then close the source and make practice testing the main event. The review supports a priority, not a prohibition: spend more of your study time trying to retrieve and correct knowledge than merely seeing it again."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Which technique received the review’s strongest rating among the three compared here?",
+          "options": [
+            "practice testing",
+            "rereading",
+            "highlighting"
+          ],
+          "correctIndex": 0,
+          "explanation": "The review gave practice testing a high-utility rating across many learners, materials, and tests."
+        },
+        {
+          "prompt": "What is the central action in practice testing?",
+          "options": [
+            "retrieving information from memory",
+            "copying every sentence",
+            "coloring each paragraph"
+          ],
+          "correctIndex": 0,
+          "explanation": "Practice testing asks the learner to produce an answer before checking the material."
+        },
+        {
+          "prompt": "What did the review recommend to limit repeated mistakes during practice testing?",
+          "options": [
+            "feedback after an error",
+            "avoiding all answer checks",
+            "grading every attempt"
+          ],
+          "correctIndex": 0,
+          "explanation": "Corrective feedback prevents an incorrect response from being practiced repeatedly."
+        },
+        {
+          "prompt": "What rating did rereading and highlighting receive?",
+          "options": [
+            "low utility",
+            "high utility",
+            "not reviewed"
+          ],
+          "correctIndex": 0,
+          "explanation": "Both methods showed narrower or less consistent benefits than practice testing."
+        },
+        {
+          "prompt": "How should the weaker rating be interpreted?",
+          "options": [
+            "low utility does not mean zero benefit",
+            "the methods always damage learning",
+            "the methods were never studied"
+          ],
+          "correctIndex": 0,
+          "explanation": "The review recognizes limited benefits while judging the techniques less general and efficient overall."
+        }
       ]
+    },
+    {
+      "id": "spacing-effects",
+      "title": "Space review for the finish line",
+      "summary": "The best time between study sessions depends on how long the memory must last.",
+      "interests": [
+        "Self-improvement",
+        "Technical"
+      ],
+      "level": "technical",
+      "minutes": 3,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/spacing-effects.png",
+      "sourceURL": "https://escholarship.org/uc/item/0kp5q19x",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Spacing is often summarized as “do not cram,” but that leaves out the important variable: when will the memory be tested? A review schedule that serves an exam tomorrow is not the schedule that best preserves knowledge for months. Cepeda and colleagues tested this relationship directly by varying both the delay before review and the delay before a final test."
+        },
+        {
+          "type": "heading",
+          "text": "Two clocks, not one"
+        },
+        {
+          "type": "paragraph",
+          "text": "The **interstudy gap** is the time between the first learning session and the review. The **retention interval** is the time between that review and the final test. More than 1,350 participants learned facts, reviewed them after gaps ranging up to 105 days, and took a final test after retention intervals ranging from **7 days** to 350 days. This design let the researchers ask whether one review gap works equally well for every test horizon."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/spacing-effects.png",
+          "alt": "A timeline comparing a short study-review-test schedule with a longer schedule that places the review weeks after initial learning.",
+          "caption": "The review gap should expand as the desired lifetime of the memory expands."
+        },
+        {
+          "type": "heading",
+          "text": "A ridge, not a universal interval"
+        },
+        {
+          "type": "paragraph",
+          "text": "At a fixed test delay, increasing the gap initially improved final-test performance. After an optimum, still-longer gaps gradually reduced it. More importantly, **the optimal gap increased** as the test moved farther into the future. The best schedule therefore forms a ridge across two dimensions: review gap and test delay. There is no single magic number of days that maximizes retention for every goal."
+        },
+        {
+          "type": "paragraph",
+          "text": "The proportions also changed. For a final test one week away, the estimated best gap was roughly 20% to 40% of the test delay—about one to three days. For a final test one year away, the best gap was only **about 5 to 10%** of that much longer delay, or roughly three to five weeks. The gap grows in absolute time even while it becomes a smaller fraction of the total horizon."
+        },
+        {
+          "type": "heading",
+          "text": "Tomorrow versus months away"
+        },
+        {
+          "type": "paragraph",
+          "text": "A test tomorrow was outside this experiment's measured range, because its shortest retention interval was 7 days. Still, the observed pattern makes the direction clear: for a one-day horizon, useful review gaps must be short, likely within the same day. If the knowledge is needed months later, compressing both sessions into one evening creates immediate fluency but poor long-term survival. Reviews separated by days or weeks better match the longer finish line."
+        },
+        {
+          "type": "paragraph",
+          "text": "The performance curve was asymmetric. Accuracy rose steeply when the gap moved away from near-zero spacing, then declined more gradually after the optimum. In this study, a gap somewhat longer than ideal was generally less costly than one that was much too short. That does not mean “wait as long as possible”; it means the common mistake is packing review too tightly for the length of retention desired."
+        },
+        {
+          "type": "heading",
+          "text": "The practical principle"
+        },
+        {
+          "type": "paragraph",
+          "text": "Start with the date when recall must still work, then place review far enough from initial learning to require genuine reconstruction. A near test calls for a short gap. A distant test calls for a longer one. Spacing is not merely the presence of breaks; it is matching the break to the lifespan the memory needs."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What term means the time between initial learning and review?",
+          "options": [
+            "interstudy gap",
+            "retention interval",
+            "final-test score"
+          ],
+          "correctIndex": 0,
+          "explanation": "The interstudy gap separates the first learning session from the later review."
+        },
+        {
+          "prompt": "What term means the time between review and the final test?",
+          "options": [
+            "retention interval",
+            "interstudy gap",
+            "retrieval threshold"
+          ],
+          "correctIndex": 0,
+          "explanation": "The retention interval begins after review and ends at the final test."
+        },
+        {
+          "prompt": "What was the experiment's shortest final-test delay?",
+          "options": [
+            "1 day",
+            "7 days",
+            "30 days",
+            "350 days"
+          ],
+          "correctIndex": 1,
+          "explanation": "The measured retention intervals began at 7 days, so a test tomorrow was not directly tested."
+        },
+        {
+          "prompt": "What happened to the best review gap as the test moved farther away?",
+          "options": [
+            "the optimal gap increased",
+            "the optimal gap disappeared",
+            "the optimal gap stayed fixed"
+          ],
+          "correctIndex": 0,
+          "explanation": "Longer retention goals were served by longer absolute gaps before review."
+        },
+        {
+          "prompt": "About what fraction of a one-year delay produced the best gap?",
+          "options": [
+            "about 5 to 10%",
+            "about 20 to 40%",
+            "about 60 to 80%"
+          ],
+          "correctIndex": 0,
+          "explanation": "For a one-year test delay, the estimated optimum was about 5 to 10%, or roughly three to five weeks."
+        }
+      ]
+    },
+    {
+      "id": "great-wave",
+      "title": "Find Mount Fuji in the Great Wave",
+      "summary": "A short looking guide to Hokusai's famous print, where an enormous wave makes Japan's largest mountain seem surprisingly small.",
+      "interests": [
+        "Art / humanities",
+        "Easy"
+      ],
+      "minutes": 2,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/great-wave.png",
+      "sourceURL": "https://www.metmuseum.org/art/collection/search/45434",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Look past the wave"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hokusai's Great Wave immediately pulls your eyes toward the huge blue curve and its white, claw-like tips. But the print belongs to a series about a mountain. Before reading farther, look for a small pale triangle near the center of the horizon, inside the hollow of the cresting wave. That triangle is Mount Fuji."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/great-wave.png",
+          "alt": "Hokusai's Great Wave with boats beneath a curling blue wave and small Mount Fuji on the horizon",
+          "caption": "Mount Fuji is the small triangular form framed beneath the wave's curve."
+        },
+        {
+          "type": "heading",
+          "text": "Why the mountain looks tiny"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mount Fuji is enormous in the real landscape, yet here it seems smaller than the wave and even smaller than parts of the boats. Hokusai uses perspective to make Mount Fuji appear small. The mountain is far away, while the wave fills the foreground. The Met describes Fuji as a small triangular mound placed within the hollow of the wave."
+        },
+        {
+          "type": "paragraph",
+          "text": "Now compare the two shapes. Fuji has a calm, steady triangle. The wave is curved, broken, and full of motion. White foam reaches downward while the narrow boats tilt through the rough water. The scale contrast makes the scene feel dramatic without removing the distant mountain from view. Fuji remains a quiet visual anchor."
+        },
+        {
+          "type": "heading",
+          "text": "A print from a larger series"
+        },
+        {
+          "type": "paragraph",
+          "text": "The museum's full title is Under the Wave off Kanagawa, also known as The Great Wave. Hokusai made it ca. 1830-32 during Japan's Edo period. It comes from Thirty-six Views of Mount Fuji, a landscape series that shows the mountain from different places and under different conditions. The wave may dominate this particular view, but Fuji connects it to the rest of the series."
+        },
+        {
+          "type": "heading",
+          "text": "Material and color"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Met identifies the medium as Woodblock print; ink and color on paper. This is not a single oil painting on canvas. It is a printed work made through the woodblock process. The museum also notes Hokusai's use of indigo and imported Prussian blue in his landscapes. Here, deep and lighter blues separate the wave, water, sky, and boats while the paper's pale areas help form foam and snow."
+        },
+        {
+          "type": "heading",
+          "text": "Look once more"
+        },
+        {
+          "type": "paragraph",
+          "text": "Trace the curve from the wave's highest point down toward the horizon. Its opening guides your eye toward Fuji. Then move back to the boats and notice how their long lines point across the churning water. The print balances near and far, motion and stillness, and huge and small. Its effect begins with a simple surprise: the famous mountain is easy to miss."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Where should a viewer look for Mount Fuji?",
+          "options": [
+            "near the center of the horizon, inside the hollow of the cresting wave",
+            "at the highest white tip of the wave",
+            "inside the nearest boat",
+            "outside the picture on the left"
+          ],
+          "correctIndex": 0,
+          "explanation": "Mount Fuji appears near the center of the horizon, inside the hollow of the cresting wave."
+        },
+        {
+          "prompt": "What medium does The Met list for the work?",
+          "options": [
+            "Oil paint on canvas",
+            "Woodblock print; ink and color on paper",
+            "Bronze sculpture",
+            "Charcoal on silk"
+          ],
+          "correctIndex": 1,
+          "explanation": "The museum lists Woodblock print; ink and color on paper."
+        },
+        {
+          "prompt": "When did Hokusai make this print?",
+          "options": [
+            "ca. 1830-32",
+            "ca. 1630-32",
+            "ca. 1930-32",
+            "ca. 2000-02"
+          ],
+          "correctIndex": 0,
+          "explanation": "The Met dates the print to ca. 1830-32."
+        },
+        {
+          "prompt": "Which series includes The Great Wave?",
+          "options": [
+            "Thirty-six Views of Mount Fuji",
+            "One Hundred Views of Edo",
+            "Eight Views of the Ryukyu Islands",
+            "The Fifty-three Stations"
+          ],
+          "correctIndex": 0,
+          "explanation": "The Great Wave belongs to Thirty-six Views of Mount Fuji."
+        },
+        {
+          "prompt": "How does the composition reduce the mountain's apparent scale?",
+          "options": [
+            "Hokusai uses perspective to make Mount Fuji appear small.",
+            "Hokusai removes Mount Fuji from the image.",
+            "Hokusai places Mount Fuji inside a boat.",
+            "Hokusai paints the mountain larger than the wave."
+          ],
+          "correctIndex": 0,
+          "explanation": "Hokusai uses perspective to make Mount Fuji appear small."
+        }
+      ],
+      "level": "light"
+    },
+    {
+      "id": "woman-balance",
+      "title": "What is she weighing?",
+      "summary": "Vermeer’s empty balance and a painting within the painting turn a quiet room into a question about judgment.",
+      "interests": [
+        "Art / humanities",
+        "Medium"
+      ],
+      "level": "standard",
+      "minutes": 2,
+      "sourceURL": "https://www.nga.gov/artworks/1236-woman-holding-balance",
+      "thumbnail": "https://adamthorne.com/api/lessons/images/woman-balance.png",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Begin with the smallest object. A woman holds a delicate balance between the fingers of her right hand and watches it settle. Gold chains and strands of pearls lie nearby, so an early glance may suggest that she is weighing treasure. Look closer: **the pans are empty**. Their arms hang level in **equilibrium**. The action is balancing, not measuring a pearl or coin."
+        },
+        {
+          "type": "heading",
+          "text": "A second picture changes the room"
+        },
+        {
+          "type": "paragraph",
+          "text": "Now look behind her. A large, dark-framed painting shows **the Last Judgment**: Christ appears above figures who rise, twist, and look upward. Vermeer places the woman’s poised hand near the frame while setting the fine scales against a bare patch of pale wall, where their shape can be seen. The National Gallery notes a visual and verbal link: judging and weighing are related acts."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/woman-balance.png",
+          "alt": "Vermeer’s Woman Holding a Balance, showing a woman with empty scales before a Last Judgment painting.",
+          "caption": "The empty balance, worldly valuables, and Last Judgment share one carefully arranged interior."
+        },
+        {
+          "type": "paragraph",
+          "text": "Light from the left touches the woman’s face, hands, and fur-trimmed blue jacket. She does not hurry. The balance’s stillness echoes the stable geometry of the room and her lowered gaze. The museum describes this physical balance as suggestive of an inward one: a moment of examining choices before acting."
+        },
+        {
+          "type": "heading",
+          "text": "Between treasure and judgment"
+        },
+        {
+          "type": "paragraph",
+          "text": "One interpretation follows the arrangement of objects. Pearls and gold represent valuable things in ordinary life. The Last Judgment introduces spiritual consequences beyond that life. Between them stands a person holding a true, empty balance. The National Gallery reads the scene as an appeal to **temperance and moderation**: possess and choose without letting desire tip the scale. It also relates the scene to Christian practices of examining one’s conscience before imagining final judgment."
+        },
+        {
+          "type": "heading",
+          "text": "Evidence before certainty"
+        },
+        {
+          "type": "paragraph",
+          "text": "That reading is coherent, but symbolism is not a solved equation. The painting itself does not provide a written explanation from Vermeer. The quiet woman might suggest serenity, moral reflection, ordinary household care, or several of these at once. Even her inward state cannot be observed directly; it is inferred from pose, light, and setting."
+        },
+        {
+          "type": "paragraph",
+          "text": "A careful viewer can therefore separate observation from interpretation. We can observe empty, level scales, jewelry on the table, and a Judgment scene on the wall. Connecting them to moral self-weighing is **a plausible interpretation, not a proven intention**. Vermeer’s achievement is that the visible details make the question feel precise while leaving the answer open."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What does close looking reveal about the balance?",
+          "options": [
+            "the pans are empty",
+            "one pan contains a pearl",
+            "both pans contain gold coins"
+          ],
+          "correctIndex": 0,
+          "explanation": "The level pans hold no pearl, coin, or other visible object."
+        },
+        {
+          "prompt": "What painting hangs behind the woman?",
+          "options": [
+            "the Last Judgment",
+            "a Dutch seascape",
+            "a portrait of Vermeer"
+          ],
+          "correctIndex": 0,
+          "explanation": "The background picture shows Christ above figures rising and looking upward."
+        },
+        {
+          "prompt": "What physical state have the scales reached?",
+          "options": [
+            "equilibrium",
+            "rapid motion",
+            "complete collapse"
+          ],
+          "correctIndex": 0,
+          "explanation": "The balance hangs level, creating a visual center of stillness."
+        },
+        {
+          "prompt": "Which values does the National Gallery connect to the scene?",
+          "options": [
+            "temperance and moderation",
+            "speed and competition",
+            "wealth without limits"
+          ],
+          "correctIndex": 0,
+          "explanation": "The museum reads the balance as an invitation to measured choices between worldly and spiritual concerns."
+        },
+        {
+          "prompt": "How should the moral reading be described?",
+          "options": [
+            "a plausible interpretation, not a proven intention",
+            "a written statement by Vermeer",
+            "an interpretation disproved by the painting"
+          ],
+          "correctIndex": 0,
+          "explanation": "The objects support the reading, but no surviving statement proves a single intended meaning."
+        }
+      ]
+    },
+    {
+      "id": "japanese-woodcuts",
+      "title": "How a print travels",
+      "summary": "French artists adapted Japanese composition, color and line to make new images of modern Paris.",
+      "interests": [
+        "Art / humanities",
+        "Deep"
+      ],
+      "level": "deep",
+      "minutes": 3,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/japanese-woodcuts.png",
+      "sourceURL": "https://www.metmuseum.org/met-publications/the-great-wave-the-influence-of-japanese-woodcuts-on-french-prints",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When Japanese ukiyo-e woodcuts became widely available in nineteenth-century France, artists encountered a pictorial system different from academic European modeling. The prints made ordinary life visually forceful through broad color areas, strong contour, unusual viewpoints, patterns and asymmetrical arrangements. French printmakers did not simply reproduce Japanese images. They treated those devices as a new visual grammar for their own subjects and materials."
+        },
+        {
+          "type": "heading",
+          "text": "Degas changes the viewpoint"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Met catalog places Edgar Degas beside Suzuki Harunobu. Harunobu's domestic scenes often arrange **one standing and one seated** figure inside a tightly enclosed room. Degas reused that relationship in prints of dancers and of Mary Cassatt visiting the Louvre. He also adopted a high viewpoint, asymmetry and figures cut by the image edge. Yet his museum visitors remain part of European urban realism. The Japanese structure creates tension and immediacy inside a distinctly Parisian scene."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/japanese-woodcuts.png",
+          "alt": "Side-by-side comparison of a Japanese ukiyo-e interior and a French print using a high viewpoint, flat patterns, asymmetry and cropped figures.",
+          "caption": "Influence becomes visible through shared formal choices, even when subject, setting and printing process change."
+        },
+        {
+          "type": "heading",
+          "text": "Cassatt translates subject and process"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mary Cassatt's *The Tub* is paired with Kitagawa Utamaro's woodcut of a woman bathing a child. Both bring the viewer close to an unheroic moment of care and organize it with **simple outlines, flat colors, and multiple patterns**. Cassatt borrowed the upright format, elevated angle and intimate mother-child theme. But she moved the scene into a French domestic interior and printed with **metal plates instead of woodblocks**, combining drypoint, soft-ground etching and aquatint. The result is not a duplicate Utamaro; it is a technical and cultural conversion."
+        },
+        {
+          "type": "heading",
+          "text": "Lautrec turns the lesson into a poster"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ukiyo-e actor prints showed Henri de Toulouse-Lautrec how a single outlined figure could command a sheet. In posters such as *Aristide Bruant* and *Divan Japonais*, he used dark silhouettes, lively contour and bright, unmodeled color masses. He integrated lettering with the image much as Japanese designers integrated calligraphy. Cropped bodies and shallow space made **Parisian nightlife** feel immediate, while the bold shapes remained readable from the street."
+        },
+        {
+          "type": "heading",
+          "text": "Influence is a choice, not a trace"
+        },
+        {
+          "type": "paragraph",
+          "text": "A side-by-side comparison should therefore ask what was retained, what was changed and what problem the borrowed device solved. Degas combined Japanese design with European observation. Cassatt shifted both culture and medium. Lautrec applied the economy of actor prints to commercial lithography. Across these cases, influence is best understood as **selective translation**: artists preserve useful relationships among line, color, viewpoint and pattern while making those relationships serve another place and purpose."
+        },
+        {
+          "type": "paragraph",
+          "text": "That account also avoids treating Japanese woodcuts as a box of exotic motifs. Ukiyo-e offered working solutions to composition: how to flatten space without losing clarity, how to crop a figure without losing action, and how to make everyday subjects monumental. French artists learned from those solutions, then recombined them with their own tools, audiences and modern-life subjects."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Which figure arrangement connects Harunobu's scenes with Degas's prints?",
+          "options": [
+            "one standing and one seated",
+            "three figures in a pyramid",
+            "one figure centered under an arch"
+          ],
+          "correctIndex": 0,
+          "explanation": "The catalog comparison identifies one standing and one seated figure as a shared compositional formula."
+        },
+        {
+          "prompt": "Which visual features connect Cassatt's prints with ukiyo-e?",
+          "options": [
+            "simple outlines, flat colors, and multiple patterns",
+            "deep shadows, polished modeling, and central perspective",
+            "thick oil paint, canvas texture, and hidden contours"
+          ],
+          "correctIndex": 0,
+          "explanation": "Cassatt adapted simple outlines, flat colors and layered patterns from Japanese prints."
+        },
+        {
+          "prompt": "How did Cassatt's printing process differ from Japanese woodcut production?",
+          "options": [
+            "metal plates instead of woodblocks",
+            "digital screens instead of paper",
+            "oil paint instead of printing ink"
+          ],
+          "correctIndex": 0,
+          "explanation": "Cassatt translated the look through drypoint, etching and aquatint on metal plates."
+        },
+        {
+          "prompt": "What setting did Toulouse-Lautrec depict with ukiyo-e-inspired poster design?",
+          "options": [
+            "Parisian nightlife",
+            "medieval monasteries",
+            "Roman battlefields",
+            "Arctic expeditions"
+          ],
+          "correctIndex": 0,
+          "explanation": "His flat silhouettes, contours and cropped forms presented Parisian nightlife with street-level immediacy."
+        },
+        {
+          "prompt": "What phrase best describes the article's account of artistic influence?",
+          "options": [
+            "selective translation",
+            "exact duplication",
+            "unrelated coincidence"
+          ],
+          "correctIndex": 0,
+          "explanation": "Selective translation captures how French artists kept useful formal relationships while changing medium, setting and purpose."
+        }
+      ]
+    },
+    {
+      "id": "vermeer-technique",
+      "title": "Reading Vermeer Beneath the Surface",
+      "summary": "Microscopy and technical imaging reveal layers, materials, and revisions in Woman Holding a Balance, but each interpretation must remain tied to physical evidence.",
+      "interests": [
+        "Art / humanities",
+        "Technical"
+      ],
+      "minutes": 3,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/vermeer-technique.png",
+      "sourceURL": "https://www.nga.gov/research/publications/online-editions/dutch-paintings-seventeenth-century/woman-holding-balance-c",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "A painting is a stack of evidence"
+        },
+        {
+          "type": "paragraph",
+          "text": "A conservator does not see only the finished scene in Vermeer's Woman Holding a Balance. Microscopy and imaging can separate parts of its construction: the canvas, ground, painted sketch, final paint, later repairs, and varnish. The National Gallery of Art reports a moderately thick, warm buff ground beneath a brown painted sketch. Thin final paint sometimes lets these lower layers affect the visible color."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/vermeer-technique.png",
+          "alt": "Technical examination of Vermeer's Woman Holding a Balance showing visible paint and underlying layers",
+          "caption": "Different examination methods reveal different parts of a painting's material history."
+        },
+        {
+          "type": "heading",
+          "text": "Layers explain surface effects"
+        },
+        {
+          "type": "paragraph",
+          "text": "The warm ground is physically present; its visual role is an interpretation supported by where thin paint allows it to show through. The Gallery concludes that it warms the flesh tones and hood. The brown sketch remains visible in places and contributes to shadows in the blue jacket. Vermeer also used fluid, finely ground paint for smooth passages and thicker rounded touches for bright reflections. Layer structure therefore connects an observed material to a visible effect."
+        },
+        {
+          "type": "heading",
+          "text": "Imaging methods answer different questions"
+        },
+        {
+          "type": "paragraph",
+          "text": "An X-radiograph records differences in how materials absorb or transmit X-rays. It showed no visible pentimenti, or painted changes, in this case. That does not prove there were no revisions. An infrared photograph reveals a change in the position of the balance. The Gallery reports that Vermeer enlarged and lowered it. A change can appear in one imaging method but not another because each method responds to different materials and layer properties."
+        },
+        {
+          "type": "heading",
+          "text": "Pigments test a visual guess"
+        },
+        {
+          "type": "paragraph",
+          "text": "The balance pans contain small light marks that earlier viewers could mistake for gold or pearls. Microscopic comparison provides a check. The scale highlights do not contain the lead-tin yellow used for painted gold. They also lack the two-layer structure Vermeer used for pearls: a grayish underlayer plus a bright highlight. The Gallery therefore interprets the marks as reflections from the window and infers that the pans are empty. The material facts support the inference without turning it into direct observation."
+        },
+        {
+          "type": "heading",
+          "text": "Small traces suggest working methods"
+        },
+        {
+          "type": "paragraph",
+          "text": "Microscopy found a pinhole in the back wall near the balance. The hole is observable. Its purpose is not. The pinhole probably anchored strings used to establish perspective lines. Words such as “probably” matter because another explanation remains possible. Similarly, regular tacking holes and ground losses along folded canvas edges support the conclusion that the original painted format was smaller before later restretching and overpainting enlarged it."
+        },
+        {
+          "type": "heading",
+          "text": "Evidence before story"
+        },
+        {
+          "type": "paragraph",
+          "text": "Observation identifies the evidence; inference explains what that evidence may mean. Good technical art history keeps both visible. It can show that Vermeer revised the balance, built light from layers, and adjusted edges, while still distinguishing a measured material, an image pattern, and a proposed account of the artist's process."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What lies beneath the brown painted sketch?",
+          "options": [
+            "a moderately thick, warm buff ground",
+            "a sheet of polished metal",
+            "a black paper collage",
+            "a modern acrylic coating"
+          ],
+          "correctIndex": 0,
+          "explanation": "The National Gallery reports a moderately thick, warm buff ground beneath the painted sketch."
+        },
+        {
+          "prompt": "Which finding demonstrates a revision to the balance?",
+          "options": [
+            "An infrared photograph reveals a change in the position of the balance.",
+            "The X-radiograph proves that no revision occurred.",
+            "The varnish contains a complete second balance.",
+            "The canvas weave identifies the model."
+          ],
+          "correctIndex": 0,
+          "explanation": "An infrared photograph reveals a change in the position of the balance."
+        },
+        {
+          "prompt": "What is the cautious interpretation of the pinhole near the balance?",
+          "options": [
+            "The pinhole probably anchored strings used to establish perspective lines.",
+            "The pinhole certainly held a jewel.",
+            "The pinhole proves the painting was unfinished.",
+            "The pinhole was made by an X-ray machine."
+          ],
+          "correctIndex": 0,
+          "explanation": "The pinhole probably anchored strings used to establish perspective lines, but its purpose cannot be observed directly."
+        },
+        {
+          "prompt": "What pigment comparison argues against gold in the scale pans?",
+          "options": [
+            "The scale highlights do not contain the lead-tin yellow used for painted gold.",
+            "The scale highlights contain only modern plastic.",
+            "The gold chain contains no yellow pigment.",
+            "The scale pans were cut out of the canvas."
+          ],
+          "correctIndex": 0,
+          "explanation": "The scale highlights do not contain the lead-tin yellow used for painted gold."
+        },
+        {
+          "prompt": "What principle keeps technical interpretation cautious?",
+          "options": [
+            "Observation identifies the evidence; inference explains what that evidence may mean.",
+            "Every visible mark has only one possible explanation.",
+            "Imaging removes the need for interpretation.",
+            "A story is stronger when evidence is omitted."
+          ],
+          "correctIndex": 0,
+          "explanation": "Observation identifies the evidence; inference explains what that evidence may mean."
+        }
+      ],
+      "level": "technical"
     }
   ]
 }

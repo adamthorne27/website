@@ -4,8 +4,8 @@ Steady Days reads `https://adamthorne.com/api/lessons?date=YYYY-MM-DD`. The cPan
 
 ## Publish or revise a day
 
-1. Add `site/public/api/lessons/days/YYYY-MM-DD.json` using the schema in the Steady Days `LessonFeed.md` file.
-2. Put compressed PNG or JPEG illustrations in `site/public/api/lessons/images/` and use absolute `https://adamthorne.com/api/lessons/images/...` URLs in the JSON.
+1. Add `site/public/api/lessons/days/YYYY-MM-DD.json` using the schema in the Steady Days `LessonFeed.md` file. Include the original publisher’s public HTTPS URL as `sourceURL`.
+2. Put compressed PNG or JPEG illustrations in `site/public/api/lessons/images/` and use absolute `https://adamthorne.com/api/lessons/images/...` URLs in the JSON. The original illustration set can be regenerated with `node scripts/generate-steady-days-images.mjs`.
 3. Validate the response from the Steady Days project:
 
 ```sh
