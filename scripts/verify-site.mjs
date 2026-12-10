@@ -22,6 +22,42 @@ for (const asset of ['favicon.svg', 'robots.txt', 'portfolio-preview-2026-10.jpg
 	await access(path.join('dist', asset));
 }
 
+const lessonDate = '2026-12-10';
+const lessonRoot = 'api/lessons';
+const lessonImages = ['strings', 'strings-detail', 'moon', 'moon-detail', 'space', 'space-detail', 'spin', 'spin-detail'];
+for (const asset of ['index.php', '.htaccess', `days/${lessonDate}.json`, ...lessonImages.map((name) => `images/${name}.png`)]) {
+	await access(path.join('dist', lessonRoot, asset));
+}
+
+const lessonFeed = JSON.parse(await readFile(path.join('dist', lessonRoot, 'days', `${lessonDate}.json`), 'utf8'));
+assert.equal(lessonFeed.date, lessonDate, 'The published lesson feed must match its filename');
+assert.equal(lessonFeed.articles.length, 4, 'Publish the complete four-story reading list');
+assert.equal(new Set(lessonFeed.articles.map((article) => article.id)).size, lessonFeed.articles.length, 'Lesson IDs must be unique');
+for (const article of lessonFeed.articles) {
+	assert.ok(article.id && article.title && article.summary, 'Each lesson needs an ID, title, and summary');
+	assert.ok(Number.isInteger(article.minutes) && article.minutes > 0, 'Each lesson needs a positive integer reading time');
+	assert.ok(Array.isArray(article.interests) && article.interests.length > 0, 'Each lesson needs at least one interest');
+	assert.ok(article.blocks.some((block) => block.type === 'paragraph' && block.text), 'Each lesson needs a paragraph');
+	assert.equal(article.questions.length, 5, 'Each lesson needs exactly five questions');
+	assert.equal(new Set(article.questions.map((question) => question.prompt)).size, 5, 'Lesson question prompts must be unique');
+	for (const question of article.questions) {
+		assert.ok(question.prompt && question.explanation, 'Each lesson question needs a prompt and explanation');
+		assert.ok(question.options.length >= 2 && question.options.length <= 6, 'Each question needs two to six options');
+		assert.equal(new Set(question.options).size, question.options.length, 'Question options must be distinct');
+		assert.ok(Number.isInteger(question.correctIndex) && question.correctIndex >= 0 && question.correctIndex < question.options.length, 'Question answer index is invalid');
+	}
+	const imageURLs = [article.thumbnail, ...article.blocks.filter((block) => block.type === 'image').map((block) => block.url)];
+	for (const source of imageURLs) {
+		const url = new URL(source);
+		assert.equal(url.origin, 'https://adamthorne.com', 'Lesson images must use the public HTTPS site');
+		await access(path.join('dist', decodeURIComponent(url.pathname.slice(1))));
+	}
+}
+for (const name of lessonImages) {
+	const image = await readFile(path.join('dist', lessonRoot, 'images', `${name}.png`));
+	assert.deepEqual([...image.subarray(0, 8)], [137, 80, 78, 71, 13, 10, 26, 10], `${name}.png must be a PNG file`);
+}
+
 const pages = new Map(await Promise.all(routes.map(async (route) => [route, await readFile(path.join('dist', route), 'utf8')])));
 const base = 'https://adamthorne.com';
 const demoIds = ['digit-canvas', 'completion-canvas', 'encoder-state', 'encoder-values', 'digit-guess', 'digit-confidence', 'digit-alternatives', 'digit-announcement', 'drawing-hint', 'digit-clear', 'digit-example', 'state-editor', 'state-slider', 'state-restore'];
