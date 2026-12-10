@@ -4,405 +4,113 @@
     {
       "id": "strings",
       "title": "Why a guitar sounds like a guitar",
-      "summary": "Two instruments can play the same note at the same volume. Your ears still know which is which.",
+      "summary": "A plucked string makes a family of vibrations, then the bridge and wooden body turn them into the sound we recognize.",
       "thumbnail": "https://adamthorne.com/api/lessons/images/strings.png",
-      "interests": [
-        "Music",
-        "Science"
-      ],
-      "minutes": 2,
+      "interests": ["Music", "Science"],
+      "minutes": 3,
       "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Close your eyes and imagine a piano and a guitar taking turns playing the same A. Even if someone carefully matches their volume, you can probably tell them apart. The quality that gives each sound its own character is called **timbre**."
-        },
-        {
-          "type": "heading",
-          "text": "One string, many vibrations"
-        },
-        {
-          "type": "paragraph",
-          "text": "Pluck a guitar string. The whole length swings back and forth. At the same time, the two halves can vibrate in opposite directions, with a still point in the middle. Thirds, quarters and smaller sections can move too. All of those motions add together."
-        },
-        {
-          "type": "image",
-          "url": "https://adamthorne.com/api/lessons/images/strings-detail.png",
-          "alt": "Three strings vibrating as one arc, two opposite arcs and three alternating arcs.",
-          "caption": "The first three vibration patterns of an ideal string, drawn separately so you can see them."
-        },
-        {
-          "type": "paragraph",
-          "text": "If the whole string vibrates 220 times a second, its fundamental frequency is 220 hertz. The next two patterns vibrate at 440 and 660 hertz. These multiples of the fundamental are called *harmonics*. Their relative strengths help give a note its color."
-        },
-        {
-          "type": "heading",
-          "text": "A tiny experiment"
-        },
-        {
-          "type": "paragraph",
-          "text": "Pluck near the middle of the string. Then pluck close to the bridge, where the string meets the body. Keep the same string and the same fret. The pitch stays roughly the same, but the second note sounds brighter because higher harmonics are more prominent."
-        },
-        {
-          "type": "paragraph",
-          "text": "The first instant of a note matters too. A pick scraping a string leaves a different little burst of sound from a piano hammer striking one. Musicians call that opening the **attack**."
-        },
-        {
-          "type": "quote",
-          "text": "Try listening to the first split second of the next song you hear. What gives the instrument away?"
-        }
+        {"type": "paragraph", "text": "A guitar and a piano can play the same A at the same loudness, yet you identify them almost immediately. The quality that distinguishes sounds with the same pitch and loudness is called **timbre**. Timbre comes partly from the mixture of frequencies in a note and partly from how that mixture changes from the instant the note begins until it fades."},
+        {"type": "heading", "text": "One string makes a family of frequencies"},
+        {"type": "paragraph", "text": "When you pluck a guitar string, waves travel toward both fixed ends and reflect. Only certain repeating patterns fit between those ends. In the simplest pattern, the whole string moves as one broad arc while both ends remain still. That is the **fundamental**, or first harmonic, and it usually determines the pitch you hear."},
+        {"type": "paragraph", "text": "The string can also vibrate in two halves, three thirds and still smaller sections at the same time. These patterns have stationary points called **nodes**. For an ideal fixed string, their frequencies are whole-number multiples of the fundamental. If the fundamental is 220 hertz, the second harmonic is 440 hertz and the third harmonic is 660 hertz. Your ear receives all of these motions added together, not as separate notes."},
+        {"type": "image", "url": "https://adamthorne.com/api/lessons/images/strings-detail.png", "alt": "Three standing-wave patterns on a fixed string, showing one, two and three vibrating sections.", "caption": "The fundamental and the next two harmonics fit one, two and three half-wavelengths between the fixed ends."},
+        {"type": "heading", "text": "Where you pluck changes the color"},
+        {"type": "paragraph", "text": "The plucking point changes the relative strength of the harmonics. Pluck near the middle and the motion is dominated by lower patterns, producing a rounder sound. Pluck close to the bridge and higher harmonics become more prominent, producing a brighter, sharper sound. The fundamental pitch can stay nearly the same while the timbre changes."},
+        {"type": "paragraph", "text": "The beginning of the note matters too. Musicians call this opening the **attack**. A pick scraping and releasing a string produces a brief burst that differs from a fingertip release or a piano hammer strike. Because the strengths of different frequencies change during this opening moment, the attack gives your brain an especially useful clue about which instrument is playing."},
+        {"type": "heading", "text": "The wooden body joins in"},
+        {"type": "paragraph", "text": "A bare string moves little air, so it is quiet by itself. On an acoustic guitar, the **bridge** transfers the string’s vibration to the soundboard, the large wooden top. The soundboard moves a much greater area of air. The body and enclosed air also have their own resonances, strengthening some frequency ranges more than others. The sound you hear is therefore not the string alone: it is the string, bridge, wood and air responding together."},
+        {"type": "quote", "text": "Try the same fretted note twice: once near the middle of the string and once near the bridge. Listen for the pitch that stays put and the brightness that changes."}
       ],
       "questions": [
-        {
-          "prompt": "What distinguishes two notes with the same pitch and volume?",
-          "options": [
-            "Tempo",
-            "Timbre",
-            "Duration alone"
-          ],
-          "correctIndex": 1,
-          "explanation": "Timbre is the character that lets you recognize a sound."
-        },
-        {
-          "prompt": "What happens when a guitar string vibrates in halves?",
-          "options": [
-            "The whole string stops moving",
-            "Only one half moves",
-            "The midpoint stays still in that pattern"
-          ],
-          "correctIndex": 2,
-          "explanation": "The halves move in opposite directions around a still midpoint."
-        },
-        {
-          "prompt": "What is the third harmonic of a 220 Hz fundamental?",
-          "options": [
-            "660 Hz",
-            "440 Hz",
-            "223 Hz"
-          ],
-          "correctIndex": 0,
-          "explanation": "The third harmonic is three times the fundamental."
-        },
-        {
-          "prompt": "How could you make the same fretted note sound brighter?",
-          "options": [
-            "Move to a lower fret",
-            "Pluck closer to the bridge",
-            "Mute the string entirely"
-          ],
-          "correctIndex": 1,
-          "explanation": "Plucking near the bridge emphasizes higher harmonics."
-        },
-        {
-          "prompt": "What does the attack describe?",
-          "options": [
-            "How long a note lasts",
-            "The loudest harmonic",
-            "How the note begins"
-          ],
-          "correctIndex": 2,
-          "explanation": "The opening sound can reveal the instrument."
-        }
+        {"prompt": "What is the quality that distinguishes sounds with the same pitch and loudness?", "options": ["Tempo", "Timbre", "Rhythm"], "correctIndex": 1, "explanation": "The reading defines timbre as the quality that distinguishes sounds with the same pitch and loudness."},
+        {"prompt": "What is the third harmonic of a 220 Hz fundamental?", "options": ["220 Hz", "440 Hz", "660 Hz"], "correctIndex": 2, "explanation": "For an ideal fixed string, the third harmonic is three times the 220 Hz fundamental."},
+        {"prompt": "What are stationary points on a vibrating string called?", "options": ["Nodes", "Bridges", "Sound holes"], "correctIndex": 0, "explanation": "The reading identifies stationary points in the vibration patterns as nodes."},
+        {"prompt": "Where should you pluck to make higher harmonics more prominent?", "options": ["Close to the bridge", "Exactly over the sound hole", "At either fixed end"], "correctIndex": 0, "explanation": "Plucking close to the bridge emphasizes higher harmonics and produces a brighter sound."},
+        {"prompt": "Which part transfers string vibration to an acoustic guitar’s soundboard?", "options": ["The tuning peg", "The bridge", "The fret marker"], "correctIndex": 1, "explanation": "The bridge carries the string’s vibration into the soundboard."}
       ]
     },
     {
       "id": "moon",
       "title": "Why the Moon changes shape",
-      "summary": "A lamp and a ball can explain a whole month of crescents and full moons.",
+      "summary": "The Moon is always half lit. Its phases come from our changing view of that sunlit half.",
       "thumbnail": "https://adamthorne.com/api/lessons/images/moon.png",
-      "interests": [
-        "Space",
-        "Science"
-      ],
-      "minutes": 2,
+      "interests": ["Space", "Science"],
+      "minutes": 3,
       "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Sometimes the Moon looks like a fingernail. Two weeks later it can look almost round. The Sun lights roughly half of the Moon at any moment. What changes is how much of that bright half faces us."
-        },
-        {
-          "type": "heading",
-          "text": "Make a Moon in your room"
-        },
-        {
-          "type": "paragraph",
-          "text": "Put a lamp at eye level. Hold a ball at arm’s length between you and the lamp. The side facing you is mostly dark. That is the geometry of a **new moon**."
-        },
-        {
-          "type": "paragraph",
-          "text": "Turn a quarter turn while keeping the ball in front of you. You can now see half of its illuminated side and half of its shaded side. The disk looks half bright. Astronomers call this the *first quarter* because the Moon has covered about a quarter of its cycle."
-        },
-        {
-          "type": "image",
-          "url": "https://adamthorne.com/api/lessons/images/moon-detail.png",
-          "alt": "A dark disk followed by a brightening crescent, half moon, nearly full moon and full moon.",
-          "caption": "From new to full, a growing fraction of the sunlit side faces Earth."
-        },
-        {
-          "type": "paragraph",
-          "text": "Turn another quarter turn. With the lamp behind you, lift the ball slightly above your shadow. The face you see is now bright. This is a full moon."
-        },
-        {
-          "type": "heading",
-          "text": "Where shadows come in"
-        },
-        {
-          "type": "paragraph",
-          "text": "If you lower the ball into your head’s shadow, you have made a miniature lunar eclipse. Earth’s shadow really does darken the Moon during an eclipse. Ordinary phases come from our changing view of the sunlit half."
-        },
-        {
-          "type": "paragraph",
-          "text": "The Moon’s orbit tilts relative to Earth’s path around the Sun, so most full moons pass above or below Earth’s shadow. A complete cycle from one new moon to the next takes about **29.5 days**."
-        }
+        {"type": "paragraph", "text": "Look at the Moon on several nights and its bright part seems to change shape. It may appear as a thin crescent, a half-circle, or a complete disk. The Moon is not making its own light, and it is not repeatedly entering Earth’s shadow. **Moonlight is reflected sunlight.** Except during an eclipse, the Sun always illuminates one half of the Moon while the other half is dark."},
+        {"type": "heading", "text": "A changing point of view"},
+        {"type": "paragraph", "text": "The Moon orbits Earth. As it moves, our viewing angle changes, so we see different fractions of its sunlit half. At new Moon, the illuminated half faces mostly away from Earth and the near side is dark. At full Moon, the Moon lies on the opposite side of Earth’s sky from the Sun, so its illuminated half faces us. The phases between new and full show part of the bright half and part of the dark half."},
+        {"type": "paragraph", "text": "When the visible bright portion is growing, the Moon is **waxing**. It passes through waxing crescent, first quarter, and waxing gibbous before reaching full Moon. When the visible bright portion is shrinking, it is **waning**. It then passes through waning gibbous, third quarter, and waning crescent on its way back to new Moon."},
+        {"type": "image", "url": "https://adamthorne.com/api/lessons/images/moon-detail.png", "alt": "Five Moon disks progressing from dark through crescent and half-lit shapes to a full bright disk.", "caption": "From new to full Moon, a growing fraction of the sunlit half faces Earth."},
+        {"type": "heading", "text": "Why a quarter Moon looks half full"},
+        {"type": "paragraph", "text": "The name *first quarter* can sound confusing because the Moon looks half illuminated. “Quarter” describes the Moon’s progress through its phase cycle, not the fraction of the disk that looks bright. At first quarter, the Moon is about one quarter of the way from one new Moon to the next, and we can see half of its Earth-facing disk in sunlight. The same idea explains third quarter, which occurs about three quarters of the way through the cycle."},
+        {"type": "heading", "text": "Phases are not eclipses"},
+        {"type": "paragraph", "text": "Earth’s shadow does not cause ordinary phases. Earth’s shadow darkens the Moon only during a **lunar eclipse**. A lunar eclipse does not happen at every full Moon because the Moon’s orbit is tilted by about five degrees relative to Earth’s path around the Sun. Most months, the full Moon passes above or below Earth’s shadow."},
+        {"type": "paragraph", "text": "The Moon completes one orbit around Earth in about 27.3 days, but the phase cycle takes longer. Earth and the Moon are also moving around the Sun, so the Moon needs a little more time to return to the same Sun-Earth-Moon arrangement. The interval from one new Moon to the next is about **29.5 days**."},
+        {"type": "quote", "text": "The Moon does not change shape. What changes is how much of its sunlit half we can see from Earth."}
       ],
       "questions": [
-        {
-          "prompt": "What changes during ordinary Moon phases?",
-          "options": [
-            "The fraction of the bright half we see",
-            "The size of the Moon",
-            "The brightness of the Sun"
-          ],
-          "correctIndex": 0,
-          "explanation": "Our viewing angle changes as the Moon orbits Earth."
-        },
-        {
-          "prompt": "Where is the ball in the new moon demonstration?",
-          "options": [
-            "Behind your head",
-            "Between you and the lamp",
-            "Beside the lamp facing you"
-          ],
-          "correctIndex": 1,
-          "explanation": "The lit side points mostly away from you."
-        },
-        {
-          "prompt": "Why is a half-bright disk called first quarter?",
-          "options": [
-            "It reflects a quarter of sunlight",
-            "It is a quarter of its usual size",
-            "It is about a quarter through its cycle"
-          ],
-          "correctIndex": 2,
-          "explanation": "The name measures progress through the cycle."
-        },
-        {
-          "prompt": "What causes a lunar eclipse?",
-          "options": [
-            "A cloud crosses the Moon",
-            "Earth’s shadow falls on the Moon",
-            "The Moon rotates away from the Sun"
-          ],
-          "correctIndex": 1,
-          "explanation": "The Moon passes through Earth’s shadow."
-        },
-        {
-          "prompt": "About how long is a full cycle of phases?",
-          "options": [
-            "29.5 days",
-            "7 days",
-            "365 days"
-          ],
-          "correctIndex": 0,
-          "explanation": "Successive new moons are about 29.5 days apart."
-        }
+        {"prompt": "What causes the Moon’s ordinary phases?", "options": ["Earth’s shadow crossing the Moon every night", "Our changing view of the Moon’s sunlit half", "The Moon producing different amounts of light"], "correctIndex": 1, "explanation": "As the Moon orbits Earth, we see different fractions of the half illuminated by the Sun."},
+        {"prompt": "What does waxing mean?", "options": ["The visible bright portion is growing", "The Moon is moving closer to Earth", "Earth’s shadow is getting larger"], "correctIndex": 0, "explanation": "A waxing Moon shows a growing visible bright portion."},
+        {"prompt": "Why is a half-lit Moon called first quarter?", "options": ["Only one quarter of the Moon exists", "It reflects one quarter of the Sun’s light", "It is about one quarter through its phase cycle"], "correctIndex": 2, "explanation": "The name describes progress through the cycle, not the bright fraction of the disk."},
+        {"prompt": "When does Earth’s shadow darken the Moon?", "options": ["During a lunar eclipse", "During every full Moon", "During every crescent Moon"], "correctIndex": 0, "explanation": "Ordinary phases come from viewing geometry; Earth’s shadow matters during a lunar eclipse."},
+        {"prompt": "About how long is the cycle from one new Moon to the next?", "options": ["24 hours", "27.3 hours", "29.5 days"], "correctIndex": 2, "explanation": "The Moon takes about 29.5 days to return to the same phase."}
       ]
     },
     {
       "id": "space",
       "title": "The picture hiding in the gaps",
-      "summary": "A quick drawing trick that changes how you see everyday objects.",
+      "summary": "A drawing trick that turns empty areas into useful shapes—and reveals why the holes inside letters matter.",
       "thumbnail": "https://adamthorne.com/api/lessons/images/space.png",
-      "interests": [
-        "Design",
-        "Art"
-      ],
-      "minutes": 1,
+      "interests": ["Art", "Design"],
+      "minutes": 3,
       "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Draw a mug from memory. Chances are you drew its outline first, then added a loop for the handle. Now look at a real mug and draw only the hole inside the handle. You might notice a flat edge, a sharp corner or an unexpectedly narrow curve."
-        },
-        {
-          "type": "paragraph",
-          "text": "Artists call the area around and between objects **negative space**. It has a shape of its own. Paying attention to it can help you draw what is actually there instead of the familiar symbol in your head."
-        },
-        {
-          "type": "image",
-          "url": "https://adamthorne.com/api/lessons/images/space-detail.png",
-          "alt": "Two contrasting views of a mug, with the opening inside the handle highlighted.",
-          "caption": "The small opening tells you where the handle curves back toward the cup."
-        },
-        {
-          "type": "heading",
-          "text": "Turn the background into the subject"
-        },
-        {
-          "type": "paragraph",
-          "text": "Try the same exercise with a chair. Sketch the patches of wall between its legs and underneath its seat. If one patch looks too wide, the legs may be too far apart. You can check proportions without measuring every piece of wood."
-        },
-        {
-          "type": "paragraph",
-          "text": "Designers use the same idea with letters. The enclosed space inside a lowercase *o* is called a **counter**. When a heavy typeface gets very small, that opening can appear to close up. A more open counter can make the letter easier to recognize."
-        },
-        {
-          "type": "quote",
-          "text": "Look at your initials. What shapes would be left if you erased the strokes and kept only the gaps?"
-        }
+        {"type": "paragraph", "text": "Look at a mug on a table. The ceramic cup and handle are the objects your attention finds first. Artists call the subject or area of interest **positive space**. The background around the mug—and the opening enclosed by its handle—is **negative space**. The word “negative” does not mean unimportant. Negative space has boundaries, proportions and a shape of its own. It helps define the edges of the positive space beside it."},
+        {"type": "heading", "text": "Draw the hole, not the mug"},
+        {"type": "paragraph", "text": "Try drawing the mug from memory. You may produce a familiar symbol: a rounded container with a neat loop attached. Now place the real mug in front of you, but do not draw the ceramic. Draw only the opening inside the handle. Follow its upper edge, its narrowest point and the curve where it returns to the cup. Because the gap is less familiar than the object, you have fewer memorized shortcuts. You must look at the shape that is actually there."},
+        {"type": "image", "url": "https://adamthorne.com/api/lessons/images/space-detail.png", "alt": "Two contrasting views of a mug, with the opening inside the handle highlighted.", "caption": "The opening inside the handle is negative space with measurable edges and proportions."},
+        {"type": "paragraph", "text": "The same check works with a chair. Instead of starting with four legs and a seat, sketch the patches of wall visible between the legs and beneath the seat. Those patches act like puzzle pieces. If the gap between two legs looks too wide in your drawing, the legs may be too far apart. Correcting the empty shape also corrects the objects that surround it."},
+        {"type": "heading", "text": "Letters contain small rooms"},
+        {"type": "paragraph", "text": "Negative space also helps letters stay recognizable. In typography, an enclosed or partly enclosed space inside a letter is called a **counter**. The center of a lowercase *o* is a closed counter. The interior of a lowercase *e* is open on one side, so it has an open counter. These spaces are not leftovers after the strokes are drawn; a type designer shapes them along with the strokes."},
+        {"type": "paragraph", "text": "Counters become especially important when text is small or bold. Thick strokes can make a narrow counter appear to close. A typeface intended for small sizes may therefore use more open interior spaces so letters remain distinguishable. Designers also compare the white space inside letters with the space between neighboring letters. A page feels uneven when some areas form dark tangles while others leave distracting pale gaps."},
+        {"type": "heading", "text": "Use absence as a measuring tool"},
+        {"type": "paragraph", "text": "Negative-space drawing does not replace outlines, perspective or shading. It gives you another measurement. You can compare the triangle between bicycle spokes, the sliver of sky between tree branches or the gap between a person’s arm and torso. Each empty shape is evidence about the solid forms around it. When an object is difficult to draw, stop naming its parts for a moment and ask a different question: what shape does the background make?"},
+        {"type": "quote", "text": "Choose one nearby object and sketch only the spaces around and inside it. Let the object appear as a consequence."}
       ],
       "questions": [
-        {
-          "prompt": "Which part of a mug is negative space?",
-          "options": [
-            "The ceramic rim",
-            "The painted pattern",
-            "The opening inside the handle"
-          ],
-          "correctIndex": 2,
-          "explanation": "The gap is bounded by the object."
-        },
-        {
-          "prompt": "Why draw a gap instead of the familiar object first?",
-          "options": [
-            "To notice its actual shape",
-            "To avoid looking at the object",
-            "To make every curve symmetrical"
-          ],
-          "correctIndex": 0,
-          "explanation": "Unfamiliar shapes can interrupt habitual drawing shortcuts."
-        },
-        {
-          "prompt": "A gap between chair legs looks too wide. What might you adjust?",
-          "options": [
-            "The wall color",
-            "The spacing of the legs",
-            "The texture of the seat"
-          ],
-          "correctIndex": 1,
-          "explanation": "The shape of a gap gives clues about surrounding proportions."
-        },
-        {
-          "prompt": "What is the enclosed space in a lowercase o called?",
-          "options": [
-            "A stem",
-            "A baseline",
-            "A counter"
-          ],
-          "correctIndex": 2,
-          "explanation": "A counter is an interior space in a letter."
-        },
-        {
-          "prompt": "Why might a designer enlarge a counter at small sizes?",
-          "options": [
-            "To keep the opening visible",
-            "To add a decorative shadow",
-            "To increase line spacing"
-          ],
-          "correctIndex": 0,
-          "explanation": "A tiny opening can appear to fill in when the letter shrinks."
-        }
+        {"prompt": "What is negative space?", "options": ["The area around or enclosed by a subject", "Only the darkest part of an object", "A mistake that should be erased"], "correctIndex": 0, "explanation": "The reading defines negative space as the background around a subject and spaces enclosed by it."},
+        {"prompt": "What should you draw in the mug exercise?", "options": ["The table’s wood grain", "Only the opening inside the handle", "A mug remembered from imagination"], "correctIndex": 1, "explanation": "Drawing the handle’s opening forces you to observe an unfamiliar shape instead of relying on a memorized mug symbol."},
+        {"prompt": "What might a gap that looks too wide between chair legs reveal?", "options": ["The seat is too dark", "The wall needs more detail", "The legs may be too far apart"], "correctIndex": 2, "explanation": "The shape of the empty gap provides evidence about the spacing of the surrounding legs."},
+        {"prompt": "What is a counter in typography?", "options": ["The baseline beneath a word", "An enclosed or partly enclosed space inside a letter", "The thickness of every letter stroke"], "correctIndex": 1, "explanation": "A counter is the interior negative space of a letter, such as the center of a lowercase o."},
+        {"prompt": "Why might a typeface for small sizes use more open counters?", "options": ["To keep thick strokes from making the interior appear closed", "To make every letter occupy the same width", "To eliminate the spaces between words"], "correctIndex": 0, "explanation": "More open counters help small or bold letters remain distinguishable when thick strokes crowd their interiors."}
       ]
     },
     {
       "id": "spin",
       "title": "How a free kick bends",
-      "summary": "Follow the air around a spinning soccer ball to see why it can curve around a wall.",
+      "summary": "A spinning ball turns the air around it, creating a sideways force that can curl a shot around a wall.",
       "thumbnail": "https://adamthorne.com/api/lessons/images/spin.png",
-      "interests": [
-        "Sports",
-        "Science"
-      ],
-      "minutes": 2,
+      "interests": ["Sports", "Science"],
+      "minutes": 3,
       "blocks": [
-        {
-          "type": "paragraph",
-          "text": "A player lines up a free kick. The ball starts outside the wall of defenders, then curls back toward the goal. Once the ball leaves the foot, what keeps pushing it sideways?"
-        },
-        {
-          "type": "heading",
-          "text": "A push from the air"
-        },
-        {
-          "type": "paragraph",
-          "text": "Imagine watching from above as the ball moves through still air. From the ball’s point of view, air rushes past it. Spin changes how that air flows along each side of the rough surface and where the flow separates from the ball."
-        },
-        {
-          "type": "paragraph",
-          "text": "With the right spin, the air trailing behind the ball gets deflected sideways. The air pushes the ball in the opposite direction. This sideways force on a spinning object moving through a fluid is called the **Magnus effect**."
-        },
-        {
-          "type": "image",
-          "url": "https://adamthorne.com/api/lessons/images/spin-detail.png",
-          "alt": "An overhead view of a ball curving around three defenders toward the goal.",
-          "caption": "The dotted path traces a bending kick seen from above."
-        },
-        {
-          "type": "heading",
-          "text": "Making the turn"
-        },
-        {
-          "type": "paragraph",
-          "text": "A kick through the center gives the ball relatively little spin. Striking off center lets the foot apply a turning force as well as a forward push. Reverse the sidespin while keeping the rest of the kick the same and the usual curve reverses too."
-        },
-        {
-          "type": "paragraph",
-          "text": "The direction of the spin axis matters. Sidespin bends the path left or right. **Topspin** can push the ball downward, helping it dip over the wall. Gravity also pulls downward throughout the flight."
-        },
-        {
-          "type": "paragraph",
-          "text": "A goalkeeper has to judge both where the ball starts and how its direction will change. That is why a shot that begins comfortably wide can still end up inside the post."
-        }
+        {"type": "paragraph", "text": "A player strikes a free kick outside the wall of defenders. The ball starts wide, then curves back toward the goal. Once the foot loses contact, it is no longer steering the shot. Three main forces shape the flight: **weight** pulls downward, **drag** acts opposite the motion, and aerodynamic **lift** can push across the path. On a spinning soccer ball, that sideways or vertical lift produces the bend."},
+        {"type": "heading", "text": "Spin turns the airflow"},
+        {"type": "paragraph", "text": "From the ball’s point of view, air rushes past its surface. A thin layer of air near the surface is dragged in the direction of the spin. The spinning ball changes the flow around it and deflects the wake to one side. The air pushes the ball in the opposite direction. This aerodynamic lift on a spinning object is called the **Magnus effect**."},
+        {"type": "paragraph", "text": "The size of the Magnus force depends on several things, including the ball’s spin rate, forward speed and size, plus the density of the air. Real soccer balls add more complexity: their panels, seams and surface texture affect the thin boundary layer and the turbulent wake. Engineers therefore measure a lift coefficient instead of assuming an ideal smooth ball."},
+        {"type": "image", "url": "https://adamthorne.com/api/lessons/images/spin-detail.png", "alt": "An overhead view of a spinning soccer ball curving around a wall of defenders toward the goal.", "caption": "A sideways Magnus force continually changes the direction of the ball’s velocity."},
+        {"type": "heading", "text": "The foot chooses the spin axis"},
+        {"type": "paragraph", "text": "A strike through the center gives the ball forward speed with relatively little spin. An **off-center strike** creates a turning effect called torque as well as a forward push. If the spin axis is mostly vertical, the Magnus force is mostly horizontal and the shot curves left or right. Reverse the sidespin while keeping the rest of the kick similar and the usual curve reverses too."},
+        {"type": "paragraph", "text": "A mostly horizontal spin axis produces a mostly vertical lift force. Topspin can add a downward aerodynamic push, helping a shot dip; backspin can push upward. Gravity still pulls downward throughout the flight, and drag slows the ball. The observed path is the combined result of all these forces, not spin alone."},
+        {"type": "heading", "text": "Why the path keeps turning"},
+        {"type": "paragraph", "text": "Lift acts roughly perpendicular to the ball’s instantaneous flight direction. That means it changes the direction of the velocity rather than simply pushing once in a fixed direction. While the ball keeps spinning, the force keeps redirecting it, producing a curved path. As the ball slows and its spin changes, the amount of bend can change too."},
+        {"type": "quote", "text": "Watch a slow-motion free kick and look for two clues: where the foot hits the ball and which way the printed panels rotate."}
       ],
       "questions": [
-        {
-          "prompt": "What supplies the sideways push after the kick?",
-          "options": [
-            "The player’s foot",
-            "The air",
-            "Gravity alone"
-          ],
-          "correctIndex": 1,
-          "explanation": "The ball and the surrounding air exert forces on each other."
-        },
-        {
-          "prompt": "If the ball deflects air to the right, which way does the air push the ball?",
-          "options": [
-            "Left",
-            "Right",
-            "Straight ahead only"
-          ],
-          "correctIndex": 0,
-          "explanation": "The sideways forces point in opposite directions."
-        },
-        {
-          "prompt": "Which strike helps create spin?",
-          "options": [
-            "A push through the center",
-            "A strike with no turning force",
-            "An off-center strike"
-          ],
-          "correctIndex": 2,
-          "explanation": "An off-center force can turn the ball."
-        },
-        {
-          "prompt": "What usually happens if you reverse only the sidespin?",
-          "options": [
-            "The curve reverses",
-            "Gravity reverses",
-            "The ball stops"
-          ],
-          "correctIndex": 0,
-          "explanation": "Reversing the sidespin reverses the usual sideways force."
-        },
-        {
-          "prompt": "Which spin can help the ball dip over a wall?",
-          "options": [
-            "Pure sidespin",
-            "Topspin",
-            "No spin"
-          ],
-          "correctIndex": 1,
-          "explanation": "Topspin can add a downward force to gravity."
-        }
+        {"prompt": "Which three main forces shape the ball after the foot loses contact?", "options": ["Weight, drag and aerodynamic lift", "Thrust, tension and buoyancy", "Only gravity"], "correctIndex": 0, "explanation": "The reading names weight, drag and aerodynamic lift as the three main forces after contact ends."},
+        {"prompt": "What is the lift on a spinning object called?", "options": ["The Doppler effect", "The Magnus effect", "The greenhouse effect"], "correctIndex": 1, "explanation": "The aerodynamic lift created by a spinning object is the Magnus effect."},
+        {"prompt": "Which kind of strike creates torque and spin?", "options": ["An off-center strike", "A strike through the exact center", "No contact with the ball"], "correctIndex": 0, "explanation": "An off-center strike creates a turning effect called torque as well as a forward push."},
+        {"prompt": "What kind of curve usually comes from a mostly vertical spin axis?", "options": ["A horizontal curve left or right", "No aerodynamic force", "Only a change in color"], "correctIndex": 0, "explanation": "A mostly vertical spin axis produces a mostly horizontal Magnus force."},
+        {"prompt": "What usually happens if the sidespin is reversed while the rest of the kick stays similar?", "options": ["The curve reverses", "Gravity reverses", "The ball stops immediately"], "correctIndex": 0, "explanation": "Reversing the sidespin reverses the usual direction of the curve."}
       ]
     }
   ]

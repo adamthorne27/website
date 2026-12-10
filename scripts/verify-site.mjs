@@ -30,6 +30,12 @@ for (const asset of ['index.php', '.htaccess', `days/${lessonDate}.json`, ...les
 }
 
 const lessonFeed = JSON.parse(await readFile(path.join('dist', lessonRoot, 'days', `${lessonDate}.json`), 'utf8'));
+const answerEvidence = {
+	strings: ['timbre', 'third harmonic is 660 hertz', 'stationary points called nodes', 'close to the bridge', 'bridge transfers the string’s vibration'],
+	moon: ['different fractions of its sunlit half', 'visible bright portion is growing', 'one quarter of the way', 'during a lunar eclipse', 'about 29.5 days'],
+	space: ['background around the mug—and the opening enclosed by its handle—is negative space', 'opening inside the handle', 'legs may be too far apart', 'enclosed or partly enclosed space inside a letter is called a counter', 'more open interior spaces'],
+	spin: ['weight pulls downward', 'magnus effect', 'off-center strike creates a turning effect called torque', 'spin axis is mostly vertical', 'usual curve reverses too'],
+};
 assert.equal(lessonFeed.date, lessonDate, 'The published lesson feed must match its filename');
 assert.equal(lessonFeed.articles.length, 4, 'Publish the complete four-story reading list');
 assert.equal(new Set(lessonFeed.articles.map((article) => article.id)).size, lessonFeed.articles.length, 'Lesson IDs must be unique');
@@ -40,6 +46,14 @@ for (const article of lessonFeed.articles) {
 	assert.ok(article.blocks.some((block) => block.type === 'paragraph' && block.text), 'Each lesson needs a paragraph');
 	assert.equal(article.questions.length, 5, 'Each lesson needs exactly five questions');
 	assert.equal(new Set(article.questions.map((question) => question.prompt)).size, 5, 'Lesson question prompts must be unique');
+	const readingText = article.blocks.map((block) => block.text ?? block.caption ?? '').join(' ');
+	const normalizedText = readingText.toLowerCase().replaceAll('*', '');
+	const wordCount = readingText.match(/[\p{L}\p{N}]+(?:[’'-][\p{L}\p{N}]+)*/gu)?.length ?? 0;
+	assert.equal(article.minutes, Math.ceil(wordCount / 200), `${article.id} reading time must use 200 words per minute`);
+	assert.equal(answerEvidence[article.id]?.length, 5, `${article.id} needs evidence for every answer`);
+	for (const evidence of answerEvidence[article.id]) {
+		assert.ok(normalizedText.includes(evidence), `${article.id} answer evidence is missing from the reading: ${evidence}`);
+	}
 	for (const question of article.questions) {
 		assert.ok(question.prompt && question.explanation, 'Each lesson question needs a prompt and explanation');
 		assert.ok(question.options.length >= 2 && question.options.length <= 6, 'Each question needs two to six options');
