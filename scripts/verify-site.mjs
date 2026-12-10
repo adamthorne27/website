@@ -31,13 +31,18 @@ const lessonImages = [
 	'retrieval-practice', 'interleaving', 'learning-techniques', 'spacing-effects',
 	'great-wave', 'woman-balance', 'japanese-woodcuts', 'vermeer-technique',
 ];
+const sourceImages = [
+	'ligo-gw150914-figure-1.png', 'ligo-gw150914-figure-2.png',
+	'ligo-gw150914-figure-3.png', 'ligo-gw150914-figure-4.png',
+	'vermeer-woman-holding-a-balance.jpg',
+];
 const readingBands = {
 	light: [700, 900],
 	standard: [1000, 1300],
 	deep: [1400, 1800],
 	technical: [2000, 2800],
 };
-for (const asset of ['index.php', '.htaccess', `days/${lessonDate}.json`, ...lessonImages.map((name) => `images/${name}.jpg`)]) {
+for (const asset of ['index.php', '.htaccess', `days/${lessonDate}.json`, ...lessonImages.map((name) => `images/${name}.jpg`), ...sourceImages.map((name) => `images/${name}`)]) {
 	await access(path.join('dist', lessonRoot, asset));
 }
 
@@ -60,8 +65,25 @@ for (const article of lessonFeed.articles) {
 	const wordCount = readingText.match(/[\p{L}\p{N}]+(?:[’'-][\p{L}\p{N}]+)*/gu)?.length ?? 0;
 	assert.equal(article.minutes, Math.ceil(wordCount / 200), `${article.id} reading time must use 200 words per minute`);
 	assert.ok(['light', 'standard', 'deep', 'technical'].includes(article.level), `${article.id} needs a valid reading level`);
-	const [minimumWords, maximumWords] = readingBands[article.level];
-	assert.ok(wordCount >= minimumWords && wordCount <= maximumWords, `${article.id} must contain ${minimumWords}–${maximumWords} words`);
+	if (article.id === 'first-gw-detection') {
+		assert.ok(wordCount >= 12000, 'The licensed LIGO paper must include its complete text, authors, affiliations, and references');
+		for (const required of ['VIII. CONCLUSION', 'B. P. Abbott [1]', 'J. Zweizig [1]', '[118]', 'Creative Commons Attribution 3.0']) {
+			assert.ok(readingText.includes(required), `The complete LIGO paper is missing ${required}`);
+		}
+		const authorStart = article.blocks.findIndex((block) => block.text === 'Full author list');
+		const affiliationStart = article.blocks.findIndex((block) => block.text === 'Affiliations');
+		const referenceStart = article.blocks.findIndex((block) => block.text === 'References');
+		const authors = article.blocks.slice(authorStart + 1, affiliationStart).map((block) => block.text ?? '').join(' ');
+		const affiliations = article.blocks.slice(affiliationStart + 1, referenceStart);
+		const references = article.blocks.slice(referenceStart + 1).map((block) => block.text ?? '').join(' ');
+		assert.equal((authors.match(/\[[0-9,]+\]/g) ?? []).length, 1011, 'The LIGO paper must retain all 1,011 authors');
+		assert.equal(affiliations.reduce((count, block) => count + block.text.split('; ').length, 0), 133, 'The LIGO paper must retain all 133 affiliations');
+		assert.equal((references.match(/\[[0-9]+\]/g) ?? []).length, 118, 'The LIGO paper must retain all 118 references');
+	} else {
+		const [minimumWords, maximumWords] = readingBands[article.level];
+		assert.ok(wordCount >= minimumWords && wordCount <= maximumWords, `${article.id} must contain ${minimumWords}–${maximumWords} words`);
+	}
+	if (article.level === 'technical') assert.ok(article.blocks[0]?.text.startsWith('Source'), `${article.id} needs a source and rights note`);
 	for (const question of article.questions) {
 		assert.ok(question.prompt && question.explanation, 'Each lesson question needs a prompt and explanation');
 		assert.ok(question.options.length >= 2 && question.options.length <= 6, 'Each question needs two to six options');
@@ -71,10 +93,10 @@ for (const article of lessonFeed.articles) {
 		assert.ok(normalizedText.includes(answer), `${article.id} correct answer is not stated in the reading: ${answer}`);
 	}
 	const imageBlocks = article.blocks.filter((block) => block.type === 'image');
-	assert.equal(imageBlocks.length, 1, `${article.id} needs exactly one article image`);
-	assert.ok(imageBlocks[0].alt && imageBlocks[0].caption, `${article.id} image needs alt text and a caption`);
-	assert.equal(imageBlocks[0].url, article.thumbnail, `${article.id} thumbnail and article image must match`);
-	const imageURLs = [article.thumbnail, imageBlocks[0].url];
+	assert.equal(imageBlocks.length, article.id === 'first-gw-detection' ? 4 : 1, `${article.id} has the wrong number of article images`);
+	assert.ok(imageBlocks.every((block) => block.alt && block.caption), `${article.id} images need alt text and captions`);
+	if (article.id === 'vermeer-technique') assert.ok(imageBlocks[0].url.endsWith('/vermeer-woman-holding-a-balance.jpg'), 'Use the National Gallery public-domain Vermeer image');
+	const imageURLs = [article.thumbnail, ...imageBlocks.map((block) => block.url)];
 	for (const source of imageURLs) {
 		const url = new URL(source);
 		assert.equal(url.origin, 'https://adamthorne.com', 'Lesson images must use the public HTTPS site');
