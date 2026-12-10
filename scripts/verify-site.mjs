@@ -31,7 +31,13 @@ const lessonImages = [
 	'retrieval-practice', 'interleaving', 'learning-techniques', 'spacing-effects',
 	'great-wave', 'woman-balance', 'japanese-woodcuts', 'vermeer-technique',
 ];
-for (const asset of ['index.php', '.htaccess', `days/${lessonDate}.json`, ...lessonImages.map((name) => `images/${name}.png`)]) {
+const readingBands = {
+	light: [700, 900],
+	standard: [1000, 1300],
+	deep: [1400, 1800],
+	technical: [2000, 2800],
+};
+for (const asset of ['index.php', '.htaccess', `days/${lessonDate}.json`, ...lessonImages.map((name) => `images/${name}.jpg`)]) {
 	await access(path.join('dist', lessonRoot, asset));
 }
 
@@ -54,6 +60,8 @@ for (const article of lessonFeed.articles) {
 	const wordCount = readingText.match(/[\p{L}\p{N}]+(?:[’'-][\p{L}\p{N}]+)*/gu)?.length ?? 0;
 	assert.equal(article.minutes, Math.ceil(wordCount / 200), `${article.id} reading time must use 200 words per minute`);
 	assert.ok(['light', 'standard', 'deep', 'technical'].includes(article.level), `${article.id} needs a valid reading level`);
+	const [minimumWords, maximumWords] = readingBands[article.level];
+	assert.ok(wordCount >= minimumWords && wordCount <= maximumWords, `${article.id} must contain ${minimumWords}–${maximumWords} words`);
 	for (const question of article.questions) {
 		assert.ok(question.prompt && question.explanation, 'Each lesson question needs a prompt and explanation');
 		assert.ok(question.options.length >= 2 && question.options.length <= 6, 'Each question needs two to six options');
@@ -62,7 +70,11 @@ for (const article of lessonFeed.articles) {
 		const answer = question.options[question.correctIndex].toLowerCase().replaceAll('*', '');
 		assert.ok(normalizedText.includes(answer), `${article.id} correct answer is not stated in the reading: ${answer}`);
 	}
-	const imageURLs = [article.thumbnail, ...article.blocks.filter((block) => block.type === 'image').map((block) => block.url)];
+	const imageBlocks = article.blocks.filter((block) => block.type === 'image');
+	assert.equal(imageBlocks.length, 1, `${article.id} needs exactly one article image`);
+	assert.ok(imageBlocks[0].alt && imageBlocks[0].caption, `${article.id} image needs alt text and a caption`);
+	assert.equal(imageBlocks[0].url, article.thumbnail, `${article.id} thumbnail and article image must match`);
+	const imageURLs = [article.thumbnail, imageBlocks[0].url];
 	for (const source of imageURLs) {
 		const url = new URL(source);
 		assert.equal(url.origin, 'https://adamthorne.com', 'Lesson images must use the public HTTPS site');
@@ -70,8 +82,23 @@ for (const article of lessonFeed.articles) {
 	}
 }
 for (const name of lessonImages) {
-	const image = await readFile(path.join('dist', lessonRoot, 'images', `${name}.png`));
-	assert.deepEqual([...image.subarray(0, 8)], [137, 80, 78, 71, 13, 10, 26, 10], `${name}.png must be a PNG file`);
+	const image = await readFile(path.join('dist', lessonRoot, 'images', `${name}.jpg`));
+	assert.deepEqual([...image.subarray(0, 3)], [255, 216, 255], `${name}.jpg must be a JPEG file`);
+	let offset = 2;
+	let dimensions;
+	while (offset + 9 < image.length) {
+		if (image[offset] !== 255) { offset += 1; continue; }
+		const marker = image[offset + 1];
+		if ([192, 193, 194, 195, 197, 198, 199, 201, 202, 203, 205, 206, 207].includes(marker)) {
+			dimensions = [image.readUInt16BE(offset + 7), image.readUInt16BE(offset + 5)];
+			break;
+		}
+		if (marker === 216 || marker === 217) { offset += 2; continue; }
+		const length = image.readUInt16BE(offset + 2);
+		if (length < 2) break;
+		offset += 2 + length;
+	}
+	assert.deepEqual(dimensions, [1200, 1200], `${name}.jpg must be 1200 × 1200`);
 }
 
 const pages = new Map(await Promise.all(routes.map(async (route) => [route, await readFile(path.join('dist', route), 'utf8')])));
