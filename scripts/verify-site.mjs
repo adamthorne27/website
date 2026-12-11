@@ -134,7 +134,10 @@ const fridayImages = [
 	'aurora-glow', 'webb-exoplanets', 'enceladus-organics', 'bennu-water',
 	'un-secretary-general', 'plastics-treaty', 'eu-trade-review', 'trade-barometer',
 ];
-const fridayMinutes = [2, 3, 6, 1, 4, 5, 9, 6, 2, 8, 25, 5, 3, 7, 7, 42, 6, 10, 2, 1];
+const fridayBreakdowns = new Set([
+	'qr-code-origin', 'internet-exchange', 'apple-lisa', 'enceladus-organics',
+	'un-secretary-general', 'plastics-treaty',
+]);
 for (const asset of [`days/${fridayDate}.json`, ...fridayImages.map((name) => `images/${name}.jpg`)]) {
 	await access(path.join('dist', lessonRoot, asset));
 }
@@ -142,14 +145,25 @@ for (const asset of [`days/${fridayDate}.json`, ...fridayImages.map((name) => `i
 const fridayFeed = JSON.parse(await readFile(path.join('dist', lessonRoot, 'days', `${fridayDate}.json`), 'utf8'));
 assert.equal(fridayFeed.date, fridayDate, 'The Friday lesson feed must match its filename');
 assert.deepEqual(fridayFeed.articles.map((article) => article.id), fridayImages, 'Publish all twenty Friday readings in the supplied order');
-assert.deepEqual(fridayFeed.articles.map((article) => article.minutes), fridayMinutes, 'Friday reading times must match the reader-extracted publisher pages');
 assert.equal(new Set(fridayImages).size, fridayFeed.articles.length, 'Friday lesson IDs must be unique');
 for (const article of fridayFeed.articles) {
 	assert.ok(article.id && article.title && article.summary, 'Each Friday lesson needs an ID, title, and summary');
-	const sourceURL = new URL(article.sourceURL);
+	const sourceURL = new URL(article.sourceURL ?? article.originalURL);
 	assert.equal(sourceURL.protocol, 'https:', `${article.id} source URL must use HTTPS`);
-	assert.notEqual(sourceURL.pathname.toLowerCase().split('.').pop(), 'pdf', `${article.id} must use reader-compatible HTML, not a PDF`);
+	if (article.sourceURL) assert.notEqual(sourceURL.pathname.toLowerCase().split('.').pop(), 'pdf', `${article.id} must use reader-compatible HTML, not a PDF`);
 	if (article.originalURL) assert.equal(new URL(article.originalURL).protocol, 'https:', `${article.id} original citation must use HTTPS`);
+	assert.ok(article.rights?.publisher && article.rights?.licenseURL, `${article.id} needs publisher and rights information`);
+	assert.ok(Number.isInteger(article.minutes) && article.minutes > 0, `${article.id} needs a positive reading time`);
+	if (fridayBreakdowns.has(article.id)) {
+		assert.equal(article.readingMode, 'breakdownOrPublisher', `${article.id} needs the breakdown choice`);
+		assert.equal(article.sourceURL, undefined, `${article.id} must use originalURL for older app compatibility`);
+		assert.ok(article.aiBreakdown?.trim(), `${article.id} needs a prepared breakdown`);
+		const words = article.aiBreakdown.match(/[\p{L}\p{N}]+(?:[’'-][\p{L}\p{N}]+)*/gu)?.length ?? 0;
+		assert.equal(article.minutes, Math.ceil(words / 200), `${article.id} reading time must match its breakdown`);
+	} else {
+		assert.equal(article.readingMode, 'reader', `${article.id} must use reader mode`);
+		assert.ok(article.sourceURL, `${article.id} needs its tested HTML source`);
+	}
 	assert.ok(['light', 'standard', 'deep', 'technical'].includes(article.level), `${article.id} needs a valid reading level`);
 	assert.ok(Array.isArray(article.interests) && article.interests.length === 2, `${article.id} needs a topic and difficulty`);
 	assert.equal(article.questions.length, 5, `${article.id} needs exactly five questions`);
@@ -163,6 +177,9 @@ for (const article of fridayFeed.articles) {
 		assert.ok(Number.isInteger(question.correctIndex) && question.correctIndex >= 0 && question.correctIndex < question.options.length, `${article.id} has an invalid answer index`);
 		const answer = question.options[question.correctIndex].toLowerCase().replaceAll('*', '');
 		assert.ok(normalizedPreview.includes(answer), `${article.id} correct answer is not stated in the preview: ${answer}`);
+		if (fridayBreakdowns.has(article.id)) {
+			assert.ok(article.aiBreakdown.toLowerCase().includes(answer), `${article.id} correct answer is not stated in the breakdown: ${answer}`);
+		}
 	}
 	const imageBlocks = article.blocks.filter((block) => block.type === 'image');
 	assert.equal(imageBlocks.length, 1, `${article.id} needs one original cover image`);

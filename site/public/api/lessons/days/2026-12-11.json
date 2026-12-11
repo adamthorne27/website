@@ -85,7 +85,16 @@
           "correctIndex": 1,
           "explanation": "Separately sold outfits and accessories let the doll take on many roles."
         }
-      ]
+      ],
+      "rights": {
+        "publisher": "Library of Congress",
+        "author": "Business Reference Services",
+        "license": "U.S. government copyright guidance",
+        "licenseURL": "https://www.usa.gov/government-copyright/",
+        "notice": "The guide includes Library staff writing and descriptions supplied by book publishers. U.S. government-work rules apply to qualifying staff work. The publishers’ descriptions retain their own rights.",
+        "imageCredits": "Steady Days cover: AI-generated illustration. The lead photograph on the original page is by Carol M. Highsmith. The Library lists no known restrictions on publication for that photograph (item 2023697672)."
+      },
+      "readingMode": "reader"
     },
     {
       "id": "film-registry-2026",
@@ -171,7 +180,17 @@
           "correctIndex": 1,
           "explanation": "Finding Nemo represents fully computer-animated filmmaking."
         }
-      ]
+      ],
+      "rights": {
+        "publisher": "Library of Congress",
+        "author": "Stacie Seifrit-Griffin",
+        "visibleCredit": "Stacie Seifrit-Griffin · Library of Congress",
+        "license": "Library of Congress blog reuse policy",
+        "licenseURL": "https://blogs.loc.gov/about/",
+        "notice": "The Library permits reprinting staff blog text with credit to the author and the Library of Congress.",
+        "imageCredits": "Steady Days cover: AI-generated illustration. Film stills, clips and other material supplied by rights holders may carry separate restrictions."
+      },
+      "readingMode": "reader"
     },
     {
       "id": "comics-cold-war",
@@ -257,7 +276,17 @@
           "correctIndex": 1,
           "explanation": "The article says annual sales reached hundreds of millions."
         }
-      ]
+      ],
+      "rights": {
+        "publisher": "Library of Congress",
+        "author": "Lillian Williams",
+        "visibleCredit": "Lillian Williams · Library of Congress",
+        "license": "Library of Congress blog reuse policy",
+        "licenseURL": "https://blogs.loc.gov/about/",
+        "notice": "The Library permits reprinting staff blog text with credit to the author and the Library of Congress.",
+        "imageCredits": "Steady Days cover: AI-generated illustration. The comic covers and book materials shown on the original page have their own rights holders."
+      },
+      "readingMode": "reader"
     },
     {
       "id": "kpop-latin-america",
@@ -344,7 +373,17 @@
           "correctIndex": 1,
           "explanation": "The abstract explicitly analyzes K-pop fan activism in Latin America."
         }
-      ]
+      ],
+      "rights": {
+        "publisher": "International Journal of Communication",
+        "author": "Benjamin Han",
+        "attribution": "Benjamin Han, “K-Pop in Latin America: Transcultural Fandom and Digital Mediation,” International Journal of Communication 11 (2017), 2250–2269. © 2017 Benjamin Han.",
+        "license": "Creative Commons Attribution–NonCommercial–NoDerivatives",
+        "licenseURL": "https://ijoc.org/index.php/ijoc/article/download/6304/2048/26318",
+        "notice": "The paper’s first page specifies attribution, noncommercial use and distribution of unadapted material. The publisher page linked by this edition contains the abstract.",
+        "imageCredits": "Steady Days cover: AI-generated illustration. Figures credited to third parties, including LG Electronics, have their own credits."
+      },
+      "readingMode": "reader"
     },
     {
       "id": "qr-code-origin",
@@ -355,9 +394,8 @@
         "Easy"
       ],
       "level": "light",
-      "minutes": 4,
+      "minutes": 6,
       "thumbnail": "https://adamthorne.com/api/lessons/images/qr-code-origin.jpg",
-      "sourceURL": "https://www.qrcode.com/en/history/",
       "blocks": [
         {
           "type": "heading",
@@ -430,7 +468,19 @@
           "correctIndex": 1,
           "explanation": "The completed code could hold about 7,000 numerals."
         }
-      ]
+      ],
+      "rights": {
+        "publisher": "DENSO WAVE",
+        "license": "Publisher copyright notice",
+        "licenseURL": "https://www.qrcode.com/en/history/",
+        "attribution": "© DENSO WAVE INCORPORATED. All rights reserved.",
+        "notice": "The history page reserves rights to its content. It does not state a republication license for its article or diagrams.",
+        "imageCredits": "Steady Days cover: AI-generated illustration. ",
+        "changes": "AI-generated explanatory breakdown in original wording; the publisher’s text and images are not reproduced."
+      },
+      "readingMode": "breakdownOrPublisher",
+      "originalURL": "https://www.qrcode.com/en/history/",
+      "aiBreakdown": "Why the QR code was invented\n\nA QR code can look like a random mosaic, but it solves two separate problems at once. It carries information, and it tells a scanner where and how to read that information. DENSO WAVE’s account of its development shows why both mattered: a code that holds more data is not much help in a busy workplace if finding and reading it takes too long.\n\nThe barcode’s useful first step\n\nDENSO places the beginning of this story in the growth of supermarkets in Japan during the 1960s. At checkout, workers had to enter prices by hand. That repeated motion could cause pain and numbness. Barcodes and optical scanners changed the workflow: a machine could identify an item, show its price at the register and pass information to a computer.\n\nThat did not make the demand for information disappear. The conventional linear barcode described in the history could hold roughly 20 alphanumeric characters. As businesses began depending on automated identification in more parts of their operations, users wanted a code that could contain more and could represent Japanese characters as well as letters and numbers. The limit was not that a barcode was useless; it was that a successful tool had revealed new jobs people wanted it to do.\n\nOne direction became two\n\nThe usual barcode uses variations along one axis. Its printed bars extend vertically, but the data-bearing pattern is read across them. A two-dimensional code can use both axes, arranging small light and dark areas across a surface instead of relying on a single line. In DENSO’s description, information is stored in “two directions: across and up/down.” That extra direction gives a compact symbol more room for a pattern.\n\nDENSO engineer Masahiro Hara worked with one other team member on a code that combined capacity with quick recognition. Packing in more information was only part of the task. The scanner also had to find the symbol among other printed objects and determine its orientation before it could reliably interpret the small marks. In practice, a worker might hold a label at a variety of angles, and a device should not need a carefully aligned, perfectly posed image every time.\n\nFinding a code on a busy page\n\nThink of trying to find a particular house in a large aerial photograph. Knowing what the house contains is no help until you have located it and figured out which way it faces. For a scanner, position-detection marks provide landmarks that make that first step easier. The familiar large squares near three corners of a QR code give the reader a way to locate and orient the symbol; they are not simply decoration.\n\nThe team needed a pattern that would stand out from ordinary printed material. If a scanner mistook a nearby graphic for a code’s locator, it could waste time or fail. The developers examined black-and-white patterns from everyday printed items, including advertisements, magazines and packaging, searching for a ratio that appeared infrequently. They chose the alternating band-width ratio 1:1:3:1:1 for the position-detection pattern. The ratio concerns the relative widths of the light and dark bands, not a password or a count of stored characters.\n\nBecause the reader can look for these recognizable features and infer orientation, the symbol can be read at any angle around a full 360-degree rotation. That is a property of the detection design, not a promise that every blurry, blocked or damaged image will always decode. Real scanning still depends on image quality, contrast, size and the condition of the code.\n\nSpeed and capacity together\n\nAfter about a year and a half of development and repeated trials, the team had a code that DENSO says could contain about 7,000 numerals, could represent kanji and could be read more than ten times as fast as other codes in its comparison. These numbers are the company’s historical account of the design, not a guarantee that every QR code carries that much data or scans at the same speed. Capacity varies with the information represented and the configuration used.\n\nDENSO announced the QR Code in 1994. The initials mean “quick response,” reflecting the emphasis on fast reading. The name fits the problem: the invention was not just a denser storage pattern, but a way for a scanner to get useful information quickly under practical conditions.\n\nFrom factory labels to everyday use\n\nDENSO reports that the automobile industry adopted the code in electronic kanban, a production-management communication system, across tasks including production, shipping and transaction paperwork. Other uses followed as companies wanted better traceability: food, pharmaceutical and contact-lens businesses could associate items with information about their movement or handling. After food-safety concerns such as bovine spongiform encephalopathy, or BSE, made traceability especially salient, a code with more space could help connect products with records about production and distribution.\n\nA code by itself does not verify that a record is true. It provides a way to identify or encode information; the reliability of the underlying record still depends on the people and systems that create and maintain it. The same distinction matters today when a code opens a web page: the pattern can direct a reader to a destination, but it cannot by itself establish that the destination is trustworthy.\n\nDENSO made the specifications public and says it retained patent rights while declaring it would not exercise them. That decision lowered barriers to adoption. The company distinguishes free use of the specification from the fact that it retained those patent rights; “openly usable” should not be confused with a claim that every related name or technology was never protected.\n\nThe company says phone scanners helped the code reach the Japanese general public around 2002. A phone could turn a printed pattern into a website visit or coupon without requiring the user to type a long address. That move changed the audience from organizations tracking things to individuals using everyday services, but the underlying convenience was the same: a quick machine-readable bridge between a physical surface and information.\n\nStandards and new shapes\n\nA shared specification is most valuable when different readers can interpret codes consistently. DENSO’s history lists adoption as an AIM industry standard in 1997, a Japanese industrial standard in 1999 and an ISO international standard in 2000. Later variants addressed different needs. Micro QR Code was made a Japanese standard in 2004 for small spaces; iQR Code followed in 2008 with a small footprint and rectangular options; FrameQR appeared in 2014 as a way to combine a code with imagery. DENSO also describes a version with reading restrictions for privacy-related needs.\n\nThe bigger lesson is a design tradeoff. More data, fast recognition, resistance to confusion with surrounding print, and adoption by many organizations all had to work together. The square pattern succeeded not because it made the original barcode obsolete in every situation, but because it made a different combination of capacity, scanning speed and interoperability practical.\n\nSource: DENSO WAVE, “History of QR Code,” https://www.qrcode.com/en/history/. This is an original AI breakdown; the examples explaining scanners and record reliability are additional context rather than claims about a specific experiment."
     },
     {
       "id": "internet-exchange",
@@ -441,9 +491,8 @@
         "Medium"
       ],
       "level": "standard",
-      "minutes": 5,
+      "minutes": 6,
       "thumbnail": "https://adamthorne.com/api/lessons/images/internet-exchange.jpg",
-      "sourceURL": "https://www.cloudflare.com/en-ca/learning/cdn/glossary/internet-exchange-point-ixp/",
       "blocks": [
         {
           "type": "heading",
@@ -516,7 +565,18 @@
           "correctIndex": 1,
           "explanation": "An IXP can let participating companies shorten their path."
         }
-      ]
+      ],
+      "rights": {
+        "publisher": "Cloudflare Learning Center",
+        "license": "Publisher terms, section 6",
+        "licenseURL": "https://www.cloudflare.com/policies/terms/",
+        "notice": "Cloudflare’s website terms restrict reproduction and distribution of its material. The article does not state an open license for its text or illustrations.",
+        "imageCredits": "Steady Days cover: AI-generated illustration. ",
+        "changes": "AI-generated explanatory breakdown in original wording; the publisher’s text and images are not reproduced."
+      },
+      "readingMode": "breakdownOrPublisher",
+      "originalURL": "https://www.cloudflare.com/en-ca/learning/cdn/glossary/internet-exchange-point-ixp/",
+      "aiBreakdown": "Where internet networks meet\n\nWhen a page loads, the packets carrying its content can cross several organizations’ networks before they reach a phone. The Internet is not one centrally operated cable system. It is a collection of independent networks that agree on how to exchange traffic. An Internet exchange point, or IXP, gives some of those networks a common place to connect.\n\nCloudflare describes an IXP as a physical location, often part of a data-center environment, where infrastructure operators such as Internet service providers and content delivery networks can connect and share transit outside their own networks. The exchange is not the content itself and does not replace the whole Internet. It is a shared meeting point for networks that need to move information between one another.\n\nWhat the exchange contains\n\nAt its core, an IXP offers networking infrastructure—especially Ethernet switches—to which participating networks connect their routers. Cloudflare describes exchanges as large Layer 2 local area networks. “Layer 2” refers to the local network layer used to carry frames over that shared fabric; it does not mean every participant becomes the same organization or gives up control of its own network.\n\nAn exchange may span more than one room or building. Its participants share some of the expense of the physical infrastructure and associated services, although the particular cost arrangements vary. Cloudflare notes that exchanged traffic ranges from hundreds of megabits per second at smaller locations to many terabits per second at large ones. Those are descriptions of the range of exchanges, not a speed guarantee for an individual user.\n\nA useful analogy is a shared station where several transport companies connect their services. They still run their own routes, set their own policies and decide which connections they use. The station makes meeting practical; it does not itself decide every passenger’s complete journey.\n\nWhy meeting locally can matter\n\nImagine a customer of one local provider asking for content hosted on a different local network. Without a useful direct connection, the traffic might go from the first provider to an intermediary in a distant city, cross to the other network there, then return to the original city. Network engineers call this kind of out-and-back path “tromboning,” because the route stretches out and back like the slide of a trombone.\n\nIf both networks connect locally and agree to exchange the relevant traffic, they can shorten their path. Less distance and fewer detours can reduce latency—the time a packet takes to travel—and can improve round-trip time, the time for a request to travel out and a response to come back. Faster paths can help interactive services feel more responsive, though the improvement depends on the entire route, congestion, server processing and the application. An exchange is an opportunity for a better path, not an automatic guarantee that every page will load faster.\n\nDirect interconnection can also lower costs. A network that sends traffic through another provider may pay for that service; exchanging suitable traffic directly can avoid some of that expense. But direct connections everywhere would themselves cost money and require equipment, staff and agreements. Cloudflare notes that transit through other providers remains useful, particularly for reaching distant networks. The practical question is where a direct connection is worthwhile, not whether all intermediaries should disappear.\n\nTransit and peering are different arrangements\n\nIn a transit relationship, a customer pays an upstream provider for connectivity to the broader Internet. The provider carries the customer’s traffic beyond the networks with which the customer has its own direct arrangements. This is valuable precisely because an individual network usually cannot economically build a separate direct connection to every other network on Earth.\n\nPeering is an arrangement in which networks exchange traffic directly between each other, without an intermediary carrying that exchange. At many IXPs this is settlement-free peering: each side agrees not to pay the other for the traffic they exchange under the arrangement. That does not mean the entire connection is free. A participant may still pay for ports, equipment, space, transport or membership, and some peering agreements involve payment.\n\nDifferent partners can have different agreements at the same IXP. Two networks with similar reach or traffic patterns may exchange traffic without settlement, while a different pair might agree on paid peering. Policies can reflect cost, capacity, traffic balance and business relationships. Cloudflare also notes that a network may configure routing to prefer lower cost or lower latency; those objectives need not always produce the same choice.\n\nHow networks know where to send packets\n\nConnecting two routers by a switch does not tell them which destinations are reachable through each other. Networks use the Border Gateway Protocol, or BGP, to exchange routing information. In a BGP session, each side can announce address ranges it can reach, including routes to its downstream customers where appropriate. Each network then applies its own policies to decide which routes to accept and use.\n\nA simplified example: network A hosts a service; network B serves a reader. At an exchange, A can announce a route for the service’s address range to B. If B accepts and selects that route, packets from its customer can travel across the exchange to A. The announcement is not the web page itself. It is information that helps routers decide where to send packets addressed to the page’s network.\n\nThe physical path and routing decision are related but distinct. A cable or exchange port makes a connection possible; BGP sessions, route availability and each operator’s policies determine whether particular traffic actually uses it. For example, two companies can both be present at an exchange without necessarily exchanging every route with one another.\n\nWhen arrangements change\n\nRelationships can end. “Depeering” means that networks stop a peering arrangement. Cloudflare describes possible causes including disagreement about traffic ratios or a decision to charge for connectivity. Depending on available alternatives and how the change is managed, an end to peering can mean traffic takes another path or, in a dispute, users experience disruption. It is not inherent to the exchange itself; it is a consequence of decisions between network operators.\n\nFor particularly large or important traffic flows, two networks may move some traffic onto a private network interconnect, often called a PNI. Cloudflare describes this as a dedicated fiber connection between ports on the two networks, commonly within a building or data center. The shared IXP fabric can serve many participants, while a PNI provides a dedicated link between a pair. BGP can still be used over either type of connection.\n\nThe central idea is that an IXP makes direct exchange easier by offering shared infrastructure. Its value comes from the combination of physical proximity, agreements between independent networks and routing information that lets packets find a useful path. It can shorten routes and reduce latency or costs, but performance and reach still depend on the rest of the Internet around it.\n\nSource: Cloudflare Learning Center, “What is an Internet exchange point? | How do IXPs work?”, https://www.cloudflare.com/en-ca/learning/cdn/glossary/internet-exchange-point-ixp/. This is an original AI breakdown; the station and network-A/network-B examples are illustrative explanations."
     },
     {
       "id": "apple-lisa",
@@ -527,9 +587,8 @@
         "Deep"
       ],
       "level": "deep",
-      "minutes": 9,
+      "minutes": 6,
       "thumbnail": "https://adamthorne.com/api/lessons/images/apple-lisa.jpg",
-      "sourceURL": "https://computerhistory.org/blog/apple-lisa-still-more-to-uncover/",
       "blocks": [
         {
           "type": "heading",
@@ -602,7 +661,19 @@
           "correctIndex": 1,
           "explanation": "Wildcard evolved into HyperCard."
         }
-      ]
+      ],
+      "rights": {
+        "publisher": "Computer History Museum",
+        "author": "Al Kossow",
+        "license": "Museum terms of use",
+        "licenseURL": "https://computerhistory.org/terms/",
+        "notice": "The museum directs readers to request permission for republication beyond fair use.",
+        "imageCredits": "Steady Days cover: AI-generated illustration. Archival images may have separate rights holders. See each image credit on the original page.",
+        "changes": "AI-generated explanatory breakdown in original wording; the publisher’s text and images are not reproduced."
+      },
+      "readingMode": "breakdownOrPublisher",
+      "originalURL": "https://computerhistory.org/blog/apple-lisa-still-more-to-uncover/",
+      "aiBreakdown": "An Apple Lisa can be displayed on a museum shelf, but a machine by itself cannot show the whole history of its creation. The programs that ran on it, the tools used to build them, and the decisions recorded in its source code help explain what the product was supposed to be and how its ideas traveled. In a 2023 Computer History Museum account, software curator Al Kossow describes both the recovery of those materials and the questions that remain.\n\nThe Lisa project was first proposed in 1978 and shipped in 1983. It was conceived as a turnkey business system: the ambition was to deliver a computer and an integrated set of software for a business to use, rather than simply provide hardware and leave everything else to the customer. That was not a familiar kind of project for Apple. Its organization and engineering drew on people with experience in a different part of the computer industry.\n\nThe source code recovered by the museum offers a snapshot of the finished product. Source code is the human-readable set of instructions developers work on before programs are translated into a form the machine can execute. Reading it can show how the system was organized and how specific functions were implemented. It does not, by itself, reveal every conversation, discarded experiment, management decision, or earlier version that led to the finished product. That is why Kossow treats the code as a starting point for research rather than a complete account.\n\nLisa's legacy also extends beyond the Lisa sold to customers. Kossow says its user-interface work, system tools, and some code helped accelerate development of the Macintosh. A user interface is the part of a computer system people encounter when they operate it. In a graphical interface, users interact with visual elements instead of relying entirely on commands typed as text. The point is not that Lisa and Macintosh were identical: the account identifies particular work that carried forward into another product.\n\nThe people behind the projects moved, too. After the Lisa and Macintosh groups merged, Wayne Rosing led a team called the Education Research Group. Rosing had become general manager of the Lisa group after John Couch left. When Rosing departed for Sun, Larry Tesler took over the research group; as its scope widened, it became the Advanced Technology Group, or ATG. Tesler had previously managed Lisa applications and came to Apple from Xerox PARC.\n\nATG matters to this story because Kossow encountered Lisa's developers there before he became a museum curator. In 1986, he answered a software-engineering job advertisement posted by Al Alcorn and joined the group. ATG was intended to incubate projects and eventually hand promising technologies and staff to product development, although Kossow says that handoff seldom happened as originally envisioned, with some exceptions. His account is therefore not only a retrospective assembled from documents: some of its context comes from conversations with people he worked alongside.\n\nOne of those people was Bill Atkinson, a cocreator of Lisa and Macintosh. When Kossow arrived, Atkinson was working on a project called Wildcard. That project became HyperCard. Its presence in the story illustrates how ideas and teams can continue to evolve long after a particular machine ships; it is a separate later development, not a claim that HyperCard was simply part of the Lisa source release.\n\nDespite knowing former Lisa engineers and hearing about their operating system and applications firsthand, Kossow had not obtained the source code by the time he left Apple for the Computer History Museum in 2005. The recovery took additional cooperation. After Steve Jobs allowed the museum to release historical QuickDraw source code, there was an established approval process for releasing old Apple code for study. Kossow asked longtime Apple employee Chris Espinosa whether the Lisa source could be found.\n\nEspinosa located it in offsite source-control archives. Kossow recovered the data using a Mac in his museum software lab, and the material was converted from its original format into one easier to examine on a modern computer. The editor's note also describes recovering Lisa source from diskettes loaned by Apple. Making old data accessible can require more than finding a physical disk: the information must be read, interpreted, and represented in a form present-day researchers can work with. The release gives those researchers a primary artifact, while still leaving room to connect it with interviews and contemporary documents.\n\nKossow cautions that the code's structure is not immediately transparent. Documentation collected over the years and functional Lisa emulators help provide context. An emulator lets a modern computer reproduce enough of an older machine's behavior to run or inspect its software. But an emulator, a surviving machine, a source archive, and an oral history answer different questions. The hardware can show physical design; running software can show the experience; source code can expose implementation; interviews can explain intentions and disagreements. None is a complete substitute for all the others.\n\nThe article also asks where Lisa's design came from. Apple recruited engineers and managers familiar with minicomputers, including people from Hewlett-Packard's General Systems Division in the Santa Clara Valley. Their experience included operating systems and software written in a high-level language. Kossow considers HP's 300 Amigo an important influence, but explicitly presents that connection as his opinion, not as a completely documented conclusion.\n\nThe Amigo was announced in late 1978 as a business minicomputer. It combined a wide display, application-programmable soft switches, and internal hard and floppy disks. Its base price was $36,500; Kossow describes it as an expensive product failure, while noting that later machines derived from it, the HP 250 and 260, succeeded in Europe. He also says he had been unable to secure interviews with some people directly involved in managing and building the Amigo and Lisa. That gap limits how confidently a researcher can reconstruct influence from similarities alone.\n\nTwo further events stand out in his account. Steve Jobs visited Xerox PARC in 1979, and Rich Page joined Apple from HP. Page persuaded product development to abandon a plan for a custom processor in favor of Motorola's 68000. The choice affected the foundation on which the machine's software would run; the museum describes the 68000's instruction set and speed as helpful for the Lisa's graphical interface.\n\nThe result of preservation is not a final, closed story. It is a better collection of evidence and a set of questions that can now be pursued. Kossow points readers toward interface histories, talks, documentation, oral histories, emulators, and the released code. He also acknowledges missing engineering documents. The useful lesson is that a computer's history lives across all of those sources: the finished object shows what shipped, while the surrounding evidence helps explain how it came to exist and what survived into the Macintosh and later projects."
     },
     {
       "id": "totnet-ball-tracking",
@@ -689,7 +760,15 @@
           "correctIndex": 1,
           "explanation": "The associated journal publication is listed as 2026."
         }
-      ]
+      ],
+      "rights": {
+        "publisher": "TOTNet project on GitHub",
+        "license": "MIT License for repository material",
+        "licenseURL": "https://github.com/AugustRushG/TOTNet/blob/main/LICENSE",
+        "notice": "MIT License\n\nCopyright (c) 2024 August\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+        "imageCredits": "Steady Days cover: AI-generated illustration. The paper, sports datasets and match footage, including the example GIF, have separate provenance. The repository license alone does not establish the right to redistribute them."
+      },
+      "readingMode": "reader"
     },
     {
       "id": "compound-interest",
@@ -775,7 +854,15 @@
           "correctIndex": 1,
           "explanation": "The long example grows the original $100 for 25 years."
         }
-      ]
+      ],
+      "rights": {
+        "publisher": "Investor.gov · U.S. Securities and Exchange Commission",
+        "license": "U.S. government copyright guidance",
+        "licenseURL": "https://www.usa.gov/government-copyright/",
+        "notice": "Original work prepared by federal employees in the course of their duties generally falls in the U.S. public domain. Different rules can apply outside the United States and to third-party materials.",
+        "imageCredits": "Steady Days cover: AI-generated illustration. "
+      },
+      "readingMode": "reader"
     },
     {
       "id": "bond-prices-rates",
@@ -861,7 +948,17 @@
           "correctIndex": 1,
           "explanation": "A discount compensates the buyer for the older bond’s lower rate."
         }
-      ]
+      ],
+      "rights": {
+        "publisher": "Federal Reserve Bank of St. Louis",
+        "author": "Mike Kaiman",
+        "attribution": "Mike Kaiman, “Why Do Bond Prices and Interest Rates Move in Opposite Directions?” Page One Economics, November 2023. © 2023 Federal Reserve Bank of St. Louis.",
+        "license": "St. Louis Fed reprint terms",
+        "licenseURL": "https://www.stlouisfed.org/about-us/legal-information",
+        "notice": "The bank permits complete, unmodified research reprints with publication details, its copyright notice and its disclaimer. Excerpts, synopses and adaptations require prior written permission. The views are the author’s and do not necessarily reflect those of the Federal Reserve Bank of St. Louis or the Federal Reserve System.",
+        "imageCredits": "Steady Days cover: AI-generated illustration. "
+      },
+      "readingMode": "reader"
     },
     {
       "id": "treasury-tantrum",
@@ -947,7 +1044,17 @@
           "correctIndex": 1,
           "explanation": "Lower-than-expected data changed expectations for future short rates."
         }
-      ]
+      ],
+      "rights": {
+        "publisher": "Board of Governors of the Federal Reserve System",
+        "author": "Anthony M. Diercks and Dev Asnani",
+        "license": "Federal Reserve Board reuse policy",
+        "licenseURL": "https://www.federalreserve.gov/disclaimer.htm",
+        "attribution": "Anthony M. Diercks and Dev Asnani, “The Treasury Tantrum of 2023,” FEDS Notes, September 3, 2024.",
+        "notice": "The Board permits reuse of its own material unless otherwise indicated and requests a source credit.",
+        "imageCredits": "Steady Days cover: AI-generated illustration. Several figures use data from Bloomberg or Wolters Kluwer / Blue Chip. See the source below each figure in the original."
+      },
+      "readingMode": "reader"
     },
     {
       "id": "credit-card-issuers",
@@ -1034,7 +1141,15 @@
           "correctIndex": 1,
           "explanation": "The ranking uses credit card loan balances from year-end data."
         }
-      ]
+      ],
+      "rights": {
+        "publisher": "Consumer Financial Protection Bureau",
+        "license": "CFPB copyright policy",
+        "licenseURL": "https://www.consumerfinance.gov/privacy/website-privacy-policy/#copyright-and-trademark",
+        "notice": "The Bureau permits reproduction and publication of information it creates and requests credit as the source. Third-party materials may have their own restrictions.",
+        "imageCredits": "Steady Days cover: AI-generated illustration. "
+      },
+      "readingMode": "reader"
     },
     {
       "id": "aurora-glow",
@@ -1120,7 +1235,15 @@
           "correctIndex": 1,
           "explanation": "Earth’s field organizes the aurora around the magnetic poles."
         }
-      ]
+      ],
+      "rights": {
+        "publisher": "NOAA · National Weather Service, Space Weather Prediction Center",
+        "license": "National Weather Service reuse policy",
+        "licenseURL": "https://www.weather.gov/disclaimer",
+        "notice": "The NWS permits reuse of its own information unless otherwise marked. Its terms address attribution, endorsement and identifying modified material.",
+        "imageCredits": "Steady Days cover: AI-generated illustration. The original aurora page credits a photograph to Neal Brown, Fairbanks, Alaska."
+      },
+      "readingMode": "reader"
     },
     {
       "id": "webb-exoplanets",
@@ -1206,7 +1329,15 @@
           "correctIndex": 1,
           "explanation": "A coronagraph suppresses the star’s glare."
         }
-      ]
+      ],
+      "rights": {
+        "publisher": "NASA",
+        "license": "NASA media usage guidelines",
+        "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "notice": "Qualifying NASA staff work is generally in the U.S. public domain. NASA’s guidance provides conditions for educational and informational use of NASA media.",
+        "imageCredits": "Steady Days cover: AI-generated illustration. Webb visuals include partner contributions. Individual credits identify ESA, CSA, artists and university researchers where applicable."
+      },
+      "readingMode": "reader"
     },
     {
       "id": "enceladus-organics",
@@ -1217,9 +1348,8 @@
         "Deep"
       ],
       "level": "deep",
-      "minutes": 7,
+      "minutes": 6,
       "thumbnail": "https://adamthorne.com/api/lessons/images/enceladus-organics.jpg",
-      "sourceURL": "https://www.esa.int/Science_Exploration/Space_Science/Cassini-Huygens/Complex_organics_bubble_from_the_depths_of_ocean-world_Enceladus",
       "blocks": [
         {
           "type": "heading",
@@ -1292,7 +1422,18 @@
           "correctIndex": 1,
           "explanation": "The grains hit the instrument at about 30 000 kilometres per hour."
         }
-      ]
+      ],
+      "rights": {
+        "publisher": "European Space Agency",
+        "license": "ESA terms and conditions",
+        "licenseURL": "https://www.esa.int/terms-and-conditions",
+        "notice": "ESA permits personal, noncommercial copies. Its website terms require prior written authorization for redistribution. Individual images can carry their own licenses.",
+        "imageCredits": "Steady Days cover: AI-generated illustration. ",
+        "changes": "AI-generated explanatory breakdown in original wording; the publisher’s text and images are not reproduced."
+      },
+      "readingMode": "breakdownOrPublisher",
+      "originalURL": "https://www.esa.int/Science_Exploration/Space_Science/Cassini-Huygens/Complex_organics_bubble_from_the_depths_of_ocean-world_Enceladus",
+      "aiBreakdown": "Enceladus is a small moon with an unusual advantage for scientists: material from an ocean beneath its icy shell can escape into space. Cassini did not have to land or drill through that shell to encounter some of the material. It flew through the spray. An analysis described by the European Space Agency in 2018 found fragments of large organic molecules in ice grains from the plume. The result made the moon more interesting as a possible habitat, while leaving important questions about the molecules' origin unanswered.\n\nEnceladus orbits Saturn and is about 500 km across. Before Cassini's close encounter in 2005, scientists knew relatively little about it. Subsequent observations showed that beneath its thick outer ice lies a substantial subsurface ocean. Evidence also pointed to activity where that water interacts with a porous rocky interior. The ocean is hidden from ordinary direct inspection, but cracks in the ice offer a route by which material can leave it.\n\nAt the moon's south polar region, long fractures nicknamed tiger stripes allow geysers to eject water vapor and ice grains. Some of that material escapes the moon and contributes to one of Saturn's rings. The plume is valuable because it acts as a natural sampling pathway: instruments passing through space can encounter particles that began in, or interacted with, the ocean environment. It is still an indirect sample, however. The trip from ocean to instrument can change a particle, and measuring fragments is not the same as recovering an intact specimen in a laboratory.\n\nThe 2018 study was led by Frank Postberg and Nozair Khawaja at the University of Heidelberg and published in Nature. ESA's account explains that researchers identified fragments associated with complex organic molecules in the ejected ice grains. In chemistry, organic generally refers to carbon-containing compounds; it does not mean that the substance was made by living organisms. Carbon chemistry can arise through nonbiological processes as well.\n\nThe fragments were much larger than the lightweight organic molecules Cassini had previously detected at Enceladus. ESA describes structures consistent with networks containing carbon and hydrogen, with oxygen and likely nitrogen, arranged in forms such as rings and chains. That complexity is scientifically interesting because it points to chemistry capable of building larger molecular structures. It is not, by itself, a detection of cells, metabolism, or life.\n\nThere is an important measurement detail behind the word “fragments.” Ice grains struck Cassini's dust-analyzing instrument at roughly 30 000 kilometres per hour. At that speed the impact breaks material apart. The detected pieces reached about 200 units of molecular mass, but the researchers argued that molecules in the grains before impact could have been substantially larger—possibly thousands of atomic mass units. Molecular mass is a way to express the combined mass of the atoms making up a molecule. Inferring a larger original molecule from fragments is not the same as directly measuring its complete structure.\n\nThe work used data from two Cassini mass spectrometers: the Cosmic Dust Analyzer and the Ion and Neutral Mass Spectrometer. These instruments provided different windows on material in the spacecraft's environment. Together, the observations helped researchers connect the chemical fragments with the plume and the moon. Their measurements had limits: ESA notes that the largest detected fragments approached the instrument's upper detection range, constraining what could be concluded about the complete parent molecules.\n\nWhere might the organics have come from? One possibility discussed in the article is hydrothermal chemistry. On a world with an ocean in contact with rock, heat and chemical reactions at or beneath the seafloor can generate conditions unlike those at the icy surface. Postberg favored a hydrothermal origin for the fragments, suggesting that material had been processed in a warm, high-pressure environment inside the moon. That was an interpretation of the evidence, not a directly confirmed source.\n\nESA also notes alternatives. Complex organics could be inherited from primordial material similar to material found in some meteorites, and chemical processes associated with life are another general possibility for making complex molecules. The observation does not select a biological explanation. Indeed, ESA emphasizes that Cassini data alone could not establish the exact origin of the newly detected organics. The strongest conclusion is that complex organic material was present in grains associated with the moon, not that a particular pathway produced it.\n\nHeat is another piece of the puzzle. The article describes simulations suggesting that tidal friction could sustain hydrothermal activity for tens of millions of years if the core were porous and ocean water circulated through it. Tidal friction converts some mechanical deformation into heat as gravitational forces flex a body. In the scenario discussed by ESA, water moving through the core could interact with warmed rock, and hydrothermal vents could deliver material back into the ocean. The simulation is support for a possible mechanism, not a direct visual observation of a particular vent.\n\nThe proposed path from the ocean depths to Cassini is equally important. On Earth, organic substances can collect on the surfaces of rising bubbles and reach the sea surface. When a bubble bursts, it can help throw material into spray. The researchers suggested an analogous process beneath Enceladus's icy shell: gas bubbles could rise through the ocean, transport organic material upward, and help concentrate it near the water's surface below the ice. Bursting bubbles could then disperse organics and salty droplets, some of which freeze and escape with the plume.\n\nThis is a hypothesis connecting several stages, not a continuous filmed journey of one molecule. It gives researchers a way to reason about how material from deep water might become concentrated enough to be detected in space. It also helps distinguish two separate questions: whether organic fragments were observed, and whether a particular bubble-and-vent route explains how they got there. The observation supports further investigation; the proposed transport mechanism remains an interpretation to test.\n\nThe study's implications are therefore exciting but bounded. Liquid water, possible heat sources, water-rock interaction, and organic chemistry are all relevant when evaluating whether an environment could be habitable. Having ingredients or favorable conditions does not prove that life exists, or that life ever existed there. Nor can Cassini's limited fragment measurements establish exactly what the complete molecules were or how they formed.\n\nPostberg suggested that a future visit should carry instruments able to examine whole molecules, rather than only the pieces Cassini could register. Better molecular identification could help distinguish among possible chemical origins. ESA's 2018 discussion also connected lessons from Cassini to the planned Jupiter Icy Moons Explorer, Juice, and to the study of ocean-bearing moons such as Europa, Ganymede, and Callisto. The dates in that historical article describe plans as they stood in 2018, not a current mission-status report.\n\nCassini-Huygens was a cooperative mission of NASA, ESA, and the Italian Space Agency. Its Enceladus observations show how a spacecraft can turn a moon's own plume into evidence about an inaccessible ocean. They also show why careful science keeps observation and explanation separate: the ice grains carried measurable organic fragments; their original structures, transport history, and ultimate origin require further work."
     },
     {
       "id": "bennu-water",
@@ -1378,7 +1519,17 @@
           "correctIndex": 1,
           "explanation": "The inferred alteration temperature is about 25 °C."
         }
-      ]
+      ],
+      "rights": {
+        "publisher": "Nature Geoscience",
+        "author": "T. J. Zega and coauthors",
+        "attribution": "T. J. Zega and coauthors, “Mineralogical evidence for hydrothermal alteration of Bennu samples.” © The Author(s) 2025. DOI 10.1038/s41561-025-01741-0.",
+        "license": "Creative Commons Attribution–NonCommercial–NoDerivatives 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "notice": "The authors permit credited, noncommercial redistribution of the unadapted work under this license.",
+        "imageCredits": "Steady Days cover: AI-generated illustration. The paper includes figures under its license unless an individual credit line specifies other terms."
+      },
+      "readingMode": "reader"
     },
     {
       "id": "un-secretary-general",
@@ -1391,7 +1542,6 @@
       "level": "light",
       "minutes": 6,
       "thumbnail": "https://adamthorne.com/api/lessons/images/un-secretary-general.jpg",
-      "sourceURL": "https://www.wral.com/news/ap/b842a-un-still-hasnt-agreed-on-its-next-secretary-general-as-dec-31-deadline-nears/",
       "blocks": [
         {
           "type": "heading",
@@ -1464,7 +1614,20 @@
           "correctIndex": 1,
           "explanation": "The General Assembly acts on the Council’s recommendation."
         }
-      ]
+      ],
+      "rights": {
+        "publisher": "The Associated Press, via WRAL",
+        "author": "Edith M. Lederer",
+        "attribution": "© 2026 The Associated Press. All rights reserved.",
+        "license": "Associated Press copyright notice",
+        "licenseURL": "https://www.wral.com/news/ap/b842a-un-still-hasnt-agreed-on-its-next-secretary-general-as-dec-31-deadline-nears/",
+        "notice": "The AP notice on this story prohibits publication, broadcast, rewriting and redistribution.",
+        "imageCredits": "Steady Days cover: AI-generated illustration. The original page credits its photograph to Matthias Schrader / AP.",
+        "changes": "AI-generated explanatory breakdown in original wording; the publisher’s text and images are not reproduced."
+      },
+      "readingMode": "breakdownOrPublisher",
+      "originalURL": "https://www.wral.com/news/ap/b842a-un-still-hasnt-agreed-on-its-next-secretary-general-as-dec-31-deadline-nears/",
+      "aiBreakdown": "How the UN chooses its next secretary-general\n\nThis breakdown explains the Associated Press report published December 4, 2026. It describes that report’s snapshot, not a live election result. The UN’s Charter and selection materials provide background on the appointment process.\n\nWhy the deadline matters\n\nThe secretary-general leads the UN Secretariat, the organization’s administrative arm. The Charter calls the office the UN’s chief administrative officer and gives its holder a role in meetings of major UN bodies. It also permits the secretary-general to bring a potential threat to international peace and security to the Security Council’s attention. That combination makes the position both administrative and diplomatic: the office has a staff and institution to manage, while the holder must also work with governments that may disagree sharply.\n\nThe AP reported that António Guterres was approaching the end of his ten years in office on December 31, 2026, with a new term due to begin January 1, 2027. Its report described eight candidates under consideration and a Security Council that had not agreed on a successor. Those counts and positions belong to the date of the report; subsequent developments require a newer source.\n\nA deadline creates a practical problem even before a vacancy occurs. A nominee needs time to prepare, governments need to complete the required appointment steps, and the Secretariat needs continuity in its work. None of that means that the deadline itself guarantees a particular compromise.\n\nTwo UN bodies have different jobs\n\nThe normal appointment route has two stages. Under Article 97 of the UN Charter, the Security Council recommends a candidate, and the General Assembly then appoints the secretary-general. The General Assembly is the 193-member body representing all UN member states. The Security Council has 15 council members: five permanent members and ten elected members serving two-year terms.\n\nThe five permanent members are China, France, Russia, the United Kingdom, and the United States. Their special voting power matters because a negative vote by any one of them can block a substantive Council decision. An abstention is different from a veto: under the Council’s voting guidance, an abstention by a permanent member does not itself prevent adoption if the required support is otherwise present.\n\nThat makes the process more complicated than simply finding the candidate with the largest number of supporters. A candidate must be able to move through the Council’s recommendation stage before the General Assembly can make the usual appointment. Support from elected members matters, but opposition from a permanent member can be decisive in a formal vote.\n\nWhat the straw polls showed—and did not show\n\nBefore a formal recommendation, Council members can signal their preferences in secret straw polls. These are informal tests of support; they are not the final appointment. The AP described a tenth secret-ballot straw poll that had not produced a winner. It reported that all Council members preferred a resolution before the end of the year, while U.S. Ambassador Mike Waltz also raised the possibility that contingency planning might become necessary as time passed.\n\nIn the latest poll described by AP, red ballots distinguished votes from the five permanent powers from those of the ten elected members. The individual country’s vote was not disclosed. That distinction tells observers whether opposition came from within the group with veto power, but a published tally does not necessarily tell them which permanent member cast a particular ballot or why.\n\nAccording to the report, Rebeca Grynspan of Costa Rica led that round with 11 “encourage” votes and four discouragements; two of the discouragements came from permanent members. A leading total therefore was not equivalent to an unblocked path to the job. The remaining votes in the account should not be treated as a final, binding result.\n\nThe AP also reported a significant shift for Lana Nusseibeh of the United Arab Emirates. She received eight encouraging and five discouraging votes in that round, with one discouragement from a permanent member. In the prior poll described by the report, she had received seven encouraging and six discouraging votes, with three of the latter from permanent members. The comparison suggests a change in the pattern of expressed preferences, not proof that a later formal vote would produce the same choices.\n\nTwo other candidates’ reported results illustrate the same point. Guyana’s Carolyn Rodrigues Birkett received eight encouraging and five discouraging votes, including two permanent-member discouragements. Argentina’s Rafael Grossi received seven encouraging and eight discouraging votes, including three from permanent members. For these candidates the stated categories do not account for every Council member; the AP report does not supply a full individual ballot record, so the missing entries should not be guessed.\n\nPolitics beyond a tally\n\nDiplomats and outside observers look at geography, gender, the candidates’ records, and their ability to work across disagreements. The AP described pressure for a Latin American candidate under the tradition of regional rotation. It also noted pressure to select a woman, which would be a first for the UN’s top office. Neither consideration, by itself, appoints anyone or replaces the formal process.\n\nThe report also described criticism directed at leading candidates. Critics questioned Nusseibeh in connection with allegations that the UAE had supported Sudan’s Rapid Support Forces; the UAE denied the allegations. AP reported that Nusseibeh had made ending Sudan’s war a proposed early priority if selected. The article also reported criticism of Grynspan over her response to a dispute involving UN investigator Francesca Albanese and separate objections by some U.S. Republican lawmakers. These are reported criticisms and political positions, not findings that the allegations against any candidate or government are true.\n\nWhat happens if agreement is late?\n\nAs of the AP report, the UN had not announced a specific course for the possibility that no successor was chosen by December 31. The report said some diplomats had discussed an under-secretary-general acting as a caretaker while the search continued. That was speculation about a contingency, not an announced appointment or a settled procedure.\n\nPast appointments show that a late decision is possible: the report cited recommendations or approval in December for Kurt Waldheim in 1971, Javier Pérez de Cuéllar in 1981, and Kofi Annan in 1996. It also described earlier unusual situations involving Trygve Lie and U Thant. Historical examples help show that UN members have faced difficult transitions, but they do not establish that today’s circumstances will end the same way.\n\nThe key distinction is between a signal and a decision. A straw poll can show where support and potential obstacles lie. A formal Security Council recommendation and General Assembly appointment are the steps that actually select a secretary-general.\n\nAdditional background: UN Charter, Article 97: https://www.un.org/en/about-us/un-charter/chapter-15 ; UN Security Council voting guidance: https://main.un.org/securitycouncil/en/content/voting-system"
     },
     {
       "id": "plastics-treaty",
@@ -1475,9 +1638,8 @@
         "Medium"
       ],
       "level": "standard",
-      "minutes": 10,
+      "minutes": 6,
       "thumbnail": "https://adamthorne.com/api/lessons/images/plastics-treaty.jpg",
-      "sourceURL": "https://www.unep.org/en/inc-plastic-pollution/sessions/fourth-part-fifth-session-inc-54/activities",
       "blocks": [
         {
           "type": "heading",
@@ -1550,7 +1712,18 @@
           "correctIndex": 1,
           "explanation": "The HOD+4 format allowed four additional delegates."
         }
-      ]
+      ],
+      "rights": {
+        "publisher": "United Nations Environment Programme",
+        "license": "UNEP terms of use",
+        "licenseURL": "https://www.unep.org/en/terms-use",
+        "notice": "UNEP permits personal, noncommercial copies of its site material and withholds the right to redistribute it. Documents linked from this session page can specify their own terms.",
+        "imageCredits": "Steady Days cover: AI-generated illustration. ",
+        "changes": "AI-generated explanatory breakdown in original wording; the publisher’s text and images are not reproduced."
+      },
+      "readingMode": "breakdownOrPublisher",
+      "originalURL": "https://www.unep.org/en/inc-plastic-pollution/sessions/fourth-part-fifth-session-inc-54/activities",
+      "aiBreakdown": "Where the plastics treaty process stood\n\nThis is an explanation of the UN Environment Programme’s published activities page as used for the December 11, 2026 edition. The page is a schedule and document index, not a report of what delegates agreed in the December meetings. The dates below describe the published schedule; they do not establish attendance, negotiation outcomes, or the adoption of a treaty.\n\nThe problem the committee is trying to address\n\nPlastic pollution crosses borders through trade, waste movement, rivers, and oceans. Governments have different systems for making products, collecting waste, and managing disposal, so an international agreement could attempt to coordinate action across more than one part of the problem. But an agreement’s actual requirements depend on the text countries negotiate—not simply on the existence of a negotiating committee.\n\nIn March 2022, the UN Environment Assembly adopted a resolution launching work toward an international legally binding instrument on plastic pollution, including pollution in the marine environment. UNEP describes a comprehensive approach covering the full life cycle of plastic. In ordinary terms, that scope can involve what happens before disposal—such as production and product design—as well as what happens after use. The mandate is a starting point for negotiation, not a list of final obligations that countries have already accepted.\n\nThe body carrying out the negotiations is the Intergovernmental Negotiating Committee, shortened to INC. Its meetings have continued across several parts of the fifth session. UNEP reports that negotiations in Geneva in August 2025, known as INC-5.2, adjourned without consensus on an instrument text. Governments agreed to resume. This matters because a resumed process does not mean the text was already settled.\n\nReading the December entry\n\nThe schedule identifies the fifth informal virtual HODs meeting for 9 and 10 December 2026. “HOD” means Head of Delegation: the person leading a participating delegation. UNEP listed two alternative sessions to facilitate participation across time zones. That is a logistical reason for the two time slots, not evidence that the sessions produced two separate agreements.\n\nUNEP expressed the times in East African Time (GMT+3). The first session was listed for December 9 from 14:00 to 16:00; the second for December 10 from 00:00 to 02:00. Each was scheduled for two hours. A reader in another time zone would need to convert both the hour and, potentially, the calendar date. The dates in this breakdown are the dates used on UNEP’s schedule.\n\nThe published format was Head of Delegation + 4 delegates, or HOD+4. That means a delegation’s listed participation format allowed its head and four additional delegates. The platform was Interactio, and the page listed English as the language. These details explain how the meeting was organized; they do not describe who spoke, what anyone proposed, or whether governments reached common ground.\n\nMost importantly, UNEP described this as an informal meeting on the way to INC-5.4. It was not listed as a treaty-adoption ceremony. A meeting can support preparation and discussion without itself adopting a completed instrument. The activities page alone does not establish what occurred in those conversations, so it would be misleading to infer a substantive result from the calendar entry.\n\nWhy there are preparation meetings\n\nA multilateral negotiation involves many governments and many possible points of disagreement. Informal meetings can give delegation leaders space to discuss questions before a formal session, while documents and written views help participants prepare. “Informal” describes the role or format of these activities; it does not mean that every discussion is public or that a position expressed there is a final national commitment.\n\nThe page links letters from the INC Chair and two iterations of an Aid to Negotiations, dated August 8 and November 29, 2026. These are described as informal reference material. It also links possible elements for draft resolutions to be considered by a diplomatic conference. A reference document, possible draft language, and a formally adopted treaty are different things. Their titles and dates show what material was available for preparation; the activity index alone does not prove that any proposal in them was accepted.\n\nObservers are another part of the process. UNEP’s page describes webinars intended to share information and let accredited observer organizations convey views to the Chair. It also lists written submissions before an earlier in-person meeting. Observer participation can introduce perspectives from civil society, science, intergovernmental organizations, and industry, but the appearance of a submission on the site does not mean its recommendations became the committee’s decision.\n\nThe sequence around December\n\nThe activities page records several steps in 2026. The first informal virtual heads-of-delegation meeting was listed for March 12, with a HOD+2 format. The second virtual meeting followed on April 30, and the third was scheduled in alternative sessions on June 3 and 4. The first informal in-person heads-of-delegation meeting was listed for June 30 to July 3 in Nairobi, preceded by regional consultations.\n\nA fourth virtual meeting was listed for September 8 and 9. A second informal in-person meeting followed in Bangkok, September 27–30, with regional consultations on September 26. UNEP’s index links notes from the Chair, guiding questions, cluster documents, and a chair’s summary for that meeting. A chair’s summary is a record of that meeting as presented by its chair; it should be read on its own terms rather than treated automatically as an agreed treaty text.\n\nAfter the December virtual sessions, the schedule listed a third informal in-person meeting of delegation heads for January 28–30, 2027, at the United Nations Office at Nairobi, preceded by regional consultations during January 25–27. The listed format for that in-person meeting was HOD+5. That date was a future plan in the December 11 edition, not an event that had already happened. UNEP separately listed INC-5.4 for March 14–23, 2027, in Nairobi.\n\nWhat to look for next\n\nTo track progress honestly, distinguish four things: a scheduled discussion, a document circulated for negotiation, an account of what happened, and a formally adopted instrument. Each answers a different question. A date tells readers when delegates were expected to meet; a negotiating aid can reveal options under discussion; a chair’s summary can describe a meeting; and an adopted text would show what was actually agreed.\n\nFor the December entry itself, the reliable conclusion is narrow but useful: UNEP scheduled two alternative virtual sessions of an informal heads-of-delegation meeting, with the times, participation format, platform, and language stated above. The schedule does not report a treaty outcome.\n\nAdditional background: UNEP sessions: https://www.unep.org/en/inc-plastic-pollution/sessions ; UNEP report on the 2025 talks: https://www.unep.org/en/news-and-stories/press-release/talks-global-plastic-pollution-treaty-adjourn-without-consensus"
     },
     {
       "id": "eu-trade-review",
@@ -1636,7 +1809,15 @@
           "correctIndex": 1,
           "explanation": "WTO members discuss the reports in the Trade Policy Review Body."
         }
-      ]
+      ],
+      "rights": {
+        "publisher": "World Trade Organization",
+        "license": "WTO copyright and permissions",
+        "licenseURL": "https://www.wto.org/english/info_e/copyrights_permissions_e.htm",
+        "notice": "WTO’s policy permits noncommercial reproduction of material such as its publications with attribution and notice to the WTO. Commercial reuse requires written permission. Unrestricted official documents and legal texts have separate terms.",
+        "imageCredits": "Steady Days cover: AI-generated illustration. "
+      },
+      "readingMode": "reader"
     },
     {
       "id": "trade-barometer",
@@ -1723,8 +1904,15 @@
           "correctIndex": 1,
           "explanation": "The WTO notes that the services barometer is updated less frequently."
         }
-      ]
+      ],
+      "rights": {
+        "publisher": "World Trade Organization",
+        "license": "WTO copyright and permissions",
+        "licenseURL": "https://www.wto.org/english/info_e/copyrights_permissions_e.htm",
+        "notice": "This entry links to a dataset description. WTO’s policy calls for attribution and notice for noncommercial reproduction and written permission for commercial reuse. The dataset and linked methodology may specify their own terms.",
+        "imageCredits": "Steady Days cover: AI-generated illustration. "
+      },
+      "readingMode": "reader"
     }
   ]
 }
-
