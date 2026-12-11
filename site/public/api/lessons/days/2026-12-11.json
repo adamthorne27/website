@@ -2,6 +2,99 @@
   "date": "2026-12-11",
   "articles": [
     {
+      "id": "wages-of-sin",
+      "title": "The Wages of Sin",
+      "summary": "Michael Cembalest examines sports betting’s investor gains, concentrated trading profits, social research, and regulatory risks.",
+      "interests": [
+        "Finance",
+        "Deep"
+      ],
+      "level": "deep",
+      "minutes": 10,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/wages-of-sin.jpg",
+      "originalURL": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/the-wages-of-sin-amv.pdf",
+      "readingMode": "breakdownOrPublisher",
+      "aiBreakdown": "The Wages of Sin\n\nMichael Cembalest’s December 9, 2026 J.P. Morgan report examines a tension: online sports betting and prediction markets have attracted enormous investment and wagering, while researchers and regulators are investigating potential harms. The report is an investment strategist’s analysis, not a neutral verdict or a finding that every adverse outcome was caused by gambling. The full original PDF includes the charts, study citations, state-by-state table, and methodology behind the comparisons below.\n\nAn expanding market\n\nThe report places the modern U.S. market after the Supreme Court’s 2018 decision striking down the federal Professional and Amateur Sports Protection Act. That decision enabled states to choose whether to legalize and regulate sports wagering; it did not itself create a uniform national sportsbook market. Cembalest estimates that roughly two-thirds of Americans live in states allowing online sportsbooks, while access to sports contracts on prediction markets reached a larger share of the population at the time he wrote. Those figures can change as litigation and state policy evolve.\n\nAccording to the report, sportsbooks accepted $167 billion in wagers in 2025. Its estimate that sports accounted for around 80% of recent prediction-market volumes in 2026 is central to the author’s argument: platforms often discussed in terms of politics and economic forecasting were, in his data, heavily used for sports. The report presents this as a recent volume share, not the share of all contracts ever offered.\n\nThe distinction between wagering volume and profit matters. A large total amount wagered is not the amount that an operator keeps, and the conventions used to report sportsbook and prediction-market volume differ. Sportsbooks report dollars wagered, whereas the report explains that prediction-market contracts may each be counted as a dollar of notional value regardless of their purchase price. Comparing the headline totals without an adjustment can therefore be misleading. The report’s second appendix describes its sources and its approach to making those figures more comparable.\n\nInvestment gains and changing competition\n\nCembalest charts early private-market valuations for FanDuel, DraftKings, Kalshi and Polymarket, emphasizing the gains available to investors who entered before later increases in valuation. A rising pre-money valuation describes a funding-round valuation before the new capital is added; it is not the same as realized cash returned to every investor. Later investors can have different entry prices and risks.\n\nThe report also notes that public sportsbook shares faced pressure after January 2025. It cites competition from prediction platforms, overlap in the customer base and changes in company spending and earnings guidance. These observations are part of the author’s explanation for market moves, not proof that one factor alone caused a share-price decline. His broader warning is that commercial success can attract political attention and new regulation, potentially changing expectations for future growth.\n\nWhat the social research can—and cannot—show\n\nThe report assembles findings from eleven studies on financial, health, crime, family and behavioral outcomes around legalization. Many use staggered difference-in-differences designs: researchers compare changes before and after legalization in one place with changes in places that have not yet legalized, using the fact that laws took effect at different times. This approach is more informative than simply comparing two states on one date, but its credibility depends on assumptions about what would have happened without legalization and about other changes occurring at the same time.\n\nThe report explicitly warns that the cited studies generally compare population outcomes, rather than tracing each individual outcome directly to a particular sports wager. It says the timing is concerning, but the measures should not be read as proof that each change was caused by betting. Some cited studies are peer-reviewed and others are working papers, and their populations and methods differ.\n\nOne example in the report’s table compares quarterly auto-loan delinquency probabilities of 3.90% and 4.86%, labeled an approximately 25% relative increase. The arithmetic difference is 0.96 percentage points; a relative change and a percentage-point change are not interchangeable. The same table reports changes in bankruptcy probability and credit-card delinquency. These are study estimates and comparisons, not predictions for any one household.\n\nThe author lists several important limitations. Divorce and crime records can be incomplete; one financial dataset emphasizes accounts with the most complete records; and an insurance-claims study covers people with employer-sponsored insurance rather than the entire population. The claims study also found similar increases in certain prescriptions among women and men, leaving competing explanations such as household spillovers and unrelated changes in care use. Some other findings involve narrow samples and wide uncertainty intervals. Pandemic-era disruptions and stimulus can complicate comparison, and online casino legalization is not cleanly separated from online sports betting in every analysis.\n\nThe report also discusses cross-border spillovers. People who live in a state without legal online sportsbooks may travel into a neighboring legal state to place wagers. That can spread potential effects across a border while tax revenues remain tied to the jurisdiction where the activity is recorded. The report cites a Federal Reserve study for that point; the exact size of the spillover depends on the study’s data and definition.\n\nThe contested regulatory boundary\n\nTraditional sportsbooks generally operate under state gambling frameworks, while prediction platforms argue that event contracts are financial products subject to federal commodities regulation and Commodity Futures Trading Commission oversight. States have challenged that position. The report describes lawsuits and preliminary orders on both sides as of late November 2026, alongside proposed federal and state restrictions. A temporary restraining order or preliminary injunction is not a final judgment on every legal question, and the report’s tally is a time-specific snapshot rather than a current statement of law.\n\nThe author also describes a CFTC framework for reviewing certain event contracts and contrasting state proposals concerning advertising, deposits and particular sports bets. A proposed bill or rule is not the same as enacted law. The legal question is not merely what a platform calls its product: the classification of contracts, federal authority and state powers are being contested in different proceedings.\n\nWho earns the trading profits?\n\nThe report reviews research suggesting that gains on prediction platforms are highly concentrated. In one cited study of Polymarket trades from November 2022 to March 2026, 0.38% of users earned 76% of profits. That is a sample-specific finding about the distribution of measured profits, not a guarantee that the same fraction will hold on every platform or in every future period.\n\nAnother study discussed in the report compares automated and other traders. Its interpretation is that execution, timing and liquidity provision can matter as much as forecasting direction. A liquidity provider posts prices at which others can trade; an arbitrageur seeks price differences across related markets. A bettor can correctly predict an outcome and still have poor expected returns if the price paid was too high, fees were significant or the available payout was unfavorable. Conversely, a trader may exit a contract at a profit before its final outcome is known.\n\nThe report argues that professional market makers increasingly compete with retail participants. It also notes that sophisticated counterparties can be active on both prediction platforms and sportsbooks. This does not mean that every trade has the same counterparty, that every automated strategy wins, or that accuracy never matters. It means the price and the other side of a trade deserve attention alongside the apparent probability of an event.\n\nWhy parlays change the arithmetic\n\nA parlay combines several outcomes into one wager; every leg must succeed for the bet to pay. The larger advertised payout compensates for a lower chance of the combined outcome. The report argues that offered payouts often fall short of what would be fair for the underlying probabilities and that the seller’s edge can grow as legs are added. Correlated legs are especially important: outcomes within the same game are not necessarily independent, so multiplying individual probabilities without adjusting for their relationship can give a misleading combined probability.\n\nFor New Jersey in 2025, the report says sportsbooks retained about $19 per $100 wagered on parlays, compared with about $5 per $100 on other bets. These are reported aggregate retention figures for that market and period, not fixed prices or guaranteed results for every bet. The report uses them to show why a type of wager can account for a smaller share of dollars bet but a much larger share of sportsbook revenue.\n\nDifferent business models, connected prices\n\nA sportsbook commonly sets odds and takes betting exposure; a prediction market typically matches buyers and sellers and charges fees. Cembalest argues that this difference does not eliminate the practical disadvantage a casual participant may face when a professional liquidity provider is the counterparty. He also points out that some sportsbooks themselves provide liquidity on prediction platforms.\n\nThe report compares prices on a football event across FanDuel and Kalshi. Its argument is that arbitrage can pull economically similar prices toward one another when traders can buy and sell across venues. Prices need not be identical: fees, settlement terms, execution costs, timing and liquidity can leave differences. Prediction contracts can also be traded before settlement, whereas the report says exiting a sportsbook position may be more costly. Those distinctions matter even when two platforms offer exposure to the same game.\n\nState revenue and the lottery question\n\nSupporters of legalization may point to tax receipts and the possibility of moving activity away from illegal operators. The report asks a narrower fiscal question: if some households shift spending from state lotteries to sports bets, how much lottery revenue disappears? It cites a study of 42 states estimating that lottery net revenue fell after sports betting legalization and that lost lottery revenue could offset sports-betting taxes. That is a research estimate with its own assumptions, not a universal accounting identity for every state.\n\nThe report contrasts an estimated $30 retained by states per $100 spent on lotteries with about $1.72 of state tax revenue per $100 wagered on sports betting. The mechanisms differ: states can retain a lottery operating margin, while sportsbook taxes are generally assessed on an operator’s revenue or other state-defined base. Different state tax rates, spending substitutions and administrative costs can change the fiscal result. The comparison also does not, by itself, settle the wider question of consumer protection or illegal-market displacement.\n\nSports integrity and policy tradeoffs\n\nThe final sections consider whether widespread wagering increases incentives to manipulate a game or a smaller event within it. A player may have more direct influence over a specific performance statistic than over a team’s final result. The report describes monitoring systems and restrictions adopted by leagues and licensed partners on some potentially manipulable wagers. It distinguishes those steps from the separate legal and commercial situation of prediction markets.\n\nCembalest closes with a broader policy problem: legal access may offer oversight and consumer protections, but the design of apps, promotions and repeated opportunities to wager can also increase exposure to harm. Restricting products can reduce some risks while potentially pushing activity toward less regulated venues. His report advocates taking those tradeoffs seriously; it does not establish that one intervention will solve them.\n\nThe central question for a reader is how the benefits and risks are distributed. The report presents large gains for early investors and a small group of sophisticated traders alongside evidence of possible population-level harms, contested regulation and uncertain state fiscal benefits. Its original charts, study notes and caveats are essential for assessing the strength and limits of each claim.\n\nSource: Michael Cembalest, “The Wages of Sin,” Eye on the Market, J.P. Morgan Asset & Wealth Management, December 9, 2026. This is an original AI-generated explanation, not the complete report or investment advice.",
+      "rights": {
+        "author": "Michael Cembalest",
+        "publisher": "J.P. Morgan Asset & Wealth Management",
+        "attribution": "Michael Cembalest, “The Wages of Sin,” Eye on the Market, December 9, 2026.",
+        "license": "Publisher copyright; original report linked from J.P. Morgan.",
+        "licenseURL": "https://am.jpmorgan.com/us/en/asset-management/adv/legal/",
+        "imageCredits": "Steady Days cover: AI-generated illustration; not an image from the original report.",
+        "changes": "The in-app AI breakdown is an original explanation. The complete original report and charts are available at the publisher link."
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Michael Cembalest’s J.P. Morgan report examines online sports betting and prediction markets. It says sportsbooks accepted $167 billion in wagers in 2025 and that sports made up around 80% of recent prediction-market volume. The report also discusses 0.38% of users earning 76% of profits in one cited study, the higher reported retention of parlays, and contested regulation. In a parlay, every leg must succeed for the bet to pay. The report cautions that studies compare population outcomes and do not establish direct causation for each outcome."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/wages-of-sin.jpg",
+          "alt": "A sports field and price chart on a phone beside a household budget and a gavel.",
+          "caption": "The report weighs investment gains against social and regulatory risks."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "According to the report, how much did sportsbooks accept in wagers in 2025?",
+          "options": [
+            "$167 billion",
+            "$167 million",
+            "$1.67 billion",
+            "$1.67 trillion"
+          ],
+          "correctIndex": 0,
+          "explanation": "The report says sportsbooks accepted $167 billion in wagers during 2025."
+        },
+        {
+          "prompt": "About what share of recent prediction-market volume did the report attribute to sports?",
+          "options": [
+            "20%",
+            "50%",
+            "around 80%",
+            "100%"
+          ],
+          "correctIndex": 2,
+          "explanation": "The report estimates sports accounted for around 80% of recent volume."
+        },
+        {
+          "prompt": "In one cited Polymarket study, what share of users earned 76% of profits?",
+          "options": [
+            "38%",
+            "0.38%",
+            "8%",
+            "76%"
+          ],
+          "correctIndex": 1,
+          "explanation": "The report cites a study in which 0.38% of users earned 76% of measured profits."
+        },
+        {
+          "prompt": "What must happen for a parlay to pay?",
+          "options": [
+            "One leg must succeed",
+            "Every leg must succeed",
+            "The game must go to overtime",
+            "The bettor must trade before settlement"
+          ],
+          "correctIndex": 1,
+          "explanation": "A parlay combines outcomes and every leg must succeed for the bet to pay."
+        },
+        {
+          "prompt": "What do the cited social studies generally compare?",
+          "options": [
+            "Only investment returns",
+            "Every individual wager",
+            "population outcomes",
+            "Only bookmaker profits"
+          ],
+          "correctIndex": 2,
+          "explanation": "The studies generally compare population outcomes and do not establish direct causation for each outcome."
+        }
+      ]
+    },
+    {
       "id": "barbie-start",
       "title": "How Barbie got her start",
       "summary": "Ruth Handler turned an observation about paper dolls into a new kind of toy built around imagined adult roles.",

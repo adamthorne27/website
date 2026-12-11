@@ -128,6 +128,7 @@ for (const name of lessonImages) {
 
 const fridayDate = '2026-12-11';
 const fridayImages = [
+	'wages-of-sin',
 	'barbie-start', 'film-registry-2026', 'comics-cold-war', 'kpop-latin-america',
 	'qr-code-origin', 'internet-exchange', 'apple-lisa', 'totnet-ball-tracking',
 	'compound-interest', 'bond-prices-rates', 'treasury-tantrum', 'credit-card-issuers',
@@ -135,6 +136,7 @@ const fridayImages = [
 	'un-secretary-general', 'plastics-treaty', 'eu-trade-review', 'trade-barometer',
 ];
 const fridayBreakdowns = new Set([
+	'wages-of-sin',
 	'qr-code-origin', 'internet-exchange', 'apple-lisa', 'enceladus-organics',
 	'un-secretary-general', 'plastics-treaty',
 ]);
@@ -144,7 +146,7 @@ for (const asset of [`days/${fridayDate}.json`, ...fridayImages.map((name) => `i
 
 const fridayFeed = JSON.parse(await readFile(path.join('dist', lessonRoot, 'days', `${fridayDate}.json`), 'utf8'));
 assert.equal(fridayFeed.date, fridayDate, 'The Friday lesson feed must match its filename');
-assert.deepEqual(fridayFeed.articles.map((article) => article.id), fridayImages, 'Publish all twenty Friday readings in the supplied order');
+assert.deepEqual(fridayFeed.articles.map((article) => article.id), fridayImages, 'Publish the featured report first and retain the Friday readings in order');
 assert.equal(new Set(fridayImages).size, fridayFeed.articles.length, 'Friday lesson IDs must be unique');
 for (const article of fridayFeed.articles) {
 	assert.ok(article.id && article.title && article.summary, 'Each Friday lesson needs an ID, title, and summary');
