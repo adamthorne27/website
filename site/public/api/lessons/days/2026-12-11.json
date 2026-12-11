@@ -1,0 +1,1730 @@
+{
+  "date": "2026-12-11",
+  "articles": [
+    {
+      "id": "barbie-start",
+      "title": "How Barbie got her start",
+      "summary": "Ruth Handler turned an observation about paper dolls into a new kind of toy built around imagined adult roles.",
+      "interests": [
+        "Pop culture",
+        "Easy"
+      ],
+      "level": "light",
+      "minutes": 2,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/barbie-start.jpg",
+      "sourceURL": "https://guides.loc.gov/this-month-in-business-history/march/ruth-handler-introduces-barbie",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Before you read"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Library of Congress traces Barbie to Ruth Handler, who watched her daughter play with paper doll cutouts and imagined a three-dimensional doll through which children could picture adult lives. The physical design drew on the West German Bild Lilli doll. Barbie debuted at the American International Toy Fair on March 9, 1959. Mattel’s separately sold outfits and accessories mattered because they let one doll move through many roles and settings."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/barbie-start.jpg",
+          "alt": "A 1950s design table filled with a doll form, paper cutouts, fabric, and clothing accessories.",
+          "caption": "A toy idea grew from paper dolls, fashion pieces, and imagined adult roles."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Who developed the idea for Barbie?",
+          "options": [
+            "Elliot Handler",
+            "Ruth Handler",
+            "Harold Matson",
+            "Bild Lilli"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ruth Handler developed the concept after watching how her daughter played."
+        },
+        {
+          "prompt": "What kind of toy play helped inspire the idea?",
+          "options": [
+            "wooden blocks",
+            "model trains",
+            "toy kitchens",
+            "paper doll cutouts"
+          ],
+          "correctIndex": 3,
+          "explanation": "Handler noticed her daughter using paper doll cutouts to imagine adult roles."
+        },
+        {
+          "prompt": "Which doll influenced Barbie’s physical design?",
+          "options": [
+            "Chatty Cathy",
+            "Bild Lilli",
+            "Betsy Wetsy",
+            "Shirley Temple"
+          ],
+          "correctIndex": 1,
+          "explanation": "The West German Bild Lilli doll influenced the physical design."
+        },
+        {
+          "prompt": "When did Barbie debut at the American International Toy Fair?",
+          "options": [
+            "March 9, 1949",
+            "July 4, 1960",
+            "January 1, 1955",
+            "March 9, 1959"
+          ],
+          "correctIndex": 3,
+          "explanation": "The debut took place in New York on March 9, 1959."
+        },
+        {
+          "prompt": "What expanded the roles children could imagine for the doll?",
+          "options": [
+            "a built-in radio",
+            "outfits and accessories",
+            "a board game",
+            "a single fixed uniform"
+          ],
+          "correctIndex": 1,
+          "explanation": "Separately sold outfits and accessories let the doll take on many roles."
+        }
+      ]
+    },
+    {
+      "id": "film-registry-2026",
+      "title": "The films joining the registry",
+      "summary": "The 2026 class spans more than a century of American film, from an early color short to modern animation and blockbusters.",
+      "interests": [
+        "Pop culture",
+        "Medium"
+      ],
+      "level": "standard",
+      "minutes": 3,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/film-registry-2026.jpg",
+      "sourceURL": "https://blogs.loc.gov/now-see-hear/2026/12/announcing-the-2026-national-film-registry/",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Before you read"
+        },
+        {
+          "type": "paragraph",
+          "text": "Each year, the Library of Congress selects 25 films for the National Film Registry. The 2026 additions bring the number of films in the registry to 950. This class stretches from the 1906 short Three American Beauties to the 2012 film The Avengers. It also shows changing animation methods: Jason and the Argonauts uses stop-motion, Aladdin blends hand drawing with computer imagery, and Finding Nemo is fully computer-animated."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/film-registry-2026.jpg",
+          "alt": "A glowing cinema screen, film reels, an archive vault, and frames from many kinds of movies.",
+          "caption": "The registry preserves films across eras, genres, and production methods."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "How many films enter the registry in this annual class?",
+          "options": [
+            "10 films",
+            "25 films",
+            "50 films",
+            "100 films"
+          ],
+          "correctIndex": 1,
+          "explanation": "The Library of Congress selects 25 films for the annual class."
+        },
+        {
+          "prompt": "How many films are in the registry after the 2026 additions?",
+          "options": [
+            "500 films",
+            "725 films",
+            "1,200 films",
+            "950"
+          ],
+          "correctIndex": 3,
+          "explanation": "The 2026 class raises the number of films in the registry to 950."
+        },
+        {
+          "prompt": "What is the oldest film in the 2026 class?",
+          "options": [
+            "Finding Nemo",
+            "Three American Beauties",
+            "The Avengers",
+            "9 to 5"
+          ],
+          "correctIndex": 1,
+          "explanation": "The 1906 short Three American Beauties is the oldest selection."
+        },
+        {
+          "prompt": "What is the newest film in the class?",
+          "options": [
+            "Rain Man",
+            "Coming to America",
+            "Stand by Me",
+            "The Avengers"
+          ],
+          "correctIndex": 3,
+          "explanation": "The Avengers, released in 2012, is the newest selection."
+        },
+        {
+          "prompt": "Which selected film is fully computer-animated?",
+          "options": [
+            "Aladdin",
+            "Finding Nemo",
+            "Jason and the Argonauts",
+            "Three American Beauties"
+          ],
+          "correctIndex": 1,
+          "explanation": "Finding Nemo represents fully computer-animated filmmaking."
+        }
+      ]
+    },
+    {
+      "id": "comics-cold-war",
+      "title": "When comics became propaganda",
+      "summary": "A mass-market medium with simple visuals and a huge audience became useful to the U.S. government during and after World War II.",
+      "interests": [
+        "Pop culture",
+        "Deep"
+      ],
+      "level": "deep",
+      "minutes": 6,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/comics-cold-war.jpg",
+      "sourceURL": "https://blogs.loc.gov/kluge/2026/01/25-25-hirsch/",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Before you read"
+        },
+        {
+          "type": "paragraph",
+          "text": "Historian Paul Hirsch starts with the 24th edition of All-Star Comics to show how comics carried government messages during World War II and the Cold War. The Justice Society brought heroes such as Wonder Woman, Flash, and Green Lantern into one story. Publishers sometimes worked with the Writers’ War Board. A large portion of the readership was adults, including members of the armed forces, and the simple combination of pictures and words crossed literacy and language barriers. By 1955, publishers were selling hundreds of millions of comic books each year."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/comics-cold-war.jpg",
+          "alt": "A vintage comic page, empty speech bubbles, radio tower, and two contrasting globe silhouettes.",
+          "caption": "Popular comics could carry political messages inside familiar entertainment."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Which issue is used as an early example in the reading?",
+          "options": [
+            "Action Comics #1",
+            "24th edition of All-Star Comics",
+            "Detective Comics #27",
+            "Captain America Comics #1"
+          ],
+          "correctIndex": 1,
+          "explanation": "The article opens with the 24th edition of All-Star Comics and its wartime story."
+        },
+        {
+          "prompt": "Which superhero group appeared in that issue?",
+          "options": [
+            "Fantastic Four",
+            "X-Men",
+            "Teen Titans",
+            "Justice Society"
+          ],
+          "correctIndex": 3,
+          "explanation": "The Justice Society assembled several well-known heroes."
+        },
+        {
+          "prompt": "Which organization sometimes coordinated messages with publishers?",
+          "options": [
+            "Federal Reserve Board",
+            "Writers’ War Board",
+            "National Film Board",
+            "Writers Guild Foundation"
+          ],
+          "correctIndex": 1,
+          "explanation": "The Writers’ War Board worked with publishers on wartime messaging."
+        },
+        {
+          "prompt": "Who read comics besides children?",
+          "options": [
+            "only newspaper editors",
+            "only toy collectors",
+            "only classroom teachers",
+            "adults, including members of the armed forces"
+          ],
+          "correctIndex": 3,
+          "explanation": "The audience included adults and members of the armed forces."
+        },
+        {
+          "prompt": "How many comic books were Americans buying annually by 1955?",
+          "options": [
+            "a few thousand",
+            "hundreds of millions",
+            "about one million",
+            "fewer than ten thousand"
+          ],
+          "correctIndex": 1,
+          "explanation": "The article says annual sales reached hundreds of millions."
+        }
+      ]
+    },
+    {
+      "id": "kpop-latin-america",
+      "title": "How K-pop traveled across Latin America",
+      "summary": "A study examines how digital media and fan activity helped K-pop move from a niche subculture into a cross-border fandom.",
+      "interests": [
+        "Pop culture",
+        "Technical"
+      ],
+      "level": "technical",
+      "minutes": 1,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/kpop-latin-america.jpg",
+      "sourceURL": "https://ijoc.org/index.php/ijoc/article/view/6304",
+      "originalURL": "https://ijoc.org/index.php/ijoc/article/download/6304/2048/26318",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Before you read"
+        },
+        {
+          "type": "paragraph",
+          "text": "The article examines the transnational popularity of K-pop in Latin America through digital mediation and fan activity. It describes a shift from subculture toward a transcultural fandom rather than a simple one-way export from Korea. It also asks how the music became accommodated within Latin American mass culture and uses K-pop fan activism to explore how this fandom crosses cultures."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/kpop-latin-america.jpg",
+          "alt": "Headphones, a phone, fan lights, and colorful signal arcs connecting distant regions.",
+          "caption": "Digital media and fan practices helped music cross languages and borders."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What popularity does the article examine?",
+          "options": [
+            "Paul Hirsch",
+            "transnational popularity of K-pop in Latin America",
+            "Masahiro Hara",
+            "Al Kossow"
+          ],
+          "correctIndex": 1,
+          "explanation": "The abstract centers on the transnational popularity of K-pop in Latin America."
+        },
+        {
+          "prompt": "What process helped K-pop travel across the region?",
+          "options": [
+            "postal catalogs",
+            "terrestrial radio only",
+            "sheet-music exchange",
+            "digital mediation"
+          ],
+          "correctIndex": 3,
+          "explanation": "The study emphasizes digital mediation."
+        },
+        {
+          "prompt": "What kind of fan community does the article describe?",
+          "options": [
+            "local-only fandom",
+            "transcultural fandom",
+            "sports fandom",
+            "anonymous readership"
+          ],
+          "correctIndex": 1,
+          "explanation": "The article frames the community as a transcultural fandom."
+        },
+        {
+          "prompt": "Where did K-pop become accommodated?",
+          "options": [
+            "European classical culture",
+            "North American sports culture",
+            "Japanese print culture",
+            "Latin American mass culture"
+          ],
+          "correctIndex": 3,
+          "explanation": "The article examines accommodation within Latin American mass culture."
+        },
+        {
+          "prompt": "What kind of activism does the article analyze?",
+          "options": [
+            "May 23, 2007",
+            "K-pop fan activism",
+            "January 1, 2020",
+            "December 11, 2026"
+          ],
+          "correctIndex": 1,
+          "explanation": "The abstract explicitly analyzes K-pop fan activism in Latin America."
+        }
+      ]
+    },
+    {
+      "id": "qr-code-origin",
+      "title": "Why the QR code was invented",
+      "summary": "A factory needed more information and faster scanning than a one-dimensional barcode could provide.",
+      "interests": [
+        "Tech",
+        "Easy"
+      ],
+      "level": "light",
+      "minutes": 4,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/qr-code-origin.jpg",
+      "sourceURL": "https://www.qrcode.com/en/history/",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Before you read"
+        },
+        {
+          "type": "paragraph",
+          "text": "DENSO engineer Masahiro Hara led work on a code that could solve limits of barcodes, which held only about 20 alphanumeric characters. The team developed a new two-dimensional code that stored information in two directions: across and up/down. Position-detection squares made fast scanning possible from any angle. The distinctive 1:1:3:1:1 black-and-white ratio was rare in printed material. The finished code could hold about 7,000 numerals and be read more than 10 times faster than other codes."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/qr-code-origin.jpg",
+          "alt": "A factory conveyor scanning packages marked with abstract square matrix patterns.",
+          "caption": "A manufacturing bottleneck led engineers from a line of bars to a two-dimensional code."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Who led the QR Code development work?",
+          "options": [
+            "Benjamin Han",
+            "Masahiro Hara",
+            "Tim Berners-Lee",
+            "Al Kossow"
+          ],
+          "correctIndex": 1,
+          "explanation": "Masahiro Hara led the small DENSO development team."
+        },
+        {
+          "prompt": "What existing system had limited capacity?",
+          "options": [
+            "satellite modem",
+            "floppy disk",
+            "magnetic compass",
+            "barcodes"
+          ],
+          "correctIndex": 3,
+          "explanation": "Barcodes stored too little information for the factory’s needs."
+        },
+        {
+          "prompt": "How did the new code store more information?",
+          "options": [
+            "one long line",
+            "two directions: across and up/down",
+            "sound waves",
+            "magnetic tape"
+          ],
+          "correctIndex": 1,
+          "explanation": "The 2D code stores information in two directions: across and up/down."
+        },
+        {
+          "prompt": "What rare ratio helped scanners locate the code?",
+          "options": [
+            "1:2:3:4:5",
+            "2:2:2:2:2",
+            "3:1:4:1:5",
+            "1:1:3:1:1"
+          ],
+          "correctIndex": 3,
+          "explanation": "The team identified 1:1:3:1:1 as a rare printed pattern."
+        },
+        {
+          "prompt": "About how many numerals could the finished code hold?",
+          "options": [
+            "1984",
+            "about 7,000 numerals",
+            "2004",
+            "2014"
+          ],
+          "correctIndex": 1,
+          "explanation": "The completed code could hold about 7,000 numerals."
+        }
+      ]
+    },
+    {
+      "id": "internet-exchange",
+      "title": "Where internet networks meet",
+      "summary": "Internet exchange points give separate networks a direct place to pass traffic instead of sending it along a longer route.",
+      "interests": [
+        "Tech",
+        "Medium"
+      ],
+      "level": "standard",
+      "minutes": 5,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/internet-exchange.jpg",
+      "sourceURL": "https://www.cloudflare.com/en-ca/learning/cdn/glossary/internet-exchange-point-ixp/",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Before you read"
+        },
+        {
+          "type": "paragraph",
+          "text": "An internet exchange point, or IXP, is a physical location where separate networks connect and share transit. The direct relationship is called peering. Without it, traffic may travel through an upstream provider and take an inefficient path. An IXP can let companies shorten their path, reducing latency and costs while giving networks more control over how traffic moves. The exchange does not replace the Internet; it is one meeting place inside the larger network of networks."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/internet-exchange.jpg",
+          "alt": "Colorful data cables from several networks converging through one central exchange switch.",
+          "caption": "Direct interconnection can shorten the path between independent networks."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What is an IXP?",
+          "options": [
+            "a browser extension",
+            "a physical location",
+            "a wireless password",
+            "a file format"
+          ],
+          "correctIndex": 1,
+          "explanation": "An internet exchange point is a physical location."
+        },
+        {
+          "prompt": "What do networks do there?",
+          "options": [
+            "manufacture computers",
+            "register domain names",
+            "store paper records",
+            "share transit"
+          ],
+          "correctIndex": 3,
+          "explanation": "Separate networks use the IXP to share transit."
+        },
+        {
+          "prompt": "What is a direct relationship between networks called?",
+          "options": [
+            "rendering",
+            "peering",
+            "indexing",
+            "compression"
+          ],
+          "correctIndex": 1,
+          "explanation": "Direct interconnection between networks is called peering."
+        },
+        {
+          "prompt": "What performance problem can a direct route reduce?",
+          "options": [
+            "screen brightness",
+            "storage capacity",
+            "battery chemistry",
+            "latency"
+          ],
+          "correctIndex": 3,
+          "explanation": "A shorter network path can reduce latency."
+        },
+        {
+          "prompt": "Why can an IXP make a page arrive faster?",
+          "options": [
+            "larger font",
+            "shorten their path",
+            "newer keyboard",
+            "brighter display"
+          ],
+          "correctIndex": 1,
+          "explanation": "An IXP can let participating companies shorten their path."
+        }
+      ]
+    },
+    {
+      "id": "apple-lisa",
+      "title": "What the Apple Lisa still hides",
+      "summary": "Preserving an early graphical computer means recovering its software, source code, tools, and influence—not only displaying the hardware.",
+      "interests": [
+        "Tech",
+        "Deep"
+      ],
+      "level": "deep",
+      "minutes": 9,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/apple-lisa.jpg",
+      "sourceURL": "https://computerhistory.org/blog/apple-lisa-still-more-to-uncover/",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Before you read"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Apple Lisa was first proposed in 1978 and shipped in 1983 as a turnkey business system with a graphical interface. Computer History Museum curator Al Kossow helped collect and publish a snapshot of its source code. The Lisa’s interface, tools, and code later accelerated Macintosh development. The archive also reveals paths that did not end with Lisa: Bill Atkinson’s Wildcard project became HyperCard. Preserving this machine therefore means preserving the software and development history around it."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/apple-lisa.jpg",
+          "alt": "An early beige graphical computer beside floppy disks, archival boxes, and abstract source-code pages.",
+          "caption": "The Lisa’s software archive preserves ideas that continued beyond the machine itself."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "When was the Lisa first proposed?",
+          "options": [
+            "1968",
+            "1978",
+            "1988",
+            "1998"
+          ],
+          "correctIndex": 1,
+          "explanation": "The project was first proposed in 1978."
+        },
+        {
+          "prompt": "When did the Lisa ship?",
+          "options": [
+            "1973",
+            "1993",
+            "2003",
+            "1983"
+          ],
+          "correctIndex": 3,
+          "explanation": "Apple shipped the Lisa in 1983."
+        },
+        {
+          "prompt": "Which curator helped collect its source code?",
+          "options": [
+            "Ruth Handler",
+            "Al Kossow",
+            "Benjamin Han",
+            "Masahiro Hara"
+          ],
+          "correctIndex": 1,
+          "explanation": "Computer History Museum curator Al Kossow helped preserve the source."
+        },
+        {
+          "prompt": "What later product benefited from Lisa’s tools and code?",
+          "options": [
+            "Apple II",
+            "Newton",
+            "iPod",
+            "Macintosh"
+          ],
+          "correctIndex": 3,
+          "explanation": "Parts of the Lisa project accelerated Macintosh development."
+        },
+        {
+          "prompt": "What did Bill Atkinson’s Wildcard project become?",
+          "options": [
+            "QuickTime",
+            "HyperCard",
+            "MacPaint",
+            "Keynote"
+          ],
+          "correctIndex": 1,
+          "explanation": "Wildcard evolved into HyperCard."
+        }
+      ]
+    },
+    {
+      "id": "totnet-ball-tracking",
+      "title": "Tracking a ball the camera cannot see",
+      "summary": "TOTNet combines information across time and space to keep following a fast ball when a frame is blurry or occluded.",
+      "interests": [
+        "Tech",
+        "Technical"
+      ],
+      "level": "technical",
+      "minutes": 6,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/totnet-ball-tracking.jpg",
+      "sourceURL": "https://github.com/AugustRushG/TOTNet",
+      "originalURL": "https://rbouadjenek.github.io/assets/pdf/YCVIU_104657.pdf#page=8",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Before you read"
+        },
+        {
+          "type": "paragraph",
+          "text": "The public TOTNet repository implements a Temporal and Spatial Network for ball tracking. The method is designed to combine temporal context with spatial evidence, especially when the ball disappears through occlusion. The project lists Python 3.10 as its environment, uses PyTorch, and includes evaluation guidance for tennis, badminton, and table-tennis data. The associated Computer Vision and Image Understanding article is dated 2026."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/totnet-ball-tracking.jpg",
+          "alt": "A fast ball trajectory crossing behind a player silhouette while tracking boxes connect earlier and later frames.",
+          "caption": "Temporal context can bridge frames in which the ball is hidden."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What does TOTNet stand for?",
+          "options": [
+            "Tensor Output Tracking Network",
+            "Temporal and Spatial Network",
+            "Total Object Transfer Network",
+            "Temporal Optical Transformer"
+          ],
+          "correctIndex": 1,
+          "explanation": "The repository expands TOTNet as Temporal and Spatial Network."
+        },
+        {
+          "prompt": "What difficult visual event is the method designed to handle?",
+          "options": [
+            "color printing",
+            "audio clipping",
+            "file compression",
+            "occlusion"
+          ],
+          "correctIndex": 3,
+          "explanation": "The method uses temporal context when the ball is hidden by occlusion."
+        },
+        {
+          "prompt": "Which Python version does the repository specify?",
+          "options": [
+            "Python 2.7",
+            "Python 3.10",
+            "Python 3.6",
+            "Python 4.0"
+          ],
+          "correctIndex": 1,
+          "explanation": "The setup instructions specify Python 3.10."
+        },
+        {
+          "prompt": "Which framework implements the models?",
+          "options": [
+            "GPL only",
+            "proprietary license",
+            "Creative Commons image license",
+            "PyTorch"
+          ],
+          "correctIndex": 3,
+          "explanation": "The implementation details identify PyTorch as the framework."
+        },
+        {
+          "prompt": "What year is listed for the associated article?",
+          "options": [
+            "2016",
+            "2026",
+            "2020",
+            "2030"
+          ],
+          "correctIndex": 1,
+          "explanation": "The associated journal publication is listed as 2026."
+        }
+      ]
+    },
+    {
+      "id": "compound-interest",
+      "title": "How interest earns interest",
+      "summary": "Compound interest grows the original balance and then adds returns on the returns already earned.",
+      "interests": [
+        "Finance",
+        "Easy"
+      ],
+      "level": "light",
+      "minutes": 2,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/compound-interest.jpg",
+      "sourceURL": "https://www.investor.gov/additional-resources/information/youth/teachers-classroom-resources/what-compound-interest",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Before you read"
+        },
+        {
+          "type": "paragraph",
+          "text": "Investor.gov defines compound interest as the interest you earn on interest. With $100 earning 5 percent annually, the balance becomes $105 after one year and $110.25 after two. The Rule of 72 estimates doubling time: divide 72 by the annual rate. At 9 percent, that is about 8 years. The example also shows why time matters—after 25 years, the same $100 would grow to almost $340 if the rate stayed constant."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/compound-interest.jpg",
+          "alt": "Coin stacks growing step by step as returns loop back into the next stage.",
+          "caption": "Compounding makes each round of growth build on the last."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What is compound interest?",
+          "options": [
+            "a one-time fee",
+            "the interest you earn on interest",
+            "a tax on deposits",
+            "a fixed cash rebate"
+          ],
+          "correctIndex": 1,
+          "explanation": "Compound interest includes returns earned on earlier returns."
+        },
+        {
+          "prompt": "What is the balance after two years in the 5 percent example?",
+          "options": [
+            "$105.00",
+            "$115.00",
+            "$125.00",
+            "$110.25"
+          ],
+          "correctIndex": 3,
+          "explanation": "The second year earns interest on the larger first-year balance."
+        },
+        {
+          "prompt": "What shortcut estimates doubling time?",
+          "options": [
+            "Rule of 10",
+            "Rule of 72",
+            "Rule of 100",
+            "Rule of Thirds"
+          ],
+          "correctIndex": 1,
+          "explanation": "The Rule of 72 divides 72 by the annual rate."
+        },
+        {
+          "prompt": "At 9 percent, roughly how long does doubling take?",
+          "options": [
+            "2 years",
+            "18 years",
+            "72 years",
+            "8 years"
+          ],
+          "correctIndex": 3,
+          "explanation": "Seventy-two divided by nine gives about eight years."
+        },
+        {
+          "prompt": "How long does the example take to reach almost $340?",
+          "options": [
+            "5 years",
+            "25 years",
+            "10 years",
+            "50 years"
+          ],
+          "correctIndex": 1,
+          "explanation": "The long example grows the original $100 for 25 years."
+        }
+      ]
+    },
+    {
+      "id": "bond-prices-rates",
+      "title": "Why bond prices fall when rates rise",
+      "summary": "An older bond becomes less attractive when new bonds pay more, so its resale price has to adjust.",
+      "interests": [
+        "Finance",
+        "Medium"
+      ],
+      "level": "standard",
+      "minutes": 8,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/bond-prices-rates.jpg",
+      "sourceURL": "https://www.stlouisfed.org/publications/page-one-economics/2023/11/03/why-do-bond-prices-and-interest-rates-move-in-opposite-directions",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Before you read"
+        },
+        {
+          "type": "paragraph",
+          "text": "A bond is a promise to repay borrowed money with a return. U.S. Treasury bills mature within a year, notes offer terms between 2 years and 10 years, and bonds run longer. Many securities make coupon payments. After issuance, investors can trade them in the secondary market. If newly issued bonds offer higher rates, an older low-rate bond is less attractive. Its owner may have to sell it at a discount, which is why existing bond prices generally fall when market interest rates rise."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/bond-prices-rates.jpg",
+          "alt": "A seesaw with an older bond moving down as a rising-rate arrow lifts the other side.",
+          "caption": "A higher return on new bonds lowers what buyers will pay for an older one."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Which Treasury securities mature within a year?",
+          "options": [
+            "Treasury notes",
+            "Treasury bills",
+            "Treasury bonds",
+            "municipal notes"
+          ],
+          "correctIndex": 1,
+          "explanation": "Treasury bills have the shortest maturities."
+        },
+        {
+          "prompt": "How long do Treasury notes typically run?",
+          "options": [
+            "one week",
+            "11 to 20 years",
+            "more than 30 years",
+            "between 2 years and 10 years"
+          ],
+          "correctIndex": 3,
+          "explanation": "Treasury notes offer terms between 2 years and 10 years."
+        },
+        {
+          "prompt": "What are a bond’s scheduled interest distributions called?",
+          "options": [
+            "margin calls",
+            "coupon payments",
+            "capital gains",
+            "reserve deposits"
+          ],
+          "correctIndex": 1,
+          "explanation": "Many bonds make periodic coupon payments."
+        },
+        {
+          "prompt": "Where can investors trade a bond after it is issued?",
+          "options": [
+            "primary classroom",
+            "labor market",
+            "foreign-exchange desk only",
+            "secondary market"
+          ],
+          "correctIndex": 3,
+          "explanation": "Previously issued bonds trade in the secondary market."
+        },
+        {
+          "prompt": "How may an old low-rate bond need to be sold when new rates rise?",
+          "options": [
+            "above every new bond",
+            "at a discount",
+            "only at face value",
+            "without a price"
+          ],
+          "correctIndex": 1,
+          "explanation": "A discount compensates the buyer for the older bond’s lower rate."
+        }
+      ]
+    },
+    {
+      "id": "treasury-tantrum",
+      "title": "What moved Treasury yields in 2023",
+      "summary": "The Federal Reserve separates a long-term yield into expected future short rates and a term premium for holding risk over time.",
+      "interests": [
+        "Finance",
+        "Deep"
+      ],
+      "level": "deep",
+      "minutes": 25,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/treasury-tantrum.jpg",
+      "sourceURL": "https://www.federalreserve.gov/econres/notes/feds-notes/the-treasury-tantrum-of-2023-20240903.html",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Before you read"
+        },
+        {
+          "type": "paragraph",
+          "text": "In the second half of 2023, the 10-year Treasury yield climbed from below 4 percent to above 5 percent before falling back. The Federal Reserve note separates that yield into the expected average federal funds rate and a term premium. Its estimates attribute much of the rise to a larger term premium, with possible pressure from quantitative tightening, Treasury issuance, and uncertainty. During the later decline, a series of lower than expected data prints played a larger role by shifting expectations for future short-term rates."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/treasury-tantrum.jpg",
+          "alt": "A jagged long-term yield line rises and falls above a treasury building and a clock.",
+          "caption": "Long yields reflect both expected short rates and compensation for holding risk."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "How high did the 10-year yield climb during the episode?",
+          "options": [
+            "above 15 percent",
+            "above 5 percent",
+            "exactly 1 percent",
+            "below zero"
+          ],
+          "correctIndex": 1,
+          "explanation": "The 10-year yield briefly moved above 5 percent."
+        },
+        {
+          "prompt": "What expected path is one component of a long yield?",
+          "options": [
+            "expected average stock dividend",
+            "expected average mortgage balance",
+            "expected average gold price",
+            "expected average federal funds rate"
+          ],
+          "correctIndex": 3,
+          "explanation": "One component is the expected average federal funds rate over the bond’s life."
+        },
+        {
+          "prompt": "What is the second major component?",
+          "options": [
+            "sales tax",
+            "term premium",
+            "coupon date",
+            "exchange fee"
+          ],
+          "correctIndex": 1,
+          "explanation": "The term premium compensates investors for holding long-term risk."
+        },
+        {
+          "prompt": "Which Federal Reserve policy may have added upward pressure?",
+          "options": [
+            "price controls",
+            "deposit insurance",
+            "currency pegs",
+            "quantitative tightening"
+          ],
+          "correctIndex": 3,
+          "explanation": "The note discusses quantitative tightening as one possible pressure."
+        },
+        {
+          "prompt": "What kind of releases helped yields fall later?",
+          "options": [
+            "higher-than-expected tariffs",
+            "lower than expected data prints",
+            "unchanged weather reports",
+            "new movie releases"
+          ],
+          "correctIndex": 1,
+          "explanation": "Lower-than-expected data changed expectations for future short rates."
+        }
+      ]
+    },
+    {
+      "id": "credit-card-issuers",
+      "title": "How the CFPB samples card issuers",
+      "summary": "The CFPB combines the largest card lenders with a much broader issuer sample to build its Terms of Credit Card Plans survey.",
+      "interests": [
+        "Finance",
+        "Technical"
+      ],
+      "level": "technical",
+      "minutes": 5,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/credit-card-issuers.jpg",
+      "sourceURL": "https://www.consumerfinance.gov/data-research/credit-card-data/terms-credit-card-plans-survey/technical-qas/",
+      "originalURL": "https://files.consumerfinance.gov/f/documents/cfpb_consumer-credit-card-market-report_2025.pdf#page=99",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Before you read"
+        },
+        {
+          "type": "paragraph",
+          "text": "The CFPB runs the Terms of Credit Card Plans survey twice per year, usually in March and September. Its sample includes the 25 largest issuers plus not less than 125 additional financial institutions. The largest firms are ranked using credit card loan balances from the latest year-end data. For the additional sample, the Bureau aims for geographic breadth and selects at least two issuers per state. The design captures both a highly concentrated national market and smaller institutions."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/credit-card-issuers.jpg",
+          "alt": "Many abstract credit cards grouped into a market while a magnifying lens selects a broad sample.",
+          "caption": "The survey combines dominant national issuers with a wider geographic sample."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "How often does the CFPB run this survey?",
+          "options": [
+            "every month",
+            "twice per year",
+            "once a decade",
+            "every week"
+          ],
+          "correctIndex": 1,
+          "explanation": "The survey is conducted twice per year."
+        },
+        {
+          "prompt": "In which months is the survey conducted?",
+          "options": [
+            "January and February",
+            "June and July",
+            "October and November",
+            "March and September"
+          ],
+          "correctIndex": 3,
+          "explanation": "The regular survey months are March and September."
+        },
+        {
+          "prompt": "How many of the largest issuers are included?",
+          "options": [
+            "5 largest issuers",
+            "25 largest issuers",
+            "100 largest issuers",
+            "500 largest issuers"
+          ],
+          "correctIndex": 1,
+          "explanation": "The sample always includes the 25 largest issuers."
+        },
+        {
+          "prompt": "How many additional issuers must the sample include at minimum?",
+          "options": [
+            "exactly 10 others",
+            "at least 25 others",
+            "no other issuers",
+            "not less than 125 additional financial institutions"
+          ],
+          "correctIndex": 3,
+          "explanation": "The Bureau includes not less than 125 additional financial institutions."
+        },
+        {
+          "prompt": "What measure ranks the largest firms?",
+          "options": [
+            "number of office windows",
+            "credit card loan balances",
+            "advertising spending",
+            "employee birthdays"
+          ],
+          "correctIndex": 1,
+          "explanation": "The ranking uses credit card loan balances from year-end data."
+        }
+      ]
+    },
+    {
+      "id": "aurora-glow",
+      "title": "What makes an aurora glow?",
+      "summary": "Accelerated particles follow Earth’s magnetic field and transfer energy to gases high in the atmosphere.",
+      "interests": [
+        "Science / space",
+        "Easy"
+      ],
+      "level": "light",
+      "minutes": 3,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/aurora-glow.jpg",
+      "sourceURL": "https://www.spaceweather.gov/phenomena/aurora",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Before you read"
+        },
+        {
+          "type": "paragraph",
+          "text": "NOAA explains that visible auroras are produced mainly by electrons. Earth’s magnetic field guides them toward polar regions, where they collide with oxygen and nitrogen in the upper atmosphere. Those atoms and molecules become excited, then release energy as light when they return to lower-energy states. Auroras typically form 80 to 500 km above Earth and organize into two ovals centered roughly on the magnetic poles."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/aurora-glow.jpg",
+          "alt": "Glowing green and violet aurora curtains above Earth with particle paths following magnetic field lines.",
+          "caption": "Charged particles make the upper atmosphere release light near the poles."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Which particles mainly produce the visible aurora?",
+          "options": [
+            "neutrons",
+            "electrons",
+            "dust grains",
+            "sound waves"
+          ],
+          "correctIndex": 1,
+          "explanation": "NOAA identifies electrons as the main source of visible aurora."
+        },
+        {
+          "prompt": "Which gases do the particles collide with?",
+          "options": [
+            "hydrogen and helium only",
+            "carbon and iron",
+            "argon and neon only",
+            "oxygen and nitrogen"
+          ],
+          "correctIndex": 3,
+          "explanation": "The collisions excite oxygen and nitrogen atoms and molecules."
+        },
+        {
+          "prompt": "What do the excited gases release?",
+          "options": [
+            "liquid water",
+            "light",
+            "gravity",
+            "radioactive fuel"
+          ],
+          "correctIndex": 1,
+          "explanation": "The gases release energy in the form of light."
+        },
+        {
+          "prompt": "At what altitude do auroras typically form?",
+          "options": [
+            "1 to 5 km",
+            "5,000 to 10,000 km",
+            "below sea level",
+            "80 to 500 km"
+          ],
+          "correctIndex": 3,
+          "explanation": "NOAA gives a typical range of 80 to 500 km."
+        },
+        {
+          "prompt": "What are the auroral ovals centered around?",
+          "options": [
+            "equator",
+            "magnetic poles",
+            "major cities",
+            "ocean trenches"
+          ],
+          "correctIndex": 1,
+          "explanation": "Earth’s field organizes the aurora around the magnetic poles."
+        }
+      ]
+    },
+    {
+      "id": "webb-exoplanets",
+      "title": "How Webb reads an alien atmosphere",
+      "summary": "When a planet crosses its star, molecules in its atmosphere leave absorption patterns in the starlight.",
+      "interests": [
+        "Science / space",
+        "Medium"
+      ],
+      "level": "standard",
+      "minutes": 7,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/webb-exoplanets.jpg",
+      "sourceURL": "https://science.nasa.gov/mission/webb/science-overview/science-explainers/how-will-webb-study-exoplanets/",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Before you read"
+        },
+        {
+          "type": "paragraph",
+          "text": "Webb primarily uses spectrographs to spread infrared light into spectra. For an orbiting planet, transmission spectroscopy compares the spectrum of the star with the combined spectrum measured while the planet crosses in front. The atmosphere absorbs selected wavelengths, producing absorption dips. Researchers compare those patterns with laboratory references to identify molecules. In a smaller number of cases, Webb can use a coronagraph to block a star’s glare and directly observe nearby planets."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/webb-exoplanets.jpg",
+          "alt": "A planet crosses a bright star while filtered starlight becomes a spectrum with absorption dips.",
+          "caption": "A transit lets an atmosphere leave a molecular fingerprint in starlight."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Which instruments spread Webb’s light into spectra?",
+          "options": [
+            "seismographs",
+            "spectrographs",
+            "barometers",
+            "microphones"
+          ],
+          "correctIndex": 1,
+          "explanation": "Webb uses spectrographs to capture and spread light."
+        },
+        {
+          "prompt": "What method studies a backlit planet atmosphere?",
+          "options": [
+            "radar mapping",
+            "radio triangulation",
+            "sample return",
+            "transmission spectroscopy"
+          ],
+          "correctIndex": 3,
+          "explanation": "Transmission spectroscopy uses starlight filtered through the atmosphere."
+        },
+        {
+          "prompt": "What does Webb measure before the planet crosses?",
+          "options": [
+            "planet’s soil",
+            "spectrum of the star",
+            "moon’s gravity",
+            "galaxy’s age"
+          ],
+          "correctIndex": 1,
+          "explanation": "The first reference measurement is the spectrum of the star."
+        },
+        {
+          "prompt": "How does atmospheric absorption appear in the spectrum?",
+          "options": [
+            "solid black screen",
+            "louder sound",
+            "higher gravity",
+            "absorption dips"
+          ],
+          "correctIndex": 3,
+          "explanation": "Absorbed wavelengths appear as dips."
+        },
+        {
+          "prompt": "What instrument can block the star for direct imaging?",
+          "options": [
+            "thermometer",
+            "coronagraph",
+            "gyroscope",
+            "accelerometer"
+          ],
+          "correctIndex": 1,
+          "explanation": "A coronagraph suppresses the star’s glare."
+        }
+      ]
+    },
+    {
+      "id": "enceladus-organics",
+      "title": "What Cassini found in Enceladus’s spray",
+      "summary": "Cassini sampled ice grains launched from a buried ocean and found fragments of unexpectedly large organic molecules.",
+      "interests": [
+        "Science / space",
+        "Deep"
+      ],
+      "level": "deep",
+      "minutes": 7,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/enceladus-organics.jpg",
+      "sourceURL": "https://www.esa.int/Science_Exploration/Space_Science/Cassini-Huygens/Complex_organics_bubble_from_the_depths_of_ocean-world_Enceladus",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Before you read"
+        },
+        {
+          "type": "paragraph",
+          "text": "Enceladus is about 500 km across and hides a subsurface ocean beneath its icy crust. Geysers vent water vapor and ice grains through cracks nicknamed tiger stripes, allowing Cassini to sample material without landing. Researchers reported fragments of large organic molecules in the ejected ice grains. The findings were published in Nature. The fragments formed when grains struck Cassini’s analyzer at about 30 000 kilometres per hour, so the original molecules may have been larger still."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/enceladus-organics.jpg",
+          "alt": "A spacecraft flies through icy plumes erupting from Enceladus with Saturn in the distance.",
+          "caption": "The moon’s geysers carried ocean material directly to Cassini’s instruments."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "About how wide is Enceladus?",
+          "options": [
+            "50 km",
+            "500 km",
+            "5,000 km",
+            "50,000 km"
+          ],
+          "correctIndex": 1,
+          "explanation": "ESA describes Enceladus as about 500 km in diameter."
+        },
+        {
+          "prompt": "What are the plume-producing cracks nicknamed?",
+          "options": [
+            "zebra rings",
+            "polar ladders",
+            "ice roads",
+            "tiger stripes"
+          ],
+          "correctIndex": 3,
+          "explanation": "The long cracks are nicknamed tiger stripes."
+        },
+        {
+          "prompt": "What did Cassini sample in the plume?",
+          "options": [
+            "liquid lakes",
+            "ice grains",
+            "surface plants",
+            "metal satellites"
+          ],
+          "correctIndex": 1,
+          "explanation": "The spacecraft’s analyzer sampled ejected ice grains."
+        },
+        {
+          "prompt": "Where were the results published?",
+          "options": [
+            "The Economist",
+            "Sports Illustrated",
+            "Architectural Digest",
+            "Nature"
+          ],
+          "correctIndex": 3,
+          "explanation": "The research was published in Nature."
+        },
+        {
+          "prompt": "How fast did grains strike the analyzer?",
+          "options": [
+            "30 kilometers per hour",
+            "30 000 kilometres per hour",
+            "300 kilometers per hour",
+            "3 million kilometers per hour"
+          ],
+          "correctIndex": 1,
+          "explanation": "The grains hit the instrument at about 30 000 kilometres per hour."
+        }
+      ]
+    },
+    {
+      "id": "bennu-water",
+      "title": "How water changed Bennu’s rock",
+      "summary": "Microscopic minerals in returned samples record a fluid that dissolved, etched, and rebuilt material inside Bennu’s parent body.",
+      "interests": [
+        "Science / space",
+        "Technical"
+      ],
+      "level": "technical",
+      "minutes": 42,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/bennu-water.jpg",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12422949/",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Before you read"
+        },
+        {
+          "type": "paragraph",
+          "text": "NASA’s OSIRIS-REx mission returned pristine Bennu samples for laboratory study. Researchers combined X-ray diffraction with several electron microscopy techniques. Much of the material consists of hydrated sheet silicates, especially serpentine and saponite, mixed with sulfides, magnetite, and carbonates. The mineral textures show a fluid that evolved from neutral to alkaline while dissolving and reprecipitating material. Sulfide compositions indicate alteration near 25 °C on Bennu’s parent body."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/bennu-water.jpg",
+          "alt": "A microscopic cutaway of hydrated mineral layers, sulfide grains, fluid veins, and a returned sample capsule.",
+          "caption": "Mineral textures preserve a low-temperature history of water-rock reactions."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Which mission returned the Bennu samples?",
+          "options": [
+            "Cassini",
+            "OSIRIS-REx",
+            "Voyager 1",
+            "New Horizons"
+          ],
+          "correctIndex": 1,
+          "explanation": "OSIRIS-REx delivered the samples to Earth."
+        },
+        {
+          "prompt": "Which structural method did the researchers use?",
+          "options": [
+            "sonar imaging",
+            "weather radar",
+            "ultrasound",
+            "X-ray diffraction"
+          ],
+          "correctIndex": 3,
+          "explanation": "The study combines X-ray diffraction with microscopy."
+        },
+        {
+          "prompt": "Which two hydrated sheet silicates dominate?",
+          "options": [
+            "quartz and feldspar",
+            "serpentine and saponite",
+            "diamond and graphite",
+            "halite and gypsum"
+          ],
+          "correctIndex": 1,
+          "explanation": "The samples contain nanoscale serpentine and saponite."
+        },
+        {
+          "prompt": "How did the fluid chemistry evolve?",
+          "options": [
+            "acidic to frozen",
+            "alkaline to neutral only",
+            "dry to gaseous",
+            "neutral to alkaline"
+          ],
+          "correctIndex": 3,
+          "explanation": "The authors infer a fluid evolving from neutral to alkaline."
+        },
+        {
+          "prompt": "What alteration temperature do sulfide compositions indicate?",
+          "options": [
+            "250 °C",
+            "25 °C",
+            "1,000 °C",
+            "−200 °C"
+          ],
+          "correctIndex": 1,
+          "explanation": "The inferred alteration temperature is about 25 °C."
+        }
+      ]
+    },
+    {
+      "id": "un-secretary-general",
+      "title": "Why the UN still has no next leader",
+      "summary": "Repeated secret ballots show preferences, but divisions among veto powers still prevent a Security Council recommendation.",
+      "interests": [
+        "News / geopolitics",
+        "Easy"
+      ],
+      "level": "light",
+      "minutes": 6,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/un-secretary-general.jpg",
+      "sourceURL": "https://www.wral.com/news/ap/b842a-un-still-hasnt-agreed-on-its-next-secretary-general-as-dec-31-deadline-nears/",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Before you read"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Associated Press reports that the Security Council has not chosen among eight candidates to succeed António Guterres. All 15 council members take part in secret straw polls. Red ballots distinguish votes cast by the five permanent members, but individual votes are not disclosed. Rebeca Grynspan led the latest round with 11 “encourage” votes. Under the UN Charter, the General Assembly gives final approval only after the Security Council recommends a candidate."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/un-secretary-general.jpg",
+          "alt": "An international council table with colored ballots, an empty central chair, and a deadline clock.",
+          "caption": "Straw polls reveal support levels without producing the required consensus."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "How many candidates were under consideration?",
+          "options": [
+            "two candidates",
+            "eight candidates",
+            "15 candidates",
+            "193 candidates"
+          ],
+          "correctIndex": 1,
+          "explanation": "The article describes a field of eight candidates."
+        },
+        {
+          "prompt": "How many Security Council members take part?",
+          "options": [
+            "5 council members",
+            "25 council members",
+            "193 council members",
+            "15 council members"
+          ],
+          "correctIndex": 3,
+          "explanation": "The Security Council has 15 members."
+        },
+        {
+          "prompt": "What color marks ballots from permanent members?",
+          "options": [
+            "green ballots",
+            "red ballots",
+            "black ballots",
+            "white ballots only"
+          ],
+          "correctIndex": 1,
+          "explanation": "Red ballots distinguish permanent-member votes."
+        },
+        {
+          "prompt": "How many encourage votes did Rebeca Grynspan receive?",
+          "options": [
+            "5 encourage votes",
+            "8 encourage votes",
+            "15 encourage votes",
+            "11 “encourage” votes"
+          ],
+          "correctIndex": 3,
+          "explanation": "Grynspan led with 11 “encourage” votes."
+        },
+        {
+          "prompt": "Which body gives final approval?",
+          "options": [
+            "International Court of Justice",
+            "General Assembly",
+            "World Bank",
+            "UN Secretariat alone"
+          ],
+          "correctIndex": 1,
+          "explanation": "The General Assembly acts on the Council’s recommendation."
+        }
+      ]
+    },
+    {
+      "id": "plastics-treaty",
+      "title": "Where the plastics treaty talks stand",
+      "summary": "The December meetings were informal preparation for the next negotiating session, not the adoption of a finished treaty.",
+      "interests": [
+        "News / geopolitics",
+        "Medium"
+      ],
+      "level": "standard",
+      "minutes": 10,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/plastics-treaty.jpg",
+      "sourceURL": "https://www.unep.org/en/inc-plastic-pollution/sessions/fourth-part-fifth-session-inc-54/activities",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Before you read"
+        },
+        {
+          "type": "paragraph",
+          "text": "UNEP’s timeline lists a fifth informal virtual HODs meeting for 9 and 10 December 2026. To facilitate participation across time zones, it was offered in two alternative sessions. Times were listed in East African Time. The format was Head of Delegation + 4 delegates, written as HOD+4. These meetings were part of activities leading up to INC-5.4; they were informal preparation, not an adopted global plastics treaty."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/plastics-treaty.jpg",
+          "alt": "Delegates discuss an unfinished loop of plastic packaging above ocean waves and a path toward a future meeting.",
+          "caption": "The December sessions prepared negotiations but did not finish the treaty."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What was the December event called?",
+          "options": [
+            "final treaty ceremony",
+            "fifth informal virtual HODs meeting",
+            "first public referendum",
+            "annual shipping summit"
+          ],
+          "correctIndex": 1,
+          "explanation": "UNEP labels it the fifth informal virtual HODs meeting."
+        },
+        {
+          "prompt": "When did the two sessions take place?",
+          "options": [
+            "1 and 2 January 2026",
+            "14 and 15 August 2025",
+            "20 and 21 March 2027",
+            "9 and 10 December 2026"
+          ],
+          "correctIndex": 3,
+          "explanation": "The virtual sessions were held on December 9 and 10, 2026."
+        },
+        {
+          "prompt": "Why were there two alternative sessions?",
+          "options": [
+            "hold a public election",
+            "facilitate participation across time zones",
+            "translate a film",
+            "audit a bank"
+          ],
+          "correctIndex": 1,
+          "explanation": "Two sessions made participation easier across time zones."
+        },
+        {
+          "prompt": "Which time zone did UNEP use?",
+          "options": [
+            "Pacific Time",
+            "Greenwich Mean Time only",
+            "Japan Standard Time",
+            "East African Time"
+          ],
+          "correctIndex": 3,
+          "explanation": "The posted schedule uses East African Time."
+        },
+        {
+          "prompt": "How many additional delegates could join each Head of Delegation?",
+          "options": [
+            "one delegate",
+            "Head of Delegation + 4 delegates",
+            "ten delegates",
+            "no delegates"
+          ],
+          "correctIndex": 1,
+          "explanation": "The HOD+4 format allowed four additional delegates."
+        }
+      ]
+    },
+    {
+      "id": "eu-trade-review",
+      "title": "How the WTO reviews EU trade policy",
+      "summary": "The review compares an independent Secretariat report with the EU’s own policy statement and questions from other WTO members.",
+      "interests": [
+        "News / geopolitics",
+        "Deep"
+      ],
+      "level": "deep",
+      "minutes": 2,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/eu-trade-review.jpg",
+      "sourceURL": "https://www.wto.org/english/tratop_e/tpr_e/tpr_eec_08dec26_e.htm",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Before you read"
+        },
+        {
+          "type": "paragraph",
+          "text": "The WTO’s sixteenth review of European Union trade policies took place on 8 and 10 December 2026. The record is built from an independent WTO Secretariat report and a separate report by the European Union. Trade Policy Reviews are a transparency exercise: members examine policies, ask questions, and exchange views. The discussion happens in the Trade Policy Review Body, with the largest traders reviewed more often because frequency depends on share of world trade."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/eu-trade-review.jpg",
+          "alt": "An open report under a magnifying lens beside supply-chain routes and a formal review table.",
+          "caption": "The process sets an independent report beside the member’s own account."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Which numbered review was this?",
+          "options": [
+            "first review",
+            "sixteenth review",
+            "tenth review",
+            "thirtieth review"
+          ],
+          "correctIndex": 1,
+          "explanation": "This was the EU’s sixteenth trade policy review."
+        },
+        {
+          "prompt": "When did the meetings occur?",
+          "options": [
+            "1 and 2 January 2026",
+            "9 and 10 November 2026",
+            "14 and 23 March 2027",
+            "8 and 10 December 2026"
+          ],
+          "correctIndex": 3,
+          "explanation": "The review meetings took place on December 8 and 10."
+        },
+        {
+          "prompt": "Who writes the independent report?",
+          "options": [
+            "European Central Bank",
+            "WTO Secretariat",
+            "United Nations Security Council",
+            "private shipping firms"
+          ],
+          "correctIndex": 1,
+          "explanation": "The WTO Secretariat prepares an independent report."
+        },
+        {
+          "prompt": "Who supplies the policy statement under review?",
+          "options": [
+            "World Bank",
+            "International Monetary Fund",
+            "Federal Reserve",
+            "European Union"
+          ],
+          "correctIndex": 3,
+          "explanation": "The European Union provides its own report."
+        },
+        {
+          "prompt": "Which body holds the collective discussion?",
+          "options": [
+            "General Assembly",
+            "Trade Policy Review Body",
+            "Security Council",
+            "International Court of Justice"
+          ],
+          "correctIndex": 1,
+          "explanation": "WTO members discuss the reports in the Trade Policy Review Body."
+        }
+      ]
+    },
+    {
+      "id": "trade-barometer",
+      "title": "How the WTO reads the direction of trade",
+      "summary": "The WTO combines several leading signals into composite barometers that can flag turning points before complete trade statistics arrive.",
+      "interests": [
+        "News / geopolitics",
+        "Technical"
+      ],
+      "level": "technical",
+      "minutes": 1,
+      "thumbnail": "https://adamthorne.com/api/lessons/images/trade-barometer.jpg",
+      "sourceURL": "https://data.wto.org/dataset/wto_brm",
+      "originalURL": "https://www.wto.org/english/news_e/news20_e/methodology_wtoi_19aug20_e.pdf",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Before you read"
+        },
+        {
+          "type": "paragraph",
+          "text": "The WTO describes its Goods and Services Trade Barometers as composite leading indicators. The goods index is designed to anticipate turning points in world merchandise trade by combining signals such as export orders, container shipping, air freight, electronic components, and raw materials. The services barometer is a weighted average of six component indices. Compared with the goods measure, the services barometer is updated less frequently."
+        },
+        {
+          "type": "image",
+          "url": "https://adamthorne.com/api/lessons/images/trade-barometer.jpg",
+          "alt": "Export orders, a container ship, airplane, electronic parts, and raw materials feed into one direction gauge.",
+          "caption": "Several early signals combine into one measure of trade momentum."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What kind of measures are the WTO barometers?",
+          "options": [
+            "annual tax returns",
+            "composite leading indicators",
+            "consumer price caps",
+            "fixed exchange rates"
+          ],
+          "correctIndex": 1,
+          "explanation": "The WTO calls them composite leading indicators."
+        },
+        {
+          "prompt": "What does the goods barometer seek to anticipate?",
+          "options": [
+            "daily weather changes",
+            "election results",
+            "individual stock dividends",
+            "turning points in world merchandise trade"
+          ],
+          "correctIndex": 3,
+          "explanation": "The index is designed to flag turning points in merchandise trade."
+        },
+        {
+          "prompt": "Which component is included in the goods barometer?",
+          "options": [
+            "movie ticket sales",
+            "export orders",
+            "school enrollment",
+            "home paint colors"
+          ],
+          "correctIndex": 1,
+          "explanation": "Export orders are one of the component signals."
+        },
+        {
+          "prompt": "How is the services barometer calculated?",
+          "options": [
+            "single shipping price",
+            "unweighted count of two ports",
+            "survey of one company",
+            "weighted average of six component indices"
+          ],
+          "correctIndex": 3,
+          "explanation": "The services measure combines six components as a weighted average."
+        },
+        {
+          "prompt": "How often is the services barometer updated relative to goods?",
+          "options": [
+            "every hour",
+            "less frequently",
+            "more frequently",
+            "at exactly the same moment"
+          ],
+          "correctIndex": 1,
+          "explanation": "The WTO notes that the services barometer is updated less frequently."
+        }
+      ]
+    }
+  ]
+}
+

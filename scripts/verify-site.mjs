@@ -126,6 +126,79 @@ for (const name of lessonImages) {
 	assert.deepEqual(dimensions, [1200, 1200], `${name}.jpg must be 1200 × 1200`);
 }
 
+const fridayDate = '2026-12-11';
+const fridayImages = [
+	'barbie-start', 'film-registry-2026', 'comics-cold-war', 'kpop-latin-america',
+	'qr-code-origin', 'internet-exchange', 'apple-lisa', 'totnet-ball-tracking',
+	'compound-interest', 'bond-prices-rates', 'treasury-tantrum', 'credit-card-issuers',
+	'aurora-glow', 'webb-exoplanets', 'enceladus-organics', 'bennu-water',
+	'un-secretary-general', 'plastics-treaty', 'eu-trade-review', 'trade-barometer',
+];
+const fridayMinutes = [2, 3, 6, 1, 4, 5, 9, 6, 2, 8, 25, 5, 3, 7, 7, 42, 6, 10, 2, 1];
+for (const asset of [`days/${fridayDate}.json`, ...fridayImages.map((name) => `images/${name}.jpg`)]) {
+	await access(path.join('dist', lessonRoot, asset));
+}
+
+const fridayFeed = JSON.parse(await readFile(path.join('dist', lessonRoot, 'days', `${fridayDate}.json`), 'utf8'));
+assert.equal(fridayFeed.date, fridayDate, 'The Friday lesson feed must match its filename');
+assert.deepEqual(fridayFeed.articles.map((article) => article.id), fridayImages, 'Publish all twenty Friday readings in the supplied order');
+assert.deepEqual(fridayFeed.articles.map((article) => article.minutes), fridayMinutes, 'Friday reading times must match the reader-extracted publisher pages');
+assert.equal(new Set(fridayImages).size, fridayFeed.articles.length, 'Friday lesson IDs must be unique');
+for (const article of fridayFeed.articles) {
+	assert.ok(article.id && article.title && article.summary, 'Each Friday lesson needs an ID, title, and summary');
+	const sourceURL = new URL(article.sourceURL);
+	assert.equal(sourceURL.protocol, 'https:', `${article.id} source URL must use HTTPS`);
+	assert.notEqual(sourceURL.pathname.toLowerCase().split('.').pop(), 'pdf', `${article.id} must use reader-compatible HTML, not a PDF`);
+	if (article.originalURL) assert.equal(new URL(article.originalURL).protocol, 'https:', `${article.id} original citation must use HTTPS`);
+	assert.ok(['light', 'standard', 'deep', 'technical'].includes(article.level), `${article.id} needs a valid reading level`);
+	assert.ok(Array.isArray(article.interests) && article.interests.length === 2, `${article.id} needs a topic and difficulty`);
+	assert.equal(article.questions.length, 5, `${article.id} needs exactly five questions`);
+	assert.equal(new Set(article.questions.map((question) => question.prompt)).size, 5, `${article.id} question prompts must be unique`);
+	const previewText = article.blocks.map((block) => block.text ?? block.caption ?? '').join(' ');
+	const normalizedPreview = previewText.toLowerCase().replaceAll('*', '');
+	for (const question of article.questions) {
+		assert.ok(question.prompt && question.explanation, `${article.id} questions need prompts and explanations`);
+		assert.ok(question.options.length >= 2 && question.options.length <= 6, `${article.id} questions need two to six options`);
+		assert.equal(new Set(question.options).size, question.options.length, `${article.id} question options must be distinct`);
+		assert.ok(Number.isInteger(question.correctIndex) && question.correctIndex >= 0 && question.correctIndex < question.options.length, `${article.id} has an invalid answer index`);
+		const answer = question.options[question.correctIndex].toLowerCase().replaceAll('*', '');
+		assert.ok(normalizedPreview.includes(answer), `${article.id} correct answer is not stated in the preview: ${answer}`);
+	}
+	const imageBlocks = article.blocks.filter((block) => block.type === 'image');
+	assert.equal(imageBlocks.length, 1, `${article.id} needs one original cover image`);
+	assert.ok(imageBlocks[0].alt && imageBlocks[0].caption, `${article.id} image needs alt text and a caption`);
+	assert.equal(article.thumbnail, `https://adamthorne.com/api/lessons/images/${article.id}.jpg`, `${article.id} thumbnail URL is wrong`);
+	assert.equal(imageBlocks[0].url, article.thumbnail, `${article.id} preview image must match its thumbnail`);
+}
+for (const [id, expectedSource] of Object.entries({
+	'kpop-latin-america': 'https://ijoc.org/index.php/ijoc/article/view/6304',
+	'totnet-ball-tracking': 'https://github.com/AugustRushG/TOTNet',
+	'credit-card-issuers': 'https://www.consumerfinance.gov/data-research/credit-card-data/terms-credit-card-plans-survey/technical-qas/',
+	'trade-barometer': 'https://data.wto.org/dataset/wto_brm',
+})) {
+	assert.equal(fridayFeed.articles.find((article) => article.id === id)?.sourceURL, expectedSource, `${id} must use its tested HTML companion page`);
+	assert.ok(fridayFeed.articles.find((article) => article.id === id)?.originalURL, `${id} must retain the original PDF citation`);
+}
+for (const name of fridayImages) {
+	const image = await readFile(path.join('dist', lessonRoot, 'images', `${name}.jpg`));
+	assert.deepEqual([...image.subarray(0, 3)], [255, 216, 255], `${name}.jpg must be a JPEG file`);
+	let offset = 2;
+	let dimensions;
+	while (offset + 9 < image.length) {
+		if (image[offset] !== 255) { offset += 1; continue; }
+		const marker = image[offset + 1];
+		if ([192, 193, 194, 195, 197, 198, 199, 201, 202, 203, 205, 206, 207].includes(marker)) {
+			dimensions = [image.readUInt16BE(offset + 7), image.readUInt16BE(offset + 5)];
+			break;
+		}
+		if (marker === 216 || marker === 217) { offset += 2; continue; }
+		const length = image.readUInt16BE(offset + 2);
+		if (length < 2) break;
+		offset += 2 + length;
+	}
+	assert.deepEqual(dimensions, [1200, 1200], `${name}.jpg must be 1200 × 1200`);
+}
+
 const pages = new Map(await Promise.all(routes.map(async (route) => [route, await readFile(path.join('dist', route), 'utf8')])));
 const base = 'https://adamthorne.com';
 const demoIds = ['digit-canvas', 'completion-canvas', 'encoder-state', 'encoder-values', 'digit-guess', 'digit-confidence', 'digit-alternatives', 'digit-announcement', 'drawing-hint', 'digit-clear', 'digit-example', 'state-editor', 'state-slider', 'state-restore'];
