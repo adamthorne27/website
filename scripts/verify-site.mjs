@@ -218,6 +218,60 @@ for (const name of fridayImages) {
 	assert.deepEqual(dimensions, [1200, 1200], `${name}.jpg must be 1200 × 1200`);
 }
 
+const saturdayDate = '2026-12-12';
+const saturdayIDs = [
+	'salty-ocean', 'roman-first-images', 'global-literacy', 'october-trade', 'digital-twins',
+	'multivariate-forecasts', 'emergency-fund', 'new-year-resolutions', 'yellow-wallpaper', 'decay-of-lying',
+];
+const saturdayFeed = JSON.parse(await readFile(path.join('dist', lessonRoot, 'days', `${saturdayDate}.json`), 'utf8'));
+assert.equal(saturdayFeed.date, saturdayDate, 'Saturday edition must match its date');
+assert.deepEqual(saturdayFeed.articles.map((article) => article.id), saturdayIDs, 'Publish all ten Saturday readings in the supplied order');
+for (const article of saturdayFeed.articles) {
+	assert.equal(article.readingMode, 'reader', `${article.id} must display its embedded reading`);
+	assert.equal(article.sourceURL, undefined, `${article.id} must not fetch the publisher during reading`);
+	assert.equal(new URL(article.originalURL).protocol, 'https:', `${article.id} needs a secure source citation`);
+	assert.ok(article.rights?.author && article.rights?.publisher && article.rights?.licenseURL && article.rights?.changes, `${article.id} needs author, rights, and change information`);
+	assert.ok(article.blocks.some((block) => block.type === 'paragraph'), `${article.id} needs readable content`);
+	const reading = article.blocks.map((block) => block.text ?? '').join(' ');
+	const wordCount = reading.match(/[\p{L}\p{N}]+(?:[’'-][\p{L}\p{N}]+)*/gu)?.length ?? 0;
+	assert.ok(Math.abs(article.minutes - Math.ceil(wordCount / 200)) <= 1, `${article.id} needs a reading-time estimate based on its text`);
+	assert.equal(article.questions.length, 5, `${article.id} needs five questions`);
+	assert.equal(new Set(article.questions.map((q) => q.prompt)).size, 5, `${article.id} question prompts must be unique`);
+	for (const question of article.questions) {
+		assert.ok(question.prompt && question.explanation && question.options.length >= 2 && question.options.length <= 6);
+		assert.equal(new Set(question.options).size, question.options.length);
+		assert.ok(Number.isInteger(question.correctIndex) && question.correctIndex >= 0 && question.correctIndex < question.options.length);
+		assert.ok(reading.toLowerCase().includes(question.options[question.correctIndex].toLowerCase()), `${article.id} answer must appear in its text`);
+	}
+	const cover = new URL(article.thumbnail);
+	assert.equal(cover.href, `https://adamthorne.com/api/lessons/images/${article.id}.jpg`);
+	const image = await readFile(path.join('dist', decodeURIComponent(cover.pathname.slice(1))));
+	assert.deepEqual([...image.subarray(0, 3)], [255, 216, 255], `${article.id} cover must be JPEG`);
+	let offset = 2, dimensions;
+	while (offset + 9 < image.length) {
+		if (image[offset] !== 255) { offset++; continue; }
+		const marker = image[offset + 1];
+		if ([192, 193, 194, 195, 197, 198, 199, 201, 202, 203, 205, 206, 207].includes(marker)) {
+			dimensions = [image.readUInt16BE(offset + 7), image.readUInt16BE(offset + 5)]; break;
+		}
+		if (marker === 216 || marker === 217) { offset += 2; continue; }
+		const length = image.readUInt16BE(offset + 2);
+		if (length < 2) break;
+		offset += 2 + length;
+	}
+	assert.deepEqual(dimensions, [1200, 1200], `${article.id} cover must be 1200 × 1200`);
+}
+for (const id of ['global-literacy', 'multivariate-forecasts', 'new-year-resolutions']) {
+	assert.equal(saturdayFeed.articles.find((a) => a.id === id).rights.licenseURL, 'https://creativecommons.org/licenses/by/4.0/', `${id} needs CC BY attribution`);
+}
+for (const id of ['yellow-wallpaper', 'decay-of-lying']) {
+	const content = saturdayFeed.articles.find((a) => a.id === id).blocks.map((b) => b.text).join(' ');
+	assert.ok(!/project gutenberg/i.test(content), `${id} must not include the Gutenberg wrapper`);
+}
+assert.ok(saturdayFeed.articles.find((a) => a.id === 'yellow-wallpaper').blocks.length > 200, 'Include the complete story');
+assert.ok(saturdayFeed.articles.find((a) => a.id === 'decay-of-lying').blocks.length > 60, 'Include the complete first essay');
+assert.ok(saturdayFeed.articles.find((a) => a.id === 'multivariate-forecasts').blocks.some((b) => b.text.includes('\\mathcal{F}')), 'Preserve mathematical font distinctions in the forecast excerpt');
+
 const pages = new Map(await Promise.all(routes.map(async (route) => [route, await readFile(path.join('dist', route), 'utf8')])));
 const base = 'https://adamthorne.com';
 const demoIds = ['digit-canvas', 'completion-canvas', 'encoder-state', 'encoder-values', 'digit-guess', 'digit-confidence', 'digit-alternatives', 'digit-announcement', 'drawing-hint', 'digit-clear', 'digit-example', 'state-editor', 'state-slider', 'state-restore'];
