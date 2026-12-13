@@ -272,6 +272,49 @@ assert.ok(saturdayFeed.articles.find((a) => a.id === 'yellow-wallpaper').blocks.
 assert.ok(saturdayFeed.articles.find((a) => a.id === 'decay-of-lying').blocks.length > 60, 'Include the complete first essay');
 assert.ok(saturdayFeed.articles.find((a) => a.id === 'multivariate-forecasts').blocks.some((b) => b.text.includes('\\mathcal{F}')), 'Preserve mathematical font distinctions in the forecast excerpt');
 
+const sundayDate = '2026-12-13';
+const sundayFeed = JSON.parse(await readFile(path.join('dist', lessonRoot, 'days', `${sundayDate}.json`), 'utf8'));
+assert.equal(sundayFeed.date, sundayDate, 'The Sunday feed must match its filename');
+assert.equal(sundayFeed.articles.length, 20, 'Sunday needs all twenty readings');
+assert.equal(new Set(sundayFeed.articles.map((a) => a.id)).size, 20, 'Sunday IDs must be unique');
+assert.equal(sundayFeed.articles[0].id, 'dance-heritage', 'Feature the recommended dance story');
+for (const article of sundayFeed.articles) {
+	assert.ok(article.title && article.summary && article.rights?.author && article.rights?.publisher && article.rights?.licenseURL, `${article.id} needs its title and attribution`);
+	assert.equal(new URL(article.originalURL).protocol, 'https:', `${article.id} needs an HTTPS source`);
+	assert.equal(article.readingMode, article.id === 'digital-euro' ? 'breakdownOrPublisher' : 'reader');
+	if (article.id === 'digital-euro') assert.ok(article.aiBreakdown?.includes('not the publisher’s article text'));
+	assert.equal(article.sourceURL, undefined, `${article.id} should use its prepared text`);
+	assert.ok(Number.isInteger(article.minutes) && article.minutes > 0);
+	const readingText = article.blocks.map((block) => block.text ?? '').join(' ').toLowerCase();
+	assert.ok(readingText.length > 200, `${article.id} needs readable text`);
+	assert.equal(article.questions.length, 5);
+	assert.equal(new Set(article.questions.map((question) => question.prompt)).size, 5);
+	for (const question of article.questions) {
+		assert.ok(question.options.length >= 2 && question.options.length <= 6);
+		assert.equal(new Set(question.options).size, question.options.length);
+		assert.ok(Number.isInteger(question.correctIndex) && question.correctIndex >= 0 && question.correctIndex < question.options.length);
+		assert.ok(readingText.includes(question.options[question.correctIndex].toLowerCase()), `${article.id} answer must appear in the reading`);
+	}
+	const cover = new URL(article.thumbnail);
+	assert.equal(cover.origin, 'https://adamthorne.com');
+	const image = await readFile(path.join('dist', decodeURIComponent(cover.pathname.slice(1))));
+	assert.deepEqual([...image.subarray(0, 3)], [255, 216, 255]);
+	let dimensions;
+	for (let offset = 2; offset + 9 < image.length;) {
+		if (image[offset] !== 255) { offset += 1; continue; }
+		const marker = image[offset + 1];
+		if ([192, 193, 194, 195, 197, 198, 199, 201, 202, 203, 205, 206, 207].includes(marker)) {
+			dimensions = [image.readUInt16BE(offset + 7), image.readUInt16BE(offset + 5)]; break;
+		}
+		if (marker === 216 || marker === 217) { offset += 2; continue; }
+		const length = image.readUInt16BE(offset + 2);
+		if (length < 2) break;
+		offset += 2 + length;
+	}
+	assert.deepEqual(dimensions, [1200, 1200], `${article.id} cover must be 1200 × 1200`);
+}
+assert.ok(sundayFeed.articles.find((a) => a.id === 'dance-heritage').rights.visibleCredit.includes('originally published in Horizon'));
+
 const pages = new Map(await Promise.all(routes.map(async (route) => [route, await readFile(path.join('dist', route), 'utf8')])));
 const base = 'https://adamthorne.com';
 const demoIds = ['digit-canvas', 'completion-canvas', 'encoder-state', 'encoder-values', 'digit-guess', 'digit-confidence', 'digit-alternatives', 'digit-announcement', 'drawing-hint', 'digit-clear', 'digit-example', 'state-editor', 'state-slider', 'state-restore'];
