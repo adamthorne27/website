@@ -315,6 +315,52 @@ for (const article of sundayFeed.articles) {
 }
 assert.ok(sundayFeed.articles.find((a) => a.id === 'dance-heritage').rights.visibleCredit.includes('originally published in Horizon'));
 
+const mondayDate = '2026-12-14';
+const mondayFeed = JSON.parse(await readFile(path.join('dist', lessonRoot, 'days', `${mondayDate}.json`), 'utf8'));
+const mondayIDs = ['open-window', 'geysers', 'future-bandages', 'ocean-worlds', 'bumblebee-strings', 'britain-rail', 'esafety-tiktok', 'g20-miami', 'uk-trade-methods', 'airplane-forces', 'solar-cells', 'css-color', 'functional-conformal', 'track-spending', 'healthy-habits', 'micro-breaks', 'physical-activity-planning', 'sculpture-installation', 'byzantine-book', 'prehistoric-oak'];
+assert.equal(mondayFeed.date, mondayDate);
+assert.deepEqual(mondayFeed.articles.map((article) => article.id), mondayIDs, 'Publish all Monday readings with the recommended story first');
+for (const article of mondayFeed.articles) {
+	assert.ok(article.title && article.summary && article.rights?.author && article.rights?.publisher && article.rights?.licenseURL && article.rights?.changes, `${article.id} needs attribution and reuse information`);
+	assert.equal(new URL(article.originalURL).protocol, 'https:');
+	assert.equal(article.sourceURL, undefined, `${article.id} must use the prepared text`);
+	assert.equal(article.readingMode, article.id === 'g20-miami' ? 'breakdownOrPublisher' : 'reader');
+	if (article.id === 'g20-miami') assert.ok(article.aiBreakdown?.includes('does not report summit outcomes'));
+	assert.ok(Number.isInteger(article.minutes) && article.minutes > 0);
+	const text = article.blocks.map((block) => block.text ?? '').join(' ').toLowerCase();
+	assert.ok(text.length > 200, `${article.id} needs readable text`);
+	assert.equal(article.questions.length, 5);
+	assert.equal(new Set(article.questions.map((question) => question.prompt)).size, 5);
+	for (const question of article.questions) {
+		assert.ok(question.options.length >= 2 && question.options.length <= 6);
+		assert.equal(new Set(question.options).size, question.options.length);
+		assert.ok(Number.isInteger(question.correctIndex) && question.correctIndex >= 0 && question.correctIndex < question.options.length);
+		assert.ok(text.includes(question.options[question.correctIndex].toLowerCase()), `${article.id} answer must appear in its reading`);
+	}
+	const cover = new URL(article.thumbnail);
+	assert.equal(cover.origin, 'https://adamthorne.com');
+	const image = await readFile(path.join('dist', decodeURIComponent(cover.pathname.slice(1))));
+	assert.deepEqual([...image.subarray(0, 3)], [255, 216, 255]);
+	let dimensions;
+	for (let offset = 2; offset + 9 < image.length;) {
+		if (image[offset] !== 255) { offset += 1; continue; }
+		const marker = image[offset + 1];
+		if ([192, 193, 194, 195, 197, 198, 199, 201, 202, 203, 205, 206, 207].includes(marker)) {
+			dimensions = [image.readUInt16BE(offset + 7), image.readUInt16BE(offset + 5)]; break;
+		}
+		if (marker === 216 || marker === 217) { offset += 2; continue; }
+		const length = image.readUInt16BE(offset + 2);
+		if (length < 2) break;
+		offset += 2 + length;
+	}
+	assert.deepEqual(dimensions, [1200, 1200], `${article.id} cover must be 1200 × 1200`);
+}
+const mondayStory = mondayFeed.articles[0].blocks.map((b) => b.text).join(' ');
+assert.ok(mondayStory.split(/\s+/).length > 1100 && mondayStory.includes('Romance at short notice was her speciality.'), 'Include the complete Open Window story');
+const mondayConformal = mondayFeed.articles.find((a) => a.id === 'functional-conformal').blocks.map((b) => b.text).join(' ');
+assert.ok(mondayConformal.includes('Abstract') && mondayConformal.includes('\\mathcal') && mondayConformal.includes('References'), 'Preserve the forecasting paper abstract, equations, and references');
+assert.ok(mondayFeed.articles.find((a) => a.id === 'future-bandages').rights.visibleCredit.includes('originally published in Horizon'));
+
 const pages = new Map(await Promise.all(routes.map(async (route) => [route, await readFile(path.join('dist', route), 'utf8')])));
 const base = 'https://adamthorne.com';
 const demoIds = ['digit-canvas', 'completion-canvas', 'encoder-state', 'encoder-values', 'digit-guess', 'digit-confidence', 'digit-alternatives', 'digit-announcement', 'drawing-hint', 'digit-clear', 'digit-example', 'state-editor', 'state-slider', 'state-restore'];
