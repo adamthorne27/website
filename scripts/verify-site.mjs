@@ -361,6 +361,51 @@ const mondayConformal = mondayFeed.articles.find((a) => a.id === 'functional-con
 assert.ok(mondayConformal.includes('Abstract') && mondayConformal.includes('\\mathcal') && mondayConformal.includes('References'), 'Preserve the forecasting paper abstract, equations, and references');
 assert.ok(mondayFeed.articles.find((a) => a.id === 'future-bandages').rights.visibleCredit.includes('originally published in Horizon'));
 
+const tuesdayDate = '2026-12-15';
+const tuesdayFeed = JSON.parse(await readFile(path.join('dist', lessonRoot, 'days', `${tuesdayDate}.json`), 'utf8'));
+const tuesdayIDs = ['dunes', 'bioluminescence', 'dogs-speech', 'invasive-plants', 'cyber-security', 'swiss-trade', 'india-uk-dialogue', 'retail-statistics', 'quantum-computing', 'web-works', 'html-performance', 'weather-gnn', 'mindfulness', 'financial-wellbeing', 'spaced-learning', 'activity-intentions', 'new-colossus', 'ptolemy-bindings', 'irish-language', 'zanzibar-glass'];
+assert.equal(tuesdayFeed.date, tuesdayDate);
+assert.deepEqual(tuesdayFeed.articles.map((a) => a.id), tuesdayIDs, 'Publish the twenty Tuesday readings with dunes first');
+assert.equal(new Set(tuesdayIDs).size, 20);
+for (const article of tuesdayFeed.articles) {
+	assert.ok(article.title && article.summary && article.rights?.author && article.rights?.publisher && article.rights?.licenseURL && article.rights?.changes, `${article.id} needs source and rights information`);
+	assert.equal(new URL(article.originalURL).protocol, 'https:');
+	assert.equal(article.sourceURL, undefined, `${article.id} must contain prepared readable text`);
+	assert.equal(article.readingMode, 'reader');
+	assert.ok(Number.isInteger(article.minutes) && article.minutes > 0);
+	const text = article.blocks.map((block) => block.text ?? '').join(' ').toLowerCase();
+	assert.ok(text.length > 200, `${article.id} needs substantive text`);
+	assert.equal(article.questions.length, 5);
+	assert.equal(new Set(article.questions.map((q) => q.prompt)).size, 5);
+	for (const question of article.questions) {
+		assert.ok(question.options.length >= 2 && question.options.length <= 6);
+		assert.equal(new Set(question.options).size, question.options.length);
+		assert.ok(Number.isInteger(question.correctIndex) && question.correctIndex >= 0 && question.correctIndex < question.options.length);
+		assert.ok(text.includes(question.options[question.correctIndex].toLowerCase()), `${article.id} answer is absent from the reading`);
+	}
+	const cover = new URL(article.thumbnail);
+	assert.equal(cover.origin, 'https://adamthorne.com');
+	const image = await readFile(path.join('dist', decodeURIComponent(cover.pathname.slice(1))));
+	assert.deepEqual([...image.subarray(0, 3)], [255, 216, 255]);
+	let dimensions;
+	for (let offset = 2; offset + 9 < image.length;) {
+		if (image[offset] !== 255) { offset += 1; continue; }
+		const marker = image[offset + 1];
+		if ([192, 193, 194, 195, 197, 198, 199, 201, 202, 203, 205, 206, 207].includes(marker)) { dimensions = [image.readUInt16BE(offset + 7), image.readUInt16BE(offset + 5)]; break; }
+		if (marker === 216 || marker === 217) { offset += 2; continue; }
+		const length = image.readUInt16BE(offset + 2);
+		if (length < 2) break;
+		offset += 2 + length;
+	}
+	assert.deepEqual(dimensions, [1200, 1200], `${article.id} cover must be 1200 × 1200`);
+}
+const poem = tuesdayFeed.articles.find((a) => a.id === 'new-colossus').blocks[1].text;
+assert.equal(poem.split('\n').length, 14, 'Preserve the sonnet’s fourteen lines');
+assert.ok(poem.startsWith('Not like the brazen giant') && poem.includes('golden door!'));
+assert.equal(tuesdayFeed.articles.find((a) => a.id === 'web-works').rights.licenseURL, 'https://creativecommons.org/licenses/by-sa/2.5/');
+assert.equal(tuesdayFeed.articles.find((a) => a.id === 'irish-language').rights.licenseURL, 'https://creativecommons.org/licenses/by/3.0/');
+assert.ok(tuesdayFeed.articles.find((a) => a.id === 'weather-gnn').blocks[0].text.includes('equations did not import'));
+
 const pages = new Map(await Promise.all(routes.map(async (route) => [route, await readFile(path.join('dist', route), 'utf8')])));
 const base = 'https://adamthorne.com';
 const demoIds = ['digit-canvas', 'completion-canvas', 'encoder-state', 'encoder-values', 'digit-guess', 'digit-confidence', 'digit-alternatives', 'digit-announcement', 'drawing-hint', 'digit-clear', 'digit-example', 'state-editor', 'state-slider', 'state-restore'];
