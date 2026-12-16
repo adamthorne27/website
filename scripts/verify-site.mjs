@@ -406,6 +406,48 @@ assert.equal(tuesdayFeed.articles.find((a) => a.id === 'web-works').rights.licen
 assert.equal(tuesdayFeed.articles.find((a) => a.id === 'irish-language').rights.licenseURL, 'https://creativecommons.org/licenses/by/3.0/');
 assert.ok(tuesdayFeed.articles.find((a) => a.id === 'weather-gnn').blocks[0].text.includes('equations did not import'));
 
+const wednesdayDate = '2026-12-16';
+const wednesdayFeed = JSON.parse(await readFile(path.join('dist', lessonRoot, 'days', `${wednesdayDate}.json`), 'utf8'));
+assert.equal(wednesdayFeed.date, wednesdayDate);
+assert.equal(wednesdayFeed.articles.length, 20);
+assert.equal(wednesdayFeed.articles[0].id, 'royal-spices');
+assert.equal(new Set(wednesdayFeed.articles.map((a) => a.id)).size, 20);
+for (const article of wednesdayFeed.articles) {
+	assert.ok(article.title && article.summary && article.rights?.author && article.rights?.publisher && article.rights?.licenseURL && article.rights?.changes, `${article.id} needs source and rights information`);
+	assert.equal(new URL(article.originalURL).protocol, 'https:');
+	assert.equal(article.sourceURL, undefined);
+	assert.equal(article.readingMode, 'reader');
+	assert.ok(Number.isInteger(article.minutes) && article.minutes > 0);
+	const text = article.blocks.map((block) => block.text ?? '').join(' ').toLowerCase();
+	assert.ok(text.length > 200, `${article.id} needs substantive text`);
+	assert.equal(article.questions.length, 5);
+	assert.equal(new Set(article.questions.map((q) => q.prompt)).size, 5);
+	for (const question of article.questions) {
+		assert.equal(question.options.length, 4);
+		assert.equal(new Set(question.options).size, 4);
+		assert.ok(Number.isInteger(question.correctIndex) && question.correctIndex >= 0 && question.correctIndex < 4);
+		assert.ok(text.includes(question.options[question.correctIndex].toLowerCase()), `${article.id} answer is absent from the reading`);
+	}
+	const cover = new URL(article.thumbnail);
+	assert.equal(cover.origin, 'https://adamthorne.com');
+	const image = await readFile(path.join('dist', decodeURIComponent(cover.pathname.slice(1))));
+	assert.deepEqual([...image.subarray(0, 3)], [255, 216, 255]);
+	let dimensions;
+	for (let offset = 2; offset + 9 < image.length;) {
+		if (image[offset] !== 255) { offset += 1; continue; }
+		const marker = image[offset + 1];
+		if ([192, 193, 194, 195, 197, 198, 199, 201, 202, 203, 205, 206, 207].includes(marker)) { dimensions = [image.readUInt16BE(offset + 7), image.readUInt16BE(offset + 5)]; break; }
+		if (marker === 216 || marker === 217) { offset += 2; continue; }
+		const length = image.readUInt16BE(offset + 2);
+		if (length < 2) break;
+		offset += 2 + length;
+	}
+	assert.deepEqual(dimensions, [1200, 1200], `${article.id} cover must be 1200 × 1200`);
+}
+const hopeStanzas = wednesdayFeed.articles.find((a) => a.id === 'hope-feathers').blocks.slice(-3);
+assert.deepEqual(hopeStanzas.map((b) => b.text.split('\n').length), [4, 4, 4], 'Preserve the poem’s stanza breaks');
+assert.ok(wednesdayFeed.articles.find((a) => a.id === 'balance-controller').blocks[0].text.includes('equations'));
+
 const pages = new Map(await Promise.all(routes.map(async (route) => [route, await readFile(path.join('dist', route), 'utf8')])));
 const base = 'https://adamthorne.com';
 const demoIds = ['digit-canvas', 'completion-canvas', 'encoder-state', 'encoder-values', 'digit-guess', 'digit-confidence', 'digit-alternatives', 'digit-announcement', 'drawing-hint', 'digit-clear', 'digit-example', 'state-editor', 'state-slider', 'state-restore'];
