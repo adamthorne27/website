@@ -622,6 +622,51 @@ for (const article of december21Feed.articles) {
 assert.equal(december21Feed.articles.find((a) => a.id === 'dec21-spider').blocks[0].text.split('\n').length, 11);
 assert.ok(december21Feed.articles.find((a) => a.id === 'dec21-active').rights.changes.includes('Mathematical derivations'));
 
+const december22Date = '2026-12-22';
+const december22Feed = JSON.parse(await readFile(path.join('dist', lessonRoot, 'days', `${december22Date}.json`), 'utf8'));
+assert.equal(december22Feed.date, december22Date);
+assert.equal(december22Feed.articles.length, 20);
+assert.equal(december22Feed.articles[0].id, 'dec22-winter-prints');
+for (const field of ['id', 'title', 'originalURL']) assert.equal(new Set(december22Feed.articles.map((a) => a[field])).size, 20);
+for (const category of ['Science', 'News / geopolitics', 'Tech / AI', 'Self-improvement', 'Art / humanities']) {
+	const group = december22Feed.articles.filter((a) => a.category === category);
+	assert.deepEqual(group.map((a) => a.level).sort(), ['deep', 'light', 'standard', 'technical']);
+}
+for (const article of december22Feed.articles) {
+	assert.ok(article.title && article.summary && article.rights?.author && article.rights?.publisher && article.rights?.licenseURL && article.rights?.changes);
+	assert.equal(new URL(article.originalURL).protocol, 'https:');
+	assert.equal(article.sourceURL, undefined);
+	assert.equal(article.readingMode, 'reader');
+	assert.ok(Number.isInteger(article.minutes) && article.minutes > 0);
+	const body = article.blocks.map((b) => b.text ?? '').join(' ').toLowerCase();
+	assert.ok(body.length > 200, `${article.id} needs readable text`);
+	assert.equal(article.questions.length, 5);
+	assert.equal(new Set(article.questions.map((q) => q.prompt)).size, 5);
+	for (const q of article.questions) {
+		assert.equal(q.options.length, 4);
+		assert.equal(new Set(q.options).size, 4);
+		assert.ok(Number.isInteger(q.correctIndex) && q.correctIndex >= 0 && q.correctIndex < 4);
+		assert.ok(body.includes(q.options[q.correctIndex].toLowerCase()), `${article.id}: answer not found in reading`);
+	}
+	const cover = new URL(article.thumbnail);
+	assert.equal(cover.origin, 'https://adamthorne.com');
+	const image = await readFile(path.join('dist', decodeURIComponent(cover.pathname.slice(1))));
+	assert.deepEqual([...image.subarray(0, 3)], [255, 216, 255]);
+	let dimensions;
+	for (let offset = 2; offset + 9 < image.length;) {
+		if (image[offset] !== 255) { offset += 1; continue; }
+		const marker = image[offset + 1];
+		if ([192, 193, 194, 195, 197, 198, 199, 201, 202, 203, 205, 206, 207].includes(marker)) { dimensions = [image.readUInt16BE(offset + 7), image.readUInt16BE(offset + 5)]; break; }
+		if (marker === 216 || marker === 217) { offset += 2; continue; }
+		const length = image.readUInt16BE(offset + 2);
+		if (length < 2) break;
+		offset += 2 + length;
+	}
+	assert.deepEqual(dimensions, [1200, 1200], `${article.id} cover must be 1200 × 1200`);
+}
+assert.equal(december22Feed.articles.find((a) => a.id === 'dec22-book-poem').blocks[0].text.split('\n').length, 8);
+assert.ok(december22Feed.articles.find((a) => a.id === 'dec22-coral-larvae').rights.changes.includes('did not physiologically bleach'));
+
 const pages = new Map(await Promise.all(routes.map(async (route) => [route, await readFile(path.join('dist', route), 'utf8')])));
 const base = 'https://adamthorne.com';
 const demoIds = ['digit-canvas', 'completion-canvas', 'encoder-state', 'encoder-values', 'digit-guess', 'digit-confidence', 'digit-alternatives', 'digit-announcement', 'drawing-hint', 'digit-clear', 'digit-example', 'state-editor', 'state-slider', 'state-restore'];
