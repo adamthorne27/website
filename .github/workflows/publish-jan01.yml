@@ -1,0 +1,25 @@
+name: Publish January 1 readings
+on:
+  push:
+    branches: [steady-days-2027-01-01-staging]
+    paths: [reading-drafts/2027-01-01/publish.json]
+permissions:
+  contents: read
+concurrency:
+  group: cpanel-website
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Stage and publish the January 1 feed
+        env:
+          CPANEL_FTP_SERVER: ${{ secrets.CPANEL_FTP_SERVER }}
+          CPANEL_FTP_USERNAME: ${{ secrets.CPANEL_FTP_USERNAME }}
+          CPANEL_FTP_PASSWORD: ${{ secrets.CPANEL_FTP_PASSWORD }}
+          CPANEL_FTP_SERVER_DIR: ${{ secrets.CPANEL_FTP_SERVER_DIR }}
+        run: python3 reading-drafts/2027-01-01/stage.py
