@@ -2,7 +2,7 @@ name: Publish January 1 readings
 on:
   push:
     branches: [steady-days-2027-01-01-staging]
-    paths: [reading-drafts/2027-01-01/publish.json]
+    paths: [reading-drafts/2027-01-01/publish.json, reading-drafts/2027-01-01/stage.py]
 permissions:
   contents: read
 concurrency:

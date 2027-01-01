@@ -22,7 +22,8 @@ assert all(len(a['questions']) == 5 and a['blocks'] and a['rights']['licenseURL'
 assert len(collections.Counter((a['category'], a['level']) for a in articles)) == 20
 
 def live_empty():
-    with urllib.request.urlopen('https://adamthorne.com/api/lessons?date=' + DAY, timeout=30) as response:
+    request = urllib.request.Request('https://adamthorne.com/api/lessons?date=' + DAY, headers={'User-Agent': 'curl/8.0', 'Accept': 'application/json'})
+    with urllib.request.urlopen(request, timeout=30) as response:
         current = json.load(response)
     if current.get('date') != DAY or current.get('articles') != []:
         raise RuntimeError('Live feed is not an empty January 1 edition; stopping.')
@@ -112,7 +113,8 @@ print('Atomic rename completed:', TARGET, flush=True)
 if ftp.size(TARGET) != len(data) or read(ftp, TARGET) != data:
     raise RuntimeError('Published remote file failed read-back.')
 ftp.quit()
-with urllib.request.urlopen('https://adamthorne.com/api/lessons?date=' + DAY, timeout=30) as response:
+request = urllib.request.Request('https://adamthorne.com/api/lessons?date=' + DAY, headers={'User-Agent': 'curl/8.0', 'Accept': 'application/json'})
+with urllib.request.urlopen(request, timeout=30) as response:
     public = response.read()
 if public != data:
     raise RuntimeError('Public response differs from the staged edition.')
